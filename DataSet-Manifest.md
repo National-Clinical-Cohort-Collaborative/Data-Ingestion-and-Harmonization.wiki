@@ -2,9 +2,9 @@
 ### DataSet submitted will come in four different flavors: PCori, i2b2ACT, TrinetX, OMOP
 Dataset should be a zip and the file name should contain sitename and date of submission, i.e. DataSitemmddyy.csv
 
-The content of the zip file should include:  data files (*.csv), datamanifest.csv, data integrity query, and data integrity report. 
+The content of the zip file should include:  data files (*.csv), dataSetManifest.csv, data integrity query, and data integrity report. 
 
-dataManifest.csv – this data contains one row with the following information. 
+dataSetManifest.csv – this data contains one row with the following information. 
 Below is the dataSet manifest table structure: 
 * 	Contact person at site (email) – person who is responsible for handling all dataset issues 
 * 	Timestamp of data processed (R)
