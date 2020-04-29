@@ -17,6 +17,7 @@ Below is the dataSet manifest table structure:
 * 	Site holder – name of the organization responsible for the data
 * 	Site url – web address of the organization
 * 	CDM name – CDM used,  i.e. PCORi, i2b2Act, TriNetX, OMOP - (R)
+*       CDM version - CDM version number
 * 	Data source description – a description of the source data origin, e.g. “EHR” or claims, etc. 
 * 	CDM DDL reference url – link to CDM DDL reference URL
 * 	Vocabulary ontology version – version number of the standard vocab/ ontology
