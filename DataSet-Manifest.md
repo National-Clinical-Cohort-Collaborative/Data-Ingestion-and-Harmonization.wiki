@@ -1,5 +1,5 @@
 
-### Dataset will be submitted in four different flavors: PCori, i2b2ACT, TrinetX, OMOP
+### DataSet submitted will come in four different flavors: PCori, i2b2ACT, TrinetX, OMOP
 Dataset should be a zip and the file name should contain sitename and date of submission, i.e. DataSitemmddyy.csv
 
 The content of the zip file should include:  data files (*.csv), datamanifest.csv, data integrity query, and data integrity report. 
