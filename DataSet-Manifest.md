@@ -1,5 +1,5 @@
 
-Dataset will be submitted in four different flavors: PCori, i2b2ACT, TrinetX, OMOP
+# Dataset will be submitted in four different flavors: PCori, i2b2ACT, TrinetX, OMOP
 Dataset should be named: <datasitenamemmddyy>.zip 
 The zip file contains n number of  *.csv files, one *.csv file per CDM domain table.  
 All dataset should include DataSiteNameManifestmmddyy.csv and datacount.csv
