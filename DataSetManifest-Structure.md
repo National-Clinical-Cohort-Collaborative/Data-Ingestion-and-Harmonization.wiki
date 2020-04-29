@@ -23,4 +23,4 @@ Below is the dataSet manifest table structure:
 * 	Vocabulary ontology version – version number of the standard vocab/ ontology
 * 	Vocabulary ontology url – where to download the ontology
 * 	Internal code – leave it blank, used by N3C 
-*       An issue about this structure is found here:[#4](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/issues/4)
+*       An issue about this structure is found here: [#4](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/issues/4)
