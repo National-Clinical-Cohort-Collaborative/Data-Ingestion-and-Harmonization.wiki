@@ -15,6 +15,7 @@ Below is the dataSet manifest table structure:
 * 	SITE_NAME       – name of the site
 * 	RUN_DATE	- Date the current extract was run.
 * 	UPDATE_DATE - Date for which the data in this extract is current (i.e., the maximum date present in your dataset)
+* 	DATETIME_FORMAT - i.e timestamp format MM-DD-YYYY or MM/DD/YYYY
 * 	COMMENT - i.e timestamp format MM-DD-YYYY or MM/DD/YYYY
 * 	Internal code – leave it blank, used by N3C, code used to identify site
 *       Resolved - An issue about this structure is found here: 
