@@ -13,7 +13,8 @@ Below is the dataSet manifest table structure:
 * 	N3C_PHENOTYPE_YN - Enter Y if you are using the N3C phenotype code to define your cohort; 
 * 	N3C_PHENOTYPE_VERSION	-If using the N3C phenotype, which numbered version was used for this run?
 * 	SITE_NAME       – name of the site
-* 	RUN_DATE	Date the current extract was run.
+* 	RUN_DATE	- Date the current extract was run.
+* 	SUBMIT_DATE	- Date of data submission.
 * 	UPDATE_DATE - Date for which the data in this extract is current (i.e., the maximum date present in your dataset)
 * 	COMMENT - i.e timestamp format MM-DD-YYYY or MM/DD/YYYY
 * 	Internal code – leave it blank, used by N3C 
