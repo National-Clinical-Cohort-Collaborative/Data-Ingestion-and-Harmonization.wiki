@@ -17,7 +17,7 @@ Below is the dataSet manifest table structure:
 * 	UPDATE_DATE - Date for which the data in this extract is current (i.e., the maximum date present in your dataset)
 * 	COMMENT - i.e timestamp format MM-DD-YYYY or YYYY/MM/DD
 * 	Internal code – leave it blank, used by N3C 
-*       An issue about this structure is found here: 
+*       Resolved - An issue about this structure is found here: 
 [#4](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/issues/4)
 
 
