@@ -1,6 +1,6 @@
 
 ### DataSet submitted will come in four different flavors: PCori, i2b2ACT, TrinetX, OMOP
-Dataset should be a zip and the file name should contain sitename and date of submission, i.e. DataSitemmddyy.csv
+Dataset should be a zip and the file name should contain sitename and date of submission, i.e. DataSiteMMDDYY.csv
 
 The content of the zip file should include:  data files (*.csv | pipe delimited), Manifest.csv, data count query and data count, dataSetDDL.sql. 
 
