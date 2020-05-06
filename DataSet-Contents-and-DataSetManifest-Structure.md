@@ -1,6 +1,6 @@
 
 ### DataSet submitted will come in four different flavors: PCori, i2b2ACT, TrinetX, OMOP
-Dataset should be a zip and the file name should contain sitename and date of submission, i.e. DataSiteMMDDYY.csv
+Dataset should be a zip and the file name should contain sitename and date of submission, i.e. DataSite<submitdate-MMDDYY>.zip
 
 The content of the zip file should include:  data files (*.csv | pipe delimited), Manifest.csv, data count query and data count, dataSetDDL.sql. 
 
@@ -14,7 +14,6 @@ Below is the dataSet manifest table structure:
 * 	N3C_PHENOTYPE_VERSION	-If using the N3C phenotype, which numbered version was used for this run?
 * 	SITE_NAME       – name of the site
 * 	RUN_DATE	- Date the current extract was run.
-* 	SUBMIT_DATE	- Date of data submission.
 * 	UPDATE_DATE - Date for which the data in this extract is current (i.e., the maximum date present in your dataset)
 * 	COMMENT - i.e timestamp format MM-DD-YYYY or MM/DD/YYYY
 * 	Internal code – leave it blank, used by N3C, code used to identify site
