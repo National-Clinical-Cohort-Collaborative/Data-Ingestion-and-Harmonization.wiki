@@ -6,13 +6,13 @@ The content of the zip file should include:  data files (*.csv | pipe delimited)
 
 Manifest.csv – this data contains one row with the following information. 
 Below is the dataSet manifest table structure: 
+* 	SITE_NAME       – name of the site
 * 	CONTACT_NAME	-Full name of N3C technical contact at your site  
 * 	CONTACT_EMAIL	-Email address of N3C technical contact at your site  
 * 	CDM_NAME	-Choose one: OMOP | PCORNET | ACT | TRINETX
 * 	CDM_VERSION	-Numbered version of your chosen CDM
 * 	N3C_PHENOTYPE_YN - Enter Y if you are using the N3C phenotype code to define your cohort; 
 * 	N3C_PHENOTYPE_VERSION	-If using the N3C phenotype, which numbered version was used for this run?
-* 	SITE_NAME       – name of the site
 * 	RUN_DATE	- Date the current extract was run.
 * 	UPDATE_DATE - Date for which the data in this extract is current (i.e., the maximum date present in your dataset)
 * 	COMMENT - i.e timestamp format MM-DD-YYYY or MM/DD/YYYY
