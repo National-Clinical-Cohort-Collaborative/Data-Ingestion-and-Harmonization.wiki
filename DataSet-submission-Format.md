@@ -15,9 +15,11 @@ manifest table specification within dataset.zip
 * CDM_VERSION	varchar (20)
 * N3C_PHENOTYPE_YN	varchar (5)
 * N3C_PHENOTYPE_VERSION	numeric 
-* RUN_DATE	Date
+* RUN_DATE	varchar
 * UPDATE_DATE	date
 * NEXT_SUBMISSION_DATE	date
-
+* dataStatus varchar(200) - internal use
+* data_partner_id numeric - internal use
+datacount table specification within dataset.zip
 
 
