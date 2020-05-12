@@ -20,6 +20,7 @@ manifest table specification :
 * NEXT_SUBMISSION_DATE	date
 * dataStatus varchar(200) - internal use
 * data_partner_id numeric - internal use
+
 datacount table specification
 * table_name varchar(50)
 * row_count numeric
