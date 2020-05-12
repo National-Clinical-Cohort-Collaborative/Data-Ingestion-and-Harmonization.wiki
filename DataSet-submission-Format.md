@@ -5,7 +5,7 @@ SiteAbbrevName_CDMName_CDMVersion_dateSubmitted.zip
 * datacount.csv - table_name| row_count
 * \datafiles - place the data files in the datafiles sub-folder
 
-manifest table specification within dataset.zip
+manifest table specification :
 * Data Element	Type
 * SITE_NAME	varchar(200)
 * SITE_ABBREV_NAME	varchar (20)
@@ -15,11 +15,13 @@ manifest table specification within dataset.zip
 * CDM_VERSION	varchar (20)
 * N3C_PHENOTYPE_YN	varchar (5)
 * N3C_PHENOTYPE_VERSION	numeric 
-* RUN_DATE	varchar
+* RUN_DATE	date
 * UPDATE_DATE	date
 * NEXT_SUBMISSION_DATE	date
 * dataStatus varchar(200) - internal use
 * data_partner_id numeric - internal use
-datacount table specification within dataset.zip
+datacount table specification
+* table_name varchar(50)
+* row_count numeric
 
 
