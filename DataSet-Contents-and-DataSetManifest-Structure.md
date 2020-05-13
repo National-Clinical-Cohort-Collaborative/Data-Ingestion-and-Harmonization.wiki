@@ -6,7 +6,8 @@ The content of the zip file should include:  data files (*.csv | pipe delimited)
 
 Manifest.csv – this data contains one row with the following information. 
 Below is the dataSet manifest table structure: 
-* 	SITE_NAME       – name of the site
+* 	SITE_ABBREV_NAME– name of the site
+* 	SITE_NAME       – abbrev. name of the site
 * 	CONTACT_NAME	-Full name of N3C technical contact at your site  
 * 	CONTACT_EMAIL	-Email address of N3C technical contact at your site  
 * 	CDM_NAME	-Choose one: OMOP | PCORNET | ACT | TRINETX
