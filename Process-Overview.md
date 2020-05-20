@@ -10,6 +10,7 @@
 * 1. Check the currency of the value sets and map them into OMOP vocabulary, build value sets crosswalk tables for ETL process
 
 * 1. Run ETL using the value set crosswalk table into OMOP database structure.
+* 1. Apply COVID-19 specific code translation/ harmonization. 
 
 * 1. Run OMOP Data Characterization (DC) query to validate the data for final “data-accepted-for-research” status.
 
