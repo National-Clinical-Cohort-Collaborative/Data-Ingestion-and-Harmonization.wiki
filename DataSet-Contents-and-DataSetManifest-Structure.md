@@ -17,6 +17,7 @@ Below is the dataSet manifest table structure:
 * 	RUN_DATE	- Date the current extract was run.
 * 	UPDATE_DATE - Date for which the data in this extract is current (i.e., the maximum date present in your dataset)
 * 	NEXT_SUBMISSION_Date - Next planned data submission date
+*       VOCABULARY_VERSION - Vocabulary version
 * 	DATASET_STATUS - Data ingestion status, leave it blank used internally
 * 	DATA_PARTNER_ID --Internal code – leave it blank, used by N3C in order to sequence generate key fields
 *       Resolved - An issue about this structure is found here: 
