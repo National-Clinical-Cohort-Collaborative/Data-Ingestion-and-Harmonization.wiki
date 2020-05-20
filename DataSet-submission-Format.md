@@ -5,7 +5,7 @@ SiteAbbrevName_CDMName_CDMVersion_dateSubmitted.zip
 * datacount.csv - table_name| row_count
 * data conformance query report - data will not load if the data do not conform to the CDM table specifications
 * data conformance query, if provided we will run it.
-* \datafiles - data files should be placed in the "datafiles" sub-folder
+* \datafiles - data files should be placed in the "datafiles" sub-folder. Data files should be pipe delimited.
 
 manifest table specification :
 * Data Element	Type
