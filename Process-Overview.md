@@ -5,6 +5,7 @@
 
 * 1. Reconstitute the CDM data into native database structure.
 
+* tbd: generate drug_era, dose_era, condition_era derived tables.
 * 1. Run CDM specific data quality checks – conduct baseline data integrity checks, at minimum check the data counts. Notify "data-ready-for-ingestion" status.
 
 * 1. Check the currency of the value sets and map them into OMOP vocabulary, build value sets crosswalk tables for ETL process
