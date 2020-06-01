@@ -1,7 +1,7 @@
-N3CID - global domain id table will be maintained during data ingestion
-* global_domain_id,
+N3CID - global n3c domain map id table will be maintained during data ingestion
+* n3c_domain_map_id,
 * siteid
 * domain,
 * sourceid,
-* n3cid (siteid prepend sourceid),
+< n3c id generation removed, n3c_domain_map table indices will be used instead.> 
 * datecreated
