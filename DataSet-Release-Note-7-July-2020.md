@@ -17,7 +17,7 @@ Here are the PCORnet data source terms cross walk table listing:
 * p2o_medadmin_term_xwalk.sql
 * p2o_term_xwalk.sql
 
-
+Known Issues:
 1. Please note the records in the Observation table have a concept in the Measurement domain (there are a couple other mismatched tables and domains as well). This is a known issue. We are working with the SMEs on this topic. 
 
 2.	The “flavors of null” issue. This is a known issue. We may choose to change these values in the future for the current concept id values used for Unknown, No Information, Other. 
