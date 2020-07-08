@@ -4,7 +4,7 @@ DataSet Released to the Palantir foundry includes two OMOP data sources and thre
 
 Please note, the mapping information are built from the documentation provided from the Samvit. These documents are checked in [here.](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/tree/master/CDMDataMaps) 
 Please refer to the following cross walk tables for the currently mapped valueSets concept ids that are used in transforming the PCORnet CDM data source terms to OMOP concept ids. 
-The actual table definitions are found [here.](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/tree/master/ETLProcess/scripts)
+The actual table definitions and the values set to the terms are found [here.](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/tree/master/ETLProcess/scripts)
 Here are the PCORnet data source terms cross walk table listing:
 * p2o_vital_term_xwalk.sql
 * n3c_xwalk_mapping.sql
