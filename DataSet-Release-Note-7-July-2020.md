@@ -17,7 +17,4 @@ Here are the cross walk table listing:
 
 1. Please note the records in the Observation table have a concept in the Measurement domain (there are a couple other mismatched tables and domains as well). This is a known issue. We are working with the SMEs on this topic. 
 
-2.	The “flavors of null” issue. 
-1. a.	Inherently this is not a bad thing if you feel it makes more sense to keep the different null values. What I would suggest is two things:
-i.	Choose the same concepts to represent the flavors of null so you always know what concepts will be in those fields. 
-ii.	Change the thresholds in the dqd to reflect this choice of concepts so that these fails don’t flag again.
+2.	The “flavors of null” issue. This is a known issue. We may choose to change these values in the future.
