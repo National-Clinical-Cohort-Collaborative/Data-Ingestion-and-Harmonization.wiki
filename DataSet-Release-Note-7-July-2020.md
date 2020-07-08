@@ -1,8 +1,8 @@
 
 
 Please refer to the following cross walk tables for the currently mapped valueSets concept ids. 
-They are found [here](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/tree/master/ETLProcess/scripts)
-
+The actual table definitions are found [here](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/tree/master/ETLProcess/scripts)
+Here is the cross walk table listing:
 * p2o_vital_term_xwalk.sql
 * n3c_xwalk_mapping.sql
 * p2o_admitting_source_xwalk.sql
