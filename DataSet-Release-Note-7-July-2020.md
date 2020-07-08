@@ -1,4 +1,5 @@
 DataSet Release Date: 7 July 2020
+
 DataSet Released to the Palantir foundry includes two OMOP data sources and three PCORnet sources.
 
 Please note, the mapping information are built from the documentation provided from the Samvit. These documents are checked in [here.](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/tree/master/CDMDataMaps) 
