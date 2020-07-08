@@ -6,6 +6,7 @@ Please note, the mapping information are built from the documentation provided f
 Please refer to the following cross walk tables for the currently mapped valueSets concept ids that are used in transforming the PCORnet CDM data source terms to OMOP concept ids. 
 The actual table definitions and the values set to the terms are found [here.](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/tree/master/ETLProcess/scripts)
 Here are the PCORnet data source terms cross walk table listing:
+* N3c_xwalk_mapping.sql 
 * p2o_vital_term_xwalk.sql
 * n3c_xwalk_mapping.sql
 * p2o_admitting_source_xwalk.sql
