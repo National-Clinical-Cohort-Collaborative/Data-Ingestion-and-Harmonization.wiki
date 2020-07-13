@@ -1,6 +1,6 @@
 Variable | Data Type | Owner | Concept Sets
 -- | -- | -- | --
-Age, mean +/- SD | Qn | Cohort Paper |  
+Age, mean +/- SD | Qn | Cohort Paper |  [CS](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Age)
 Sex: Male | Nom | Cohort Paper |  
 Sex: Female | Nom | Cohort Paper |  
 Sex: Unknown | Nom | Cohort Paper |  
