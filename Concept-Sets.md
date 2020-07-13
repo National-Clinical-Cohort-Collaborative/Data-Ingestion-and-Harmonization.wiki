@@ -1,4 +1,4 @@
-Variable | Data Type | Owner | Issues
+Variable | Data Type | Owner | Concept Sets
 -- | -- | -- | --
 Age, mean +/- SD | Qn | Cohort Paper |  
 Sex: Male | Nom | Cohort Paper |  
