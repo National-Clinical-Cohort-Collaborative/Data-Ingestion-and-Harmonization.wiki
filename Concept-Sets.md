@@ -1,0 +1,92 @@
+Variable | Data Type | Owner | Issues
+-- | -- | -- | --
+Age, mean +/- SD | Qn | Cohort Paper |  
+Sex: Male | Nom | Cohort Paper |  
+Sex: Female | Nom | Cohort Paper |  
+Sex: Unknown | Nom | Cohort Paper |  
+Race: Black or African American | Nom | Cohort Paper |  
+Race: White | Nom | Cohort Paper |  
+Race: Asian | Nom | Cohort Paper |  
+Race: Native American/Alaskan | Nom | Cohort Paper |  
+Race: Native Hawaiian or Other Pacific Islander | Nom | Cohort Paper |  
+Race: Other | Nom | Cohort Paper |  
+Race: Not stated | Nom | Cohort Paper |  
+Race: Unknown | Nom | Cohort Paper |  
+Ethnicity: Hispanic | Nom | Cohort Paper |  
+Ethnicity: Not Hispanic | Nom | Cohort Paper |  
+Ethnicity: Not stated | Nom | Cohort Paper |  
+Ethnicity: Unknown | Nom | Cohort Paper |  
+Insurance Payer | Nom | Cohort Paper |  
+Smoking Status(?) | Nom | Cohort Paper | May be a phenotype
+SARS-CoV-2 PCR tests, median (IQR) | Qn/Nom | Cohort Paper | Complex time course
+Charlson Comorbidity Index, median (IQR) | Qn |   |  
+Diabetes | Nom | Diabetes |  
+Hypertension | Nom |   |  
+Chronic Kidney Disease | Nom |   |  
+Coronary Artery Disease | Nom |   |  
+Heart Failure | Nom |   |  
+Chronic Obstructive Pulmonary Disease | Nom |   |  
+Asthma | Nom |   |  
+Liver Disease | Nom |   |  
+Cancer | Nom |   |  
+HIV Infection | Nom |   |  
+Body Mass Index, mean +/- SD | Qn | Cohort Paper |  
+Respiratory Support | Phenotype | Critical Care | Atlas CS # 49
+Supplemental Oxygen | Phenotype | Critical Care |  
+HF NC | Phenotype | Critical Care |  
+NIPPV | Phenotype | Critical Care |  
+Invasive Ventilation | Phenotype | Critical Care |  
+Clinical Course | Phenotype | Critical Care |  
+Hospital LOS, median (IQR) | Qn/Derived | Critical Care |  
+ICU LOS, median (IQR) | Qn/Derived | Critical Care |  
+Ventilator Days, median (IQR) | Qn/Derived | Critical Care |  
+SOFA (ICU admission) | Qn/Derived | Critical Care |  
+Erythrocyte Sedimentation Rate (ESR), mm/hr | Qn | Critical Care |  
+Procalcitonin, ng/mL | Qn | Critical Care |  
+pH | Qn | Critical Care |  
+Lactate, mmol/L | Qn | Critical Care |  
+SvO2, [units] | Qn | Critical Care |  
+White blood cell count, cells 103/uL | Qn |   |  
+Absolute neutrophil count (ANC), cells 103/uL | Qn |   |  
+Hemoglobin, [units] | Qn |   |  
+Platelet count, [units] | Qn |   |  
+Blood Type | Qn |   |  
+eGFR, (> 60 ml/min/1.73m2) | Qn |   |  
+Aspartate aminotransferase | Qn |   |  
+Urinalysis | Nom |   | Multiple components
+Troponin T > 0.01 | Qn |   |  
+Creatine kinase, U/L | Qn |   |  
+Brain-type Natriuretic Peptide, pg/mL | Qn |   |  
+Hemoglobin A1c, % | Qn |   |  
+Serum Sodium, [units] | Qn |   |  
+Serum Potassium, [units] | Qn |   |  
+Serum Chloride, [units] | Qn |   |  
+Serum Bicarbonate, [units] | Qn |   |  
+Blood Urea Nitrogen, [units] | Qn |   |  
+Serum Creatinine, [units] | Qn |   |  
+Serum Glucose, [units] | Qn |   |  
+CRP | Qn |   |  
+Ferritin | Qn |   |  
+D-Dimer | Qn |   |  
+IL-6 | Qn |   |  
+ALC | Qn |   |  
+HR | Qn |   |  
+RR | Qn |   |  
+Temp | Qn |   |  
+SpO₂ | Qn |   |  
+SBP | Qn |   |  
+DBP | Qn |   |  
+GCS | Qn | Critical Care |  
+Max severity | Derived |   |  
+Anti-infectives | Nom |   |  
+Immunomodulation | Value set |   |  
+Meds | Value set |   |  
+Renal support | Value set |   |  
+Transfusion FFP | Nom/Dose |   |  
+Transfusion PRBC | Nom/Dose |   |  
+Depression | Value set |   |  
+  |   |   |  
+Heterogeneity metrics (Carlos Saez) |   | Applicable methods |  
+Luijkens, 2018 |   | Applicable methods |  
+COVID Phenotype |   | Cohort paper | May be time dependent
+Geographic distribution? |   |   | LDS vs SH
