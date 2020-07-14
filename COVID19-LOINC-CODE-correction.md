@@ -25,7 +25,6 @@ table names and oracle connection string is correct.
 raw_lab_name | new_lab_loinc 
 -- | -- 
 SARS-CoV-2| NAA	94309-2
-Abbott SARS-CoV-2 Ab, IgG |	94563-4
 SARS-CoV-2 Specimen Source |	94309-2
 SARS-CoV-2 RNA PCR	| 94309-2
 SARS-CoV-2 Antibodies	|94762-2
