@@ -18,4 +18,5 @@
    - Vitals
    - Diagnoses
    - Labs
+   - [Dates](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Dates)
 
