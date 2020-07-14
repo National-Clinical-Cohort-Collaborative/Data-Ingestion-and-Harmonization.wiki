@@ -42,15 +42,15 @@ ICU LOS, median (IQR) | Qn/Derived | Critical Care |  
 Ventilator Days, median (IQR) | Qn/Derived | Critical Care |  
 SOFA (ICU admission) | Qn/Derived | Critical Care |  
 Erythrocyte Sedimentation Rate (ESR), mm/hr | Qn | Critical Care |  
-Procalcitonin, ng/mL | Qn | Critical Care |  Tanner
-pH | Qn | Critical Care |  
-Lactate, mmol/L | Qn | Critical Care |  
-SvO2, [units] | Qn | Critical Care |  
-White blood cell count, cells 103/uL | Qn |   |  
-Absolute neutrophil count (ANC), cells 103/uL | Qn |   |  
-Hemoglobin, [units] | Qn |   |  
-Platelet count, [units] | Qn |   |  
-Blood Type | Qn |   |  
+Procalcitonin, ng/mL | Qn | Critical Care |  Tanner Zhang 7/14/2020 
+pH | Qn | Critical Care |  Tanner Zhang 7/14/2020
+Lactate, mmol/L | Qn | Critical Care |  Tanner Zhang 7/14/2020
+SvO2, [units] | Qn | Critical Care |  Tanner Zhang 7/14/2020
+White blood cell count, cells 103/uL | Qn |   |Tanner Zhang 7/14/2020 
+Absolute neutrophil count (ANC), cells 103/uL | Qn |   |  Tanner Zhang 7/14/2020
+Hemoglobin, [units] | Qn |   |  Tanner Zhang 7/14/2020
+Platelet count, [units] | Qn |   |  Tanner Zhang 7/14/2020
+Blood Type | Qn |   |  Tanner Zhang 7/14/2020
 eGFR, (> 60 ml/min/1.73m2) | Qn |   |  
 Aspartate aminotransferase | Qn |   |  
 Urinalysis | Nom |   | Multiple components
