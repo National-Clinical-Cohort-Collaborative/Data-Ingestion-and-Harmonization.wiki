@@ -1,3 +1,7 @@
+As we work through this list, for Data Characterization, please enter your name/date in the "Concept Set" column.
+Once you are satisfied with your concept set, create a wiki page for it, and include the concept set (in Atlas json format, preferably, for the Palantir folks), and include a link to the Palantir code that is most appropriate. (Note: access to our wiki page does NOT automatically provide the user with access to Palantir. Please see the appropriate team for such access.)
+Include on the page, as well, any issues that have arisen from your analysis. Do notify the DI&H team in particular if there are issues for them to deal with before the data set gets to Palantir.)
+
 Variable | Data Type | Owner | Concept Sets
 -- | -- | -- | --
 Age, mean +/- SD | Qn | Cohort Paper |  [CS](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Age)
