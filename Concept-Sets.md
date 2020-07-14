@@ -41,7 +41,7 @@ Hospital LOS, median (IQR) | Qn/Derived | Critical Care |  
 ICU LOS, median (IQR) | Qn/Derived | Critical Care |  
 Ventilator Days, median (IQR) | Qn/Derived | Critical Care |  
 SOFA (ICU admission) | Qn/Derived | Critical Care |  
-Erythrocyte Sedimentation Rate (ESR), mm/hr | Qn | Critical Care |  
+Erythrocyte Sedimentation Rate (ESR), mm/hr | Qn | Critical Care |  Tanner Zhang 7/14/2020 
 Procalcitonin, ng/mL | Qn | Critical Care |  Tanner Zhang 7/14/2020 
 pH | Qn | Critical Care |  Tanner Zhang 7/14/2020
 Lactate, mmol/L | Qn | Critical Care |  Tanner Zhang 7/14/2020
