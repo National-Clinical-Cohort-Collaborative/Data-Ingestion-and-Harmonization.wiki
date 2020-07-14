@@ -9,7 +9,7 @@
 - [COVID19 LOINC CODE CORRECTED](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/COVID19-LOINC--Corrected)
 - [DataSet Release Note 14 July 2020](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Dataset-Release-Note-14-July-2020)
 
-[Palantir Process](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/issues/64)
+[Palantir Data Characterization Process](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/issues/64)
 - [High Level Process for Each LDS](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/issues/63)
 - [Concept Sets Overall Punch List](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Concept-Sets)
     - [Data Characterization: Quantitative Data](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/issues/62)
