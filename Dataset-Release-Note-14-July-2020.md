@@ -21,7 +21,7 @@ Here are the PCORnet data source terms cross walk table listing:
 
 Updates from last realease:
 
-1. We have applied the logic to add LOINC codes to the uncoded COVID tests. The tool leveraged in this case is [COVID-19 TestNorm](https://academic.oup.com/jamia/article/doi/10.1093/jamia/ocaa145/5860833). The corrections are not applied  when there are original LOINC codes present but only applied to those lab measures with missing LOINC codes, with the intention to help downstream analyses without obfuscating real data. Details on the corrections can be found at [ COVID19 LOINC CODE correction](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/COVID19-LOINC-CODE-correction).
+1. We have applied the logic to add LOINC codes to the uncoded COVID tests. The tool leveraged in this case is [COVID-19 TestNorm](https://academic.oup.com/jamia/article/doi/10.1093/jamia/ocaa145/5860833). The corrections are not applied  when there are original LOINC codes present but only applied to those lab measures with missing LOINC codes, with the intention to help downstream analyses without obfuscating real data. Details on the corrections can be found at [COVID19 LOINC CODE correction](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/COVID19-LOINC-CODE-correction).
 2. The COVID Lab tests list is aligned with scripts from [Phenotype_Data_Acquisition Workstream](https://github.com/National-COVID-Cohort-Collaborative/Phenotype_Data_Acquisition/wiki/Latest-Phenotype). This will be updated with the upstream phenotyping workstream.
 
 
