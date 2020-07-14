@@ -28,7 +28,7 @@ OMOP Domain: Observation
 ## Date of Birth
 If needed to derive Age. 
 
-Tentative list, from first 200 (of 1.5 million Athena entries from search on "age")
+Tentative list, from first 200 (of 1.5 million Athena entries from search on "age") 7/6/2020
 
 OMOP Domain: Observation
 
