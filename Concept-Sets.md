@@ -42,7 +42,7 @@ ICU LOS, median (IQR) | Qn/Derived | Critical Care |  
 Ventilator Days, median (IQR) | Qn/Derived | Critical Care |  
 SOFA (ICU admission) | Qn/Derived | Critical Care |  
 Erythrocyte Sedimentation Rate (ESR), mm/hr | Qn | Critical Care |  
-Procalcitonin, ng/mL | Qn | Critical Care |  
+Procalcitonin, ng/mL | Qn | Critical Care |  Tanner
 pH | Qn | Critical Care |  
 Lactate, mmol/L | Qn | Critical Care |  
 SvO2, [units] | Qn | Critical Care |  
