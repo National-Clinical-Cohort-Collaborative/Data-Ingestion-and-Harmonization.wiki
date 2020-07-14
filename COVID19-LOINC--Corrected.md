@@ -1,4 +1,4 @@
-# LOINC CODE FIX
+# LOINC CODE Corrected
 
 It uses the covid19 testnorm tool developed by UTexas Health to correct LOINC code in native PCORNET CDM submitted to N3C.
 
