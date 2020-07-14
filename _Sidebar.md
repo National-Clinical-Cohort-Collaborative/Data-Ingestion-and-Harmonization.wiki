@@ -6,6 +6,7 @@
 - [DataSet Submission Format](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/DataSet-submission-Format)
 - [Ingestion Workflow](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Ingestion-Workflow)
 - [N3CID global domain id](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/N3CID---global-domain-id)
+- [COVID19 LOINC CODE CORRECTED](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/COVID19-LOINC-CODE-correction)
 
 [Concept Sets Overall Punch List](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Concept-Sets)
 - Demographics
