@@ -21,7 +21,7 @@ table names and oracle connection string is correct.
   python loinc_update.py <manifest_id> <data_partner_id>
 
 
-## utilizing the tool we have corrected the following list of lab text with LOINC codes
+## Utilizing the tool we have corrected the following list of lab text with LOINC codes
 raw_lab_name | new_lab_loinc 
 -- | -- 
 SARS-CoV-2| NAA	94309-2
