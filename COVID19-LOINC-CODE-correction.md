@@ -22,7 +22,8 @@ table names and oracle connection string is correct.
 
 
 ## utilizing this tool we have corrected the following list of lab text with LOINC codes
-|---| ---|
+raw_lab_name | new_lab_loinc 
+-- | -- 
 SARS-CoV-2| NAA	94309-2
 Abbott SARS-CoV-2 Ab, IgG |	94563-4
 SARS-CoV-2 Specimen Source |	94309-2
