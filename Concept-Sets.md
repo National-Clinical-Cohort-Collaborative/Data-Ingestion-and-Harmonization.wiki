@@ -5,7 +5,7 @@ Once you are satisfied with your concept set, **create a wiki page** for it, and
 * Include a link to the Palantir code that is most appropriate. (Note: access to our wiki page does NOT automatically provide the user with access to Palantir. Please see the appropriate team for such access.)
 * Include on the page, as well, any issues that have arisen from your analysis. Do notify the DI&H team in particular if there are issues for them to deal with before the data set gets to Palantir.)
 
-Variable | Data Type | Owner | Concept Sets
+Variable | Data Type | Peer Review | Concept Sets
 -- | -- | -- | --
 Age, mean +/- SD | Qn | Cohort Paper |  [Age wiki page](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Age)
 Sex: Male | Nom | Cohort Paper |  
