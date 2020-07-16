@@ -64,8 +64,3 @@ We are working to achieve gross mapping sufficient for the current level of soph
 |no information|46237210|[No information](https://athena.ohdsi.org/search-terms/terms/46237210)|
 
 
-| dataPartnerID | CDM     | CDM VERSON | LastUpdateDate |
-| ------------- | ------- | ---------- |:--------------:|
-| 1000          | PCORNET | 5.1        |   14-JUL-20    |
-|2000|PCORNET | 5.1 | 14-JUL-20    |
-
