@@ -8,21 +8,9 @@ Once you are satisfied with your concept set, **create a wiki page** for it, and
 Variable | Data Type | Peer Review | Concept Sets
 -- | -- | -- | --
 Age, mean +/- SD | Qn | Cohort Paper |  [Age wiki page](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Age)
-Sex: Male | Nom | Cohort Paper |  
-Sex: Female | Nom | Cohort Paper |  
-Sex: Unknown | Nom | Cohort Paper |  
-Race: Black or African American | Nom | Cohort Paper |  
-Race: White | Nom | Cohort Paper |  
-Race: Asian | Nom | Cohort Paper |  
-Race: Native American/Alaskan | Nom | Cohort Paper |  
-Race: Native Hawaiian or Other Pacific Islander | Nom | Cohort Paper |  
-Race: Other | Nom | Cohort Paper |  
-Race: Not stated | Nom | Cohort Paper |  
-Race: Unknown | Nom | Cohort Paper |  
-Ethnicity: Hispanic | Nom | Cohort Paper |  
-Ethnicity: Not Hispanic | Nom | Cohort Paper |  
-Ethnicity: Not stated | Nom | Cohort Paper |  
-Ethnicity: Unknown | Nom | Cohort Paper |  
+Sex | Nom | Cohort Paper |  
+Race | Nom | Cohort Paper |  
+Ethnicity | Nom | Cohort Paper |  
 Insurance Payer | Nom | Cohort Paper |  
 Smoking Status(?) | Nom | Cohort Paper | May be a phenotype
 SARS-CoV-2 PCR tests, median (IQR) | Qn/Nom | Cohort Paper | Complex time course
