@@ -81,6 +81,8 @@ Transfusion FFP | Nom/Dose |   |  
 Transfusion PRBC | Nom/Dose |   |  
 Depression | Value set |   |  
   |   |   |  
+Pneumonia | Concept set | | [Palantir](https://unite.nih.gov/workspace/hubble/exploration/current?objectId=ri.phonograph2-objects.main.object.233ad8e8-1580-4048-a18a-ebb2eb708a9e)
+ | | |
 Heterogeneity metrics (Carlos Saez) |   | Applicable methods |  
 Luijkens, 2018 |   | Applicable methods |  
 COVID Phenotype |   | Cohort paper | May be time dependent
