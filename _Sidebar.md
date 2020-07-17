@@ -2,11 +2,13 @@
 [Welcome to the Data Ingestion And Data Harmonization Wiki!](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Welcome-to-the-Data-Ingestion-And-Data-Harmonization-Wiki!)
 - [Process Overview](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Process-Overview)
 - [DataSet Contents and DataSet Manifest Structure](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/DataSet-Contents-and-DataSetManifest-Structure)
-- [DataSet Release Note 7 July 2020](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/DataSet-Release-Note-7-July-2020)
 - [DataSet Submission Format](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/DataSet-submission-Format)
 - [Ingestion Workflow](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Ingestion-Workflow)
 - [N3CID global domain id](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/N3CID---global-domain-id)
 - [COVID19 LOINC CODE CORRECTED](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/COVID19-LOINC--Corrected)
+
+Release Notes
+- [DataSet Release Note 7 July 2020](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/DataSet-Release-Note-7-July-2020)
 - [DataSet Release Note 14 July 2020](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Dataset-Release-Note-14-July-2020)
 
 [Palantir Data Characterization Process](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/issues/64)
