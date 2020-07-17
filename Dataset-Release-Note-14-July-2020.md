@@ -40,7 +40,7 @@ Qualitative results are an important aspects of the lab measures. In our scenari
 We are working to achieve gross mapping sufficient for the current level of sophistication in our users to be able to recognize positive and negatives, but that we are also anticipating a more refined perspective from the researchers in the future to be able to discern temporarily and thus are accommodating that by also preserving the original values.
 
 
-|      Qualatitive results          | Concept ID    |Name for the Concept ID                    |
+|      Qualititive results          | Concept ID    |Name for the Concept ID                    |
 |----------------|-------------------------------|-----------------------------|
 |positive|45884084            |[Positive](https://athena.ohdsi.org/search-terms/terms/45884084)           |
 |negative      |45878583          |[Negative](https://athena.ohdsi.org/search-terms/terms/45878583)           |
