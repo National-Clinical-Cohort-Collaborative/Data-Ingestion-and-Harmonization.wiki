@@ -1,20 +1,21 @@
 
 # Data Ingestion and Harmonization Process Overview
 
-* 1. Receive data and reply a “data-received" handshake notification confirming data has been received. Dataset details are noted on the manifest.csv
+* Receive data and reply a “data-received" handshake notification confirming data has been received. Dataset details are noted on the manifest.csv
 
-* 1. Reconstitute the CDM data into native database structure.
+* Reconstitute the CDM data into native database structure.
+ * Apply COVID-19 specific code translation/ harmonization
 
 * tbd: generate drug_era, dose_era, condition_era derived tables.
-* 1. Run CDM specific data quality checks – conduct baseline data integrity checks, at minimum check the data counts. Notify "data-ready-for-ingestion" status.
+* Run CDM specific data quality checks – conduct baseline data integrity checks, at minimum check the data counts. Notify "data-ready-for-ingestion" status.
 
-* 1. Check the currency of the value sets and map them into OMOP vocabulary, build value sets crosswalk tables for ETL process
+* Check the currency of the value sets and dynamically generate the code look up table to map them into OMOP vocabulary.
+* Run ETL using the value set crosswalk table into OMOP database structure.
 
-* 1. Run ETL using the value set crosswalk table into OMOP database structure.
-* 1. Apply COVID-19 specific code translation/ harmonization. 
 
-* 1. Run OMOP Data Characterization (DC) query to validate the data for final “data-accepted-for-research” status.
+* Run OMOP Data Characterization (DC) query to validate the data for final “data-accepted-for-research” status.
 
-* 1. Contribute the dataset into N3C FedHub data repository.
+* Contribute the dataset into N3C FedHub data repository.
+* Contributd the dataset into N3C FedHub safe Harbor data repository using the Safe Harbor rules.
 
-* 1. Provide OMOP DC dashboard metrics on N3C FedHub data repository.
+* Provide OMOP DC dashboard metrics on N3C FedHub data outbound folder for the data Partner access.
