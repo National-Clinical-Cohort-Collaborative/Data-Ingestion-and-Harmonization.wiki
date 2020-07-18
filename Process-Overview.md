@@ -18,4 +18,4 @@
 * Contribute the dataset into N3C FedHub data repository.
 * Contributd the dataset into N3C FedHub safe Harbor data repository using the Safe Harbor rules.
 
-* Provide OMOP DC dashboard metrics on N3C FedHub data outbound folder for the data Partner access.
+* Provide OMOP DC dashboard metrics on N3C FedHub data SFTP outbound folder for data Partner's access.
