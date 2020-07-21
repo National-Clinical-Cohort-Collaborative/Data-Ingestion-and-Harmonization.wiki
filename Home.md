@@ -8,7 +8,9 @@ Authors: Davera Gabriel, Stephanie Hong, Dazhi Jiao, Richard Zhu, Tanner Zhang, 
 
 This wiki houses all of the documentation for the current work-in-progress version as well as changes added with each mile-stone phases. You can find a pdf added to work-in-progress and pre-release with a historical references. We will keep version of the wiki as it is being defined. 
 
-The sidebar to the right links to resources about the ingestion process (sites→Palantir) and about the Data Characterization (LDS→Safe Harbor).
+The sidebar to the right links to resources about the ingestion process (sites→Palantir).
+
+A publicly-available record of post-mapping and Palantir-based data characterization is available in this [Google Sheet](https://docs.google.com/spreadsheets/d/1rvopQB5ZAzlGfajKvLFFNxRZ-HyYpupX4nt0OkQBhtk/edit#gid=0).
 
 
 
