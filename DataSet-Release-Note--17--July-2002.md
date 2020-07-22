@@ -1,2 +1,3 @@
-* Corrected - AV - ambulatory visit mapped to ambulance visit. - Corrected to use the outpatient concept id for all PCORnet CDM.
+* Corrected - AV - ambulatory visit mapped to ambulance visit.
+- use the outpatient concept id for all PCORnet CDM.
 [issue resolved link] (https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/issues/65)
