@@ -1,5 +1,5 @@
 * Site: 3000 - Asked sites to 
-> 1. address the multi mapped concept ids for a given term
+> 1. address the multi mapped concept ids for a given term.
 > 2. about the negative visit duration. 
 * Site: 7000 - Fixed multi concept id map issue within domain map table
 * Site: 6000 - Categorical result qual not set properly in the measurement domain as result qual as value as concept id
