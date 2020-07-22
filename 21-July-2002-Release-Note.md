@@ -4,13 +4,13 @@
 
 * Site: 1000 - Need to verify - following questions regarding units for T3 pending 
 
-* Name:	plausibleValueLow
-Description:	For the combination of CONCEPT_ID 3010340 (Triiodothyronine (T3) [Mass/volume] in Serum or Plasma) and UNIT_CONCEPT_ID 8842 (nanogram per milliliter), the number and percent of records that have a value less than 6.00e+01. (Threshold=5%).
-* Level:	CONCEPT
-* Table:	MEASUREMENT
-* Field:	MEASUREMENT_CONCEPT_ID
-* Concept Id:	3010340
-* Unit Concept Id:	8842
-* *# Rows Violated:	1247
-* *% Rows Violated:	99.68%
-* *# Denominator Rows:	1251
+> * Name:	plausibleValueLow
+> Description:	For the combination of CONCEPT_ID 3010340 (Triiodothyronine (T3) [Mass/volume] in Serum or Plasma) and UNIT_CONCEPT_ID 8842 (nanogram per milliliter), the number and percent of records that have a value less than 6.00e+01. (Threshold=5%).
+> > * Level:	CONCEPT
+> > * Table:	MEASUREMENT
+> > * Field:	MEASUREMENT_CONCEPT_ID
+> > * Concept Id:	3010340
+> > * Unit Concept Id:	8842
+> > * *# Rows Violated:	1247
+> > * *% Rows Violated:	99.68%
+> > * *# Denominator Rows:	1251
