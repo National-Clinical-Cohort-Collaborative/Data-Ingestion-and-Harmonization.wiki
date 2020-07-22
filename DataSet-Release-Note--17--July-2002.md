@@ -1,0 +1,1 @@
+* Corrected - AV - ambulatory visit mapped to ambulance visit. - Corrected to use the outpatient concept id.
