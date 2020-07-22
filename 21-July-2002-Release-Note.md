@@ -1,9 +1,10 @@
 * Site: 3000 - Asked sites to address the multi mapped concept ids for a given term and negative visit duration. 
 * Site: 7000 - Fixed multi concept id map issue 
 * Site: 6000 - categorical result qual not set properly in the measurement domain
-* Site: 1000 - Need to verify - pending 
 
-Name:	plausibleValueLow
+* Site: 1000 - Need to verify - following questions regarding units for T3 pending 
+
+* Name:	plausibleValueLow
 Description:	For the combination of CONCEPT_ID 3010340 (Triiodothyronine (T3) [Mass/volume] in Serum or Plasma) and UNIT_CONCEPT_ID 8842 (nanogram per milliliter), the number and percent of records that have a value less than 6.00e+01. (Threshold=5%).
 Level:	CONCEPT
 Table:	MEASUREMENT
