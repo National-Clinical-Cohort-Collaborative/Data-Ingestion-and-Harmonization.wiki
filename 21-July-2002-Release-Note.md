@@ -10,6 +10,6 @@ Table:	MEASUREMENT
 Field:	MEASUREMENT_CONCEPT_ID
 Concept Id:	3010340
 Unit Concept Id:	8842
-# Rows Violated:	1247
-% Rows Violated:	99.68%
-# Denominator Rows:	1251
+*# Rows Violated:	1247
+*% Rows Violated:	99.68%
+*# Denominator Rows:	1251
