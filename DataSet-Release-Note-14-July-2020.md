@@ -1,5 +1,4 @@
 
-# DataSet Release Date: 14 July 2020
 
 Datasets released to the Palantir foundry includes three OMOP data sources and four PCORnet sources.
 
