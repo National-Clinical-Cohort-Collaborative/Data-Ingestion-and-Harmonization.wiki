@@ -1,10 +1,10 @@
-* Site: 3000 - Asked sites to 
+* Site:- Asked sites to 
 > 1. address the multi mapped concept ids for a given term.
 > 2. about the negative visit duration. 
-* Site: 7000 - Fixed multi concept id map issue within domain map table
-* Site: 6000 - Categorical result qual not set properly in the measurement domain as result qual as value as concept id
-* Site: 1000 - Contains Encounter data with future dates : 58 records.
-* Site: 1000 - Need to decide the official unit of measure for a given lab results ( both numerical and categorical ) 
+* Site: - Fixed multi concept id map issue within domain map table
+* Site: - Categorical result qual not set properly in the measurement domain as result qual as value as concept id
+* Site: - Contains Encounter data with future dates : 58 records.
+* Site: - Need to decide the official unit of measure for a given lab results ( both numerical and categorical ) 
 > Need to verify - following question regarding units for T3 pending question. There are many other cases to consider.
 
 > * Name:	plausibleValueLow
