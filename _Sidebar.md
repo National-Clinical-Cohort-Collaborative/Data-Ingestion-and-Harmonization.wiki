@@ -5,16 +5,16 @@
 
 DataSet Release Notes
 
- -[21 July 2020](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/DataSet-Release-Note---21-July-2002)
- -[17 July 2020](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/DataSet-Release-Note--17--July-2002)
- -[14 July 2020](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/DataSet-Release-Note-14-July-2020)
- -[7 July 2020](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/DataSet-Release-Note-7-July-2020)
+ -[21 July 2020](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/DataSet-Release-Note---21-July-2002)  
+ -[17 July 2020](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/DataSet-Release-Note--17--July-2002)  
+ -[14 July 2020](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/DataSet-Release-Note-14-July-2020)  
+ -[7 July 2020](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/DataSet-Release-Note-7-July-2020)  
 
 [Ingestion Workflow](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Ingestion-Workflow)
 
- -[Process Overview](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Process-Overview)
- -[DataSet Submission Format](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/DataSet-submission-Format)
- -[N3CID Global Domain ID](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/N3CID---global-domain-id)
- -[PCORnet Encounter terms cross walk table](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/PCORnet-Encounter-terms-cross-walk-table)
- -[COVID-19 LOINC corrected](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/COVID19-LOINC-code--corrected)
+ -[Process Overview](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Process-Overview)  
+ -[DataSet Submission Format](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/DataSet-submission-Format)  
+ -[N3CID Global Domain ID](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/N3CID---global-domain-id)  
+ -[PCORnet Encounter terms cross walk table](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/PCORnet-Encounter-terms-cross-walk-table)  
+ -[COVID-19 LOINC corrected](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/COVID19-LOINC-code--corrected)  
 
