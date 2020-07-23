@@ -1,4 +1,5 @@
 [Home](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki)
+
 [Welcome!](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Welcome-to-the-Data-Ingestion-And-Data-Harmonization-Wiki!)
 
 [DataSet/Manifest Contents and Structures](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/DataSet-Contents-and-DataSetManifest-Structure)
