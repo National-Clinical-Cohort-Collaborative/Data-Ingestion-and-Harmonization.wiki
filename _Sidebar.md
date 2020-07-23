@@ -17,5 +17,5 @@ DataSet Release Notes
 * [COVID-19 LOINC corrected](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/COVID19-LOINC-code--corrected)
 
 [Data Quality Public Worksheet](https://docs.google.com/spreadsheets/d/1rvopQB5ZAzlGfajKvLFFNxRZ-HyYpupX4nt0OkQBhtk/edit#gid=802192457)
-> Includes Overviw, PreRelease Variable Punchlist, References for creating phenotypes.  
+> Includes Overview, PreRelease Variable Punchlist, References for creating phenotypes.  
 
