@@ -25,8 +25,11 @@
 | DELTA_TIME          | NUMBER |
 | INSERT_DATETIME     | DATE                   |
 
-`select person_id,data_partner_id,create_date, `
+`select `
+`person_id,`
+`data_partner_id,`
 `trunc((DBMS_RANDOM.VALUE()-0.5)*360,0) as delta_date,`
-`trunc((DBMS_RANDOM.VALUE()-0.5)*360,0) as delta_time`
+`trunc((DBMS_RANDOM.VALUE()-0.5)*360,0) as delta_time,`
+`sysdate as insert_datetime`
 `from n3c_person;`
 
