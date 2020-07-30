@@ -23,4 +23,4 @@ Known Issues:
 
 2.	The “flavors of null” issue. This is a known issue. We may choose to change these values in the future for the current concept id values used for Unknown, No Information, Other. 
 
-3. We have not yet applied the logic to add LOINC codes to the uncoded COVID tests.
+3. We have not yet applied the logic to correct the un-coded LOINC codes to correct OMOP concept ids, i.e. COVID-19 tests.
