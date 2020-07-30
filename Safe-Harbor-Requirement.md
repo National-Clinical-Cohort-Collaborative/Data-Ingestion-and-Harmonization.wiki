@@ -22,3 +22,33 @@
 `from n3c_person;`
 
 * Function: fn_shiftdatetime
+`create or replace function fn_shiftdatetime `
+`(`
+  `input_date in date `
+`, input_datetime in date  `
+`, input_time_varchar in varchar2 `
+`, delta_date in number `
+`, delta_time in number `
+`) `
+`return date as `
+    `rt_shift_datetime date := '';`
+`begin`
+    `if length(input_time_varchar) > 0 then`
+        `-- step 1: time shift with fuzz for passing string time`
+        `rt_shift_datetime := TO_TIMESTAMP(to_char(input_date,'YYYY-MM-DD') || ' ' || input_time_varchar, 'YYYY-MM-DD HH24:MI') `
+        `+ delta_time/1440`
+        `+ trunc((DBMS_RANDOM.VALUE()-0.5)*20,0)/1440;`
+    `elsif length(input_datetime) > 0 then`
+        `-- step 1: time shift with fuzz for passing timestamp`
+        `rt_shift_datetime := input_datetime`
+        `+ delta_time/1440`
+        `+ trunc((DBMS_RANDOM.VALUE()-0.5)*20,0)/1440;`
+    `else`
+        `rt_shift_datetime := input_date;`
+    `end if;`
+    
+    `-- step 2: date shift`
+    `rt_shift_datetime := rt_shift_datetime + delta_date;`
+    
+  `return rt_shift_datetime;`
+`end fn_shiftdatetime;`
