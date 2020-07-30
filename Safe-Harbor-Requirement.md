@@ -16,10 +16,10 @@
 
 * Following structure is maintained per n3c person :
 
-person_id,data_partner_id,create_date, 
+> person_id,data_partner_id,create_date, 
 
-trunc((DBMS_RANDOM.VALUE()-0.5)*360,0) as delta_date,
+> trunc((DBMS_RANDOM.VALUE()-0.5)*360,0) as delta_date,
 
-trunc((DBMS_RANDOM.VALUE()-0.5)*360,0) as delta_time
+> trunc((DBMS_RANDOM.VALUE()-0.5)*360,0) as delta_time
 
-from n3c_person;
+> from n3c_person;
