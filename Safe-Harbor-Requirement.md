@@ -14,12 +14,11 @@
 
 * The time/date offsets number is stored per patient with the respective N3C ID to be consistently applied in the subsequent payload. 
 
-* Following structure is maintained per n3c person :
+* Following structure is maintained per n3c person: 
 
-> person_id,data_partner_id,create_date, 
+`select person_id,data_partner_id,create_date, `
+`trunc((DBMS_RANDOM.VALUE()-0.5)*360,0) as delta_date,`
+`trunc((DBMS_RANDOM.VALUE()-0.5)*360,0) as delta_time`
+`from n3c_person;`
 
-> trunc((DBMS_RANDOM.VALUE()-0.5)*360,0) as delta_date,
-
-> trunc((DBMS_RANDOM.VALUE()-0.5)*360,0) as delta_time
-
-> from n3c_person;
+* Function: fn_shiftdatetime
