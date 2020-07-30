@@ -28,6 +28,7 @@
 `select `
 `person_id,`
 `data_partner_id,`
+`person_source_id,`
 `trunc((DBMS_RANDOM.VALUE()-0.5)*360,0) as delta_date,`
 `trunc((DBMS_RANDOM.VALUE()-0.5)*360,0) as delta_time,`
 `sysdate as insert_datetime`
