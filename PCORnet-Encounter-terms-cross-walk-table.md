@@ -57,3 +57,26 @@
 | CONDITION_STATUS | OT | OT=Other | LOINC | 45878142 |
 | CONDITION_STATUS | RS | RS=Resolved | LOINC | 45878552 |
 | CONDITION_STATUS | UN | UN=Unknown | LOINC | 45877986 |
+
+
+
+### DIAGNOSIS
+| CDM_COLUMN_NAME | SRC_CODE | SRC_DESCRIPTION | TARGET_DOMAIN_ID | TARGET_CONCEPT_ID |
+| ------ | ------ | ------ | ------ | ------ | 
+| PDX | OT | OT=Other | NA | 45878142 | 
+| PDX | UN | UN=Unknown| NA | 45878142 | 
+| PDX | P | P=Principal| NA | 4307107 | 
+| PDX | S | S=Secondary| NA | 4309641 | 
+| PDX | NI | NI=No  information| NA | 45878142 | 
+| dx_origin | NI | NI=No information | NA | 45878142 | 
+| dx_origin | OT | OT=Other | NA | 45878142 | 
+| dx_origin | UN | UN=Unknown | NA | 45878142 | 
+
+
+### VITAL
+| CDM_COLUMN_NAME | SRC_CODE | SRC_DESCRIPTION | TARGET_DOMAIN_ID | TARGET_CONCEPT_ID |
+| ------ | ------ | ------ | ------ | ------ | 
+| DIASTOLIC_BP_POSITION | OT  | OT=Other | Meas Value | 45878142 |
+| DIASTOLIC_BP_POSITION | UN  | UN=Unknown | Meas Value | 45877986 | 
+| SYSTOLIC_BP_POSITION | OT  | OT=Other | Meas Value | 45878142 |
+| SYSTOLIC_BP_POSITION | UN  | UN=Unknown | Meas Value | 45877986 | 
