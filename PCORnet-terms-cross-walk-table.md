@@ -110,4 +110,31 @@
 | RACE | OT	| Other | Race | 45878142 |
 | RACE | NI | NI | Race | 45878142 | 
 
+### P2O_ADMITTING_SOURCE_XWALK
 
+| CDM_SOURCE | CDM_TBL | CDM_COLUMN_NAME | SRC_CODE | SRC_DESCRIPTION | TARGET_DOMAIN_ID | TARGET_CONCEPT_ID |
+| ------ | ------ | ------ | ------ | ------ | ------ | ------ |
+|  PCORnet  |  ENCOUNTER  |  ADMITTING_SOURCE | OT |  Other |  Meas Value |  45878142  |
+
+  
+
+### P2O_Death_Term_Xwalk
+| CDM_SOURCE | CDM_TBL | CDM_COLUMN_NAME | SRC_CODE | SRC_DESCRIPTION | TARGET_DOMAIN_ID | TARGET_CONCEPT_ID |
+| ------ | ------ | ------ | ------ | ------ | ------ | ------ |
+|  PCORnet | DEATH | DEATH_SOURCE | S | State  Death  files | Type Concept | 32518 |
+
+  
+
+### P2O_Demo_Term_Xwalk
+| CDM_SOURCE | CDM_TBL | CDM_COLUMN_NAME | SRC_CODE | SRC_DESCRIPTION | TARGET_DOMAIN_ID | TARGET_CONCEPT_ID |
+| ------ | ------ | ------ | ------ | ------ | ------ | ------ |
+| PCORnet | DEMOGRAPHIC | PAT_PREF_LANGUAGE_SPOKEN | SRP  | Serbian | Observation | 4256749 |
+
+  
+
+### P2O_Discharge_Status_Xwalk
+| CDM_SOURCE | CDM_TBL | CDM_COLUMN_NAME | SRC_CODE | SRC_DESCRIPTION | TARGET_DOMAIN_ID | TARGET_CONCEPT_ID |
+| ------ | ------ | ------ | ------ | ------ | ------ | ------ |
+| PCORnet | ENCOUNTER | DISCHARGE_STATUS | RS | Residential  Facility | Visit | 8957 |
+
+  
