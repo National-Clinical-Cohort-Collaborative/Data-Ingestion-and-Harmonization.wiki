@@ -82,7 +82,6 @@
 | SYSTOLIC_BP_POSITION | UN  | UN=Unknown | Meas Value | 45877986 | 
 
   
-
 ### DEMOGRAPHIC
 | CDM_COLUMN_NAME | SRC_CODE | SRC_DESCRIPTION | TARGET_DOMAIN_ID | TARGET_CONCEPT_ID |
 | ------ | ------ | ------ | ------ | ------ | ------ | 
@@ -108,3 +107,4 @@
 | RACE | UN | Unknown | Race | 45877986 |
 | RACE | OT	| Other | Race | 45878142 |
 | RACE | NI | NI | Race | 45878142 | 
+
