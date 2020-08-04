@@ -97,4 +97,15 @@
 | SEX | NI | NI=No  information, unknown | Gender | 0 | 
 | SEX | OT | other | Gender | 0 |
 | SEX | UN | unknown | Gender | 0 |
+| RACE | 06 | 06=Multiple  race, 2131-1 | Race | 45878142 |
+| RACE | 01 | 01=American  Indian  or  Alaska  Native, 1002-5 | Race | 8657 |
+| RACE | 02 | 02=Asian, 2028-9 | Race | 8515 |
+| RACE | 03 | 03=Black  or  African  American, 2054-5 | Race | 8516 |
+| RACE | 04 | 04=Native  Hawaiian  or  Other  Pacific  Islander, 2076-8 | Race | 8557 |
+| RACE | 05 | 05=White, 2106-3 | Race | 8527 |
+| RACE | 07 | 07=Refuse  to  answer, (null) | Race | 0 |
+| RACE | UN | Unknown | Race | 45877986 |
+| RACE | OT	| Other | Race | 45878142 |
+| RACE | NI | NI | Race | 45878142 | 
+
 
