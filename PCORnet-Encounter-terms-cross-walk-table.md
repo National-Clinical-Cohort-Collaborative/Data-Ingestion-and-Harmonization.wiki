@@ -85,25 +85,25 @@
 ### DEMOGRAPHIC
 | CDM_COLUMN_NAME | SRC_CODE | SRC_DESCRIPTION | TARGET_DOMAIN_ID | TARGET_CONCEPT_ID |
 | ------ | ------ | ------ | ------ | ------ | ------ | 
-| HISPANIC | Y | Y=Yes, 2135-2 | Ethnicity | 38003563 |
-| HISPANIC | N | N=No, 2186-5 | Ethnicity | 38003564 |
+| HISPANIC | Y | Y=Yes 2135-2 | Ethnicity | 38003563 |
+| HISPANIC | N | N=No 2186-5 | Ethnicity | 38003564 |
 | HISPANIC | NI | No Information | Ethnicity | 46237210 |
 | HISPANIC | OT | Other | Ethnicity | 45878142 |
 | HISPANIC | R | Refuse to answer | Ethnicity | 0 |
 | HISPANIC | UN | Unknown | Ethnicity | 45877986 |
 | SEX | M | male | Gender | 8507 |
 | SEX | F | female | Gender | 8532 |
-| SEX | A | (null), A=Ambiguous | Gender | 0 | 
+| SEX | A | (null) A=Ambiguous | Gender | 0 | 
 | SEX | NI | NI=No  information, unknown | Gender | 0 | 
 | SEX | OT | other | Gender | 0 |
 | SEX | UN | unknown | Gender | 0 |
-| RACE | 06 | 06=Multiple  race, 2131-1 | Race | 45878142 |
-| RACE | 01 | 01=American  Indian  or  Alaska  Native, 1002-5 | Race | 8657 |
-| RACE | 02 | 02=Asian, 2028-9 | Race | 8515 |
-| RACE | 03 | 03=Black  or  African  American, 2054-5 | Race | 8516 |
-| RACE | 04 | 04=Native  Hawaiian  or  Other  Pacific  Islander, 2076-8 | Race | 8557 |
-| RACE | 05 | 05=White, 2106-3 | Race | 8527 |
-| RACE | 07 | 07=Refuse  to  answer, (null) | Race | 0 |
+| RACE | 06 | 06=Multiple  race 2131-1 | Race | 45878142 |
+| RACE | 01 | 01=American  Indian  or  Alaska  Native 1002-5 | Race | 8657 |
+| RACE | 02 | 02=Asian 2028-9 | Race | 8515 |
+| RACE | 03 | 03=Black  or  African  American 2054-5 | Race | 8516 |
+| RACE | 04 | 04=Native  Hawaiian  or  Other  Pacific  Islander 2076-8 | Race | 8557 |
+| RACE | 05 | 05=White 2106-3 | Race | 8527 |
+| RACE | 07 | 07=Refuse  to  answer (null) | Race | 0 |
 | RACE | UN | Unknown | Race | 45877986 |
 | RACE | OT	| Other | Race | 45878142 |
 | RACE | NI | NI | Race | 45878142 | 
