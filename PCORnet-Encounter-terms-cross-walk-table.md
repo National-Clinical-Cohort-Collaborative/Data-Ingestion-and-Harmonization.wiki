@@ -2,7 +2,7 @@
 ### Encounter
 ### Encounter
 | CDM_COLUMN_NAME | SRC_CODE | SRC_DESCRIPTION | TARGET_DOMAIN_ID | TARGET_CONCEPT_ID |
-|:------ :| :------: |: ------ :|: ------: | :------ :|
+|-------------|--------------|------------|----------------|-------------|
 |  ADMITTING_SOURCE | OT |  Other |  Meas Value |  45878142  |
 | DISCHARGE_STATUS | RS | Residential  Facility | Visit | 8957 |
 | FACILITY_TYPE | FREE_STANDING_AMBULATORY_SURGERY_FACILITY | CLINIC|CENTER_AMBULATORY_OUTPATIENT_CARE-subset | Visit | 8883 |
