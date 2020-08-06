@@ -17,6 +17,7 @@ DataSet Release Notes
 * [DataSet Submission Format](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/DataSet-submission-Format)  
 * [N3CID Global Domain ID](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/N3CID---global-domain-id)  
 * [PCORnet terms cross walk table](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/PCORnet-terms-cross-walk-table)  
+* [ACT: Additional Mapping info](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/ACT-CDM-OBSERVATION_FACT-domain-mapping-logic-for-measurement-Target)
 * [COVID-19 LOINC corrected](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/COVID19-LOINC-code--corrected)
 * [Safe Harbor Requirement](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Safe-Harbor-Requirement)
 
