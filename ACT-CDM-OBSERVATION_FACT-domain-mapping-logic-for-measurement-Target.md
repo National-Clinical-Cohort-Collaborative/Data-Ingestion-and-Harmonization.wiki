@@ -10,4 +10,4 @@ Following additional logic applied in mapping transformation.
 | range low  |  set to 0, not used in ACT |
 |range high|  set to 0, not used in ACT |
 
-**special thank you to Michele Morris for providing this logic.
+**Special thank you to Michele Morris for providing this logic.
