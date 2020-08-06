@@ -1,4 +1,4 @@
-
+Following additional logic applied in mapping transformation.
 # ACT CDM OBSERVATION_FACT Domain - Measurement Target
 | measurement columns                 | mapping logic   |
 |:----------------------------------- |:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
