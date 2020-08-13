@@ -22,6 +22,7 @@ DataSet Release Notes
 * [ACT: Additional Mapping info](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/ACT-CDM-OBSERVATION_FACT-domain-mapping-logic-for-measurement-Target)
 * [COVID-19 LOINC corrected](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/COVID19-LOINC-code--corrected)
 * [Safe Harbor Requirement](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Safe-Harbor-Requirement)
+* [type_concept_id default values](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/type_concept_id-default-values)
 
 [Data Quality Public Worksheet](https://docs.google.com/spreadsheets/d/1rvopQB5ZAzlGfajKvLFFNxRZ-HyYpupX4nt0OkQBhtk/edit#gid=802192457)
 > Includes Overview, PreRelease Variable Punchlist, References for creating phenotypes.  
