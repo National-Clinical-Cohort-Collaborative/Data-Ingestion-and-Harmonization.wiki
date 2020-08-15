@@ -15,7 +15,7 @@ use the following set of columns to identify the unique row: patient_id,encounte
 For example, multiple source rx_code exist for the same patient on a same encounter that is mapped to the same rx_code.
 
 |     rx_code | mapped_code |
-| -----------:|:----------- |
+| :-----------:|:-----------: |
 | UNMC-897696 | 3423        |
 | UNMC-225549 | 3423        |
 | UNMC-203177 | 3423        |
