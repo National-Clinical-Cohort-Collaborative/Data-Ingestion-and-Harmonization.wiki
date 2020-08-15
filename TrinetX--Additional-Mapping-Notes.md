@@ -12,7 +12,8 @@ Missing VS mappings from the Mapping document and incrementally added ETL rules 
 
 * Medication table - rx_code can contain different src code.
 use the following set of columns to identify the unique row: patient_id,encounter_id,rx_code,rx_source, start_date,mapped_code_system,mapped_code from the medication table where mapped_code is not null. 
-For example, multiple source rx_code exist for the same patient on a same encounter that is mapped to the same rx_code: 
+For example, multiple source rx_code exist for the same patient on a same encounter that is mapped to the same rx_code.
+
 |     rx_code | mapped_code |
 | -----------:|:----------- |
 | UNMC-897696 | 3423        |
