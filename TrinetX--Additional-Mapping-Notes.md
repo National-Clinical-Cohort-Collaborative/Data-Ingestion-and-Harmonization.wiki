@@ -1,6 +1,7 @@
 Missing VS mappings from the Mapping document and incrementally added ETL rules for TrinetX data is be documented here. 
 * UMLS:HL7V3.0:VisitType:AMB	Visit: Field	- use 9202 Ambulatory Visit
 * UMLS:HL7V3.0:VisitType:EMER	Visit: Field	- use 9203 Emergency Department Visit
+* Reference: https://www.hl7.org/fhir/v3/ActEncounterCode/vs.html
 
 * No pk field is present in the TrinetX tables. We will be adding the pk field column to Diagnosis, Lab_result, Medication, Procedures table. 
 * Uniqueness -TrinetX does not enforce uniqueness of the data in Diagnosis, Lab_result, Medication, Procedure tables. For example, a patient receiving the same drug twice in the same day or getting the same lab test every 30 minute can be a real scenario.  Unlike the medication table, in Diagnosis table, same diagnosis code for the same patient and on the same encounter date should not be entered twice as that is considered duplicate row. (per meeting with Matvey on Aug.13th tech Q&A session). Each columns in the table will need to be investigated in order to define which columns should be used to generate a pk field.
