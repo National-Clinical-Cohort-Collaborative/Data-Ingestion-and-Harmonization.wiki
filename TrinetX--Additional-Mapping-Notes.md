@@ -2,7 +2,7 @@ Missing VS mappings from the Mapping document and incrementally added ETL rules 
 * UMLS:HL7V3.0:VisitType:AMB	Visit: Field	- use 9202 Ambulatory Visit
 * UMLS:HL7V3.0:VisitType:EMER	Visit: Field	- use 9203 Emergency Department Visit
 
-* No pk field is present in the TrinetX tables. 
+* No pk field is present in the TrinetX tables. We will be adding the pk field column to Diagnosis, Lab_result, Medication, Procedures table. 
 * Uniqueness -TrinetX does not enforce uniqueness of the data in Diagnosis, Lab_result, Medication, Procedure tables. For example, a patient receiving the same drug twice in the same day or getting the same lab test every 30 minute can be a real scenario. Each columns in the table will need to be investigated in order to define which columns should be used to generate a pk field. 
 * Following rules will be used to ETL TrinetX data: 
 1.	For all TrinetX table, de-dup using specific columns in the table. (Using all columns resulted in a duplicate row. )
