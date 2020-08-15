@@ -1,6 +1,12 @@
 * UMLS:HL7V3.0:VisitType:AMB	Visit: Field	- use 9202 Ambulatory Visit
 * UMLS:HL7V3.0:VisitType:EMER	Visit: Field	- use 9203 Emergency Department Visit
 
+* No pk field is present in the TrinetX tables. 
+* Uniqueness -TrinetX does not enforce uniqueness of the data in Diagnosis, Lab_result, Medication, Procedure tables. For example, a patient receiving the same drug twice in the same day or getting the same lab test every 30 minute can be a real scenario. Each columns in the table will need to be investigated in order to define which columns should be used to generate a pk field. 
+* Following rules will be used to ETL TrinetX data: 
+1.	For all TrinetX table, de-dup using specific columns in the table. (Using all columns resulted in a duplicate row. )
+2.	Create and assign a pk value for each row and use that to process the data. Use specific columns in the table to identify the uniqueness of the row.  TrinetX do not enforce uniqueness of the row in their table, as a result we are seeing duplicate rows in the data.
+
 
 * Medication table - rx_code can contain different src code.
-use the following set of columns to identify the unique row: patient_id,encounter_id,rx_code_system, rx_code,rx_description,rx_source, start_date,mapped_code_system,mapped_code from the medicaiton table.
+use the following set of columns to identify the unique row: patient_id,encounter_id,rx_code,rx_source, start_date,mapped_code_system,mapped_code from the medication table where mapped_code is not null. 
