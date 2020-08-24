@@ -10,4 +10,10 @@ Following additional logic applied in mapping transformation.
 | range low  |  set to 0, not used in ACT |
 |range high|  set to 0, not used in ACT |
 
+
+* If concept_cd = 
+ACT|LOCAL:REMDESIVIR 
+then 
+map to Drug_Exposure with 37499271 as the drug concept id.
+37499271	2284718	remdesivir	Ingredient	Standard	Valid	Drug	RxNorm
 **Special thank you to Michele Morris for providing this logic.
