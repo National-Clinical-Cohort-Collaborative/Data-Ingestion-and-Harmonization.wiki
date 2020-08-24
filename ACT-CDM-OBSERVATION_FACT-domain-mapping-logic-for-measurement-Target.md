@@ -16,4 +16,7 @@ ACT|LOCAL:REMDESIVIR
 then 
 map to Drug_Exposure with 37499271 as the drug concept id.
 37499271	2284718	remdesivir	Ingredient	Standard	Valid	Drug	RxNorm
+Insert using: 
+target domain= Drug
+target concept id = 37499271	
 **Special thank you to Michele Morris for providing this logic.
