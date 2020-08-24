@@ -10,7 +10,7 @@ Following additional logic applied in mapping transformation.
 | range low  |  set to 0, not used in ACT |
 |range high|  set to 0, not used in ACT |
 
-
+### NOTE ON LOCAL CODE MAPPINGS
 * If concept_cd = 
 ACT|LOCAL:REMDESIVIR 
 then 
