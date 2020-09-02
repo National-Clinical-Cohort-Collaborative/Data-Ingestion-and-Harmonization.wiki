@@ -5,6 +5,7 @@
 [DataSet/Manifest Contents and Structures](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/DataSet-Contents-and-DataSetManifest-Structure)
 
 DataSet Release Notes
+* [1.18.09012020](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/1.17.08312020-&-1.18.09012020)
 * [1.15.08282020](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/1.15.08282020)
 * [1.14.08272020](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/1.14.08272020)
 * [1.13.08262020](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/1.13.08262020)
