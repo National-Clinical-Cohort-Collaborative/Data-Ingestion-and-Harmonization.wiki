@@ -2,45 +2,45 @@
 ### Value Flag
 | CDM_COLUMN_NAME | SRC_CODE | SRC_DESCRIPTION | TARGET_DOMAIN_ID | TARGET_CONCEPT_ID |
 | ------ | ------ | ------ | ------ | ------ | 
-|       VALUEFLAG_CD|  @            |  novalue      |               |         0     |
-|       VALUEFLA     |  <            |  < Below      |               |         0     |
-|       VALUEFLA     |  >            |  > Above      |               |         0     |
-|       VALUEFLA     |  A            |  Abnormal     |  Meas Val     |  45878745     |
-|       VALUEFLA     |  AA           |  AA Very      |               |         0     |
-|       VALUEFLA     |  B            |  B Better     |               |         0     |
-|       VALUEFLA     |  BORDERLI     |  Borderli     |  Meas Val     |  45880922     |
-|       VALUEFLA     |  D            |  D Signif     |               |         0     |
-|       VALUEFLA     |  detected     |  detected     |  Meas Val     |  45877985     |
-|       VALUEFLA     |  E            |  Equal        |  Meas Val     |   4172703     |
-|       VALUEFLA     |  ELEVATED     |  Elevated     |  Meas Val     |   4328749     |
-|       VALUEFLA     |  G            |  Greater      |  Meas Val     |   4172704     |
-|       VALUEFLA     |  GE           |  Greater      |  Meas Val     |   4171755     |
-|       VALUEFLA     |  H            |  High         |  Meas Val     |  45876384     |
-|       VALUEFLA     |  HH           |  Critical     |               |  45876384     |
-|       VALUEFLA     |  I            |  I Interm     |               |         0     |
-|       VALUEFLA     |  inconclu     |  inconclu     |  Meas Val     |  45877990     |
-|       VALUEFLA     |  L            |  Low          |  Meas Val     |  45881666     |
-|       VALUEFLA     |  LE           |  Less tha     |  Meas Val     |   4171754     |
-|       VALUEFLA     |  LL           |  Critical     |               |  45881666     |
-|       VALUEFLA     |  MS           |  MS Moder     |               |         0     |
-|       VALUEFLA     |  N            |  Normal       |  Meas Val     |  45884153     |
-|       VALUEFLA     |  NEG          |  neg          |  Meas Val     |  45878583     |
-|       VALUEFLA     |  NEGATIVE     |  Negative     |  Meas Val     |  45878583     |
-|       VALUEFLA     |  NI           |  No  Info     |  Meas Val     |         0     |
-|       VALUEFLA     |  not dete     |  not dete     |  Meas Val     |  45880296     |
-|       VALUEFLA     |  OT           |  Other        |  Meas Val     |         0     |
-|       VALUEFLA     |  POS          |  pos          |  Meas Val     |  45884084     |
-|       VALUEFLA     |  POSITIVE     |  Positive     |  Meas Val     |  45884084     |
-|       VALUEFLA     |  presumpt     |  presumpt     |  Meas Val     |  45878583     |
-|       VALUEFLA     |  presumpt     |  presumpt     |  Meas Val     |  36715206     |
-|       VALUEFLA     |  R            |  R Resist     |               |         0     |
-|       VALUEFLA     |  S            |  S Suscep     |               |         0     |
-|       VALUEFLA     |  U            |  unknown      |  Meas Val     |         0     |
-|       VALUEFLA     |  UN           |  Unknown      |  Meas Val     |         0     |
-|       VALUEFLA     |  UNDETECT     |  Undetect     |  NA           |         0     |
-|       VALUEFLA     |  UNDETERM     |  Undeterm     |  Meas Val     |  45880649     |
-|       VALUEFLA     |  VS           |  VS Very      |               |         0     |
-|       VALUEFLA     |  W            |  W Worse-     |               |         0     |
+|       VALUEFLAG_CD            |  @            |  novalue      |               |         0     |
+|       VALUEFLAG_CD            |  <            |  < Below      |               |         0     |
+|       VALUEFLAG_CD            |  >            |  > Above      |               |         0     |
+|       VALUEFLAG_CD            |  A            |  Abnormal     |  Meas Val     |  45878745     |
+|       VALUEFLAG_CD            |  AA           |  AA Very      |               |         0     |
+|       VALUEFLAG_CD            |  B            |  B Better     |               |         0     |
+|       VALUEFLAG_CD            |  BORDERLI     |  Borderli     |  Meas Val     |  45880922     |
+|       VALUEFLAG_CD            |  D            |  D Signif     |               |         0     |
+|       VALUEFLAG_CD            |  detected     |  detected     |  Meas Val     |  45877985     |
+|       VALUEFLAG_CD            |  E            |  Equal        |  Meas Val     |   4172703     |
+|       VALUEFLAG_CD            |  ELEVATED     |  Elevated     |  Meas Val     |   4328749     |
+|       VALUEFLAG_CD            |  G            |  Greater      |  Meas Val     |   4172704     |
+|       VALUEFLAG_CD            |  GE           |  Greater      |  Meas Val     |   4171755     |
+|       VALUEFLAG_CD            |  H            |  High         |  Meas Val     |  45876384     |
+|       VALUEFLAG_CD            |  HH           |  Critical     |               |  45876384     |
+|       VALUEFLAG_CD            |  I            |  I Interm     |               |         0     |
+|       VALUEFLAG_CD            |  inconclu     |  inconclu     |  Meas Val     |  45877990     |
+|       VALUEFLAG_CD            |  L            |  Low          |  Meas Val     |  45881666     |
+|       VALUEFLAG_CD            |  LE           |  Less tha     |  Meas Val     |   4171754     |
+|       VALUEFLAG_CD            |  LL           |  Critical     |               |  45881666     |
+|       VALUEFLAG_CD            |  MS           |  MS Moder     |               |         0     |
+|       VALUEFLAG_CD            |  N            |  Normal       |  Meas Val     |  45884153     |
+|       VALUEFLAG_CD            |  NEG          |  neg          |  Meas Val     |  45878583     |
+|       VALUEFLAG_CD            |  NEGATIVE     |  Negative     |  Meas Val     |  45878583     |
+|       VALUEFLAG_CD            |  NI           |  No  Info     |  Meas Val     |         0     |
+|       VALUEFLAG_CD            |  not dete     |  not dete     |  Meas Val     |  45880296     |
+|       VALUEFLAG_CD            |  OT           |  Other        |  Meas Val     |         0     |
+|       VALUEFLAG_CD            |  POS          |  pos          |  Meas Val     |  45884084     |
+|       VALUEFLAG_CD            |  POSITIVE     |  Positive     |  Meas Val     |  45884084     |
+|       VALUEFLAG_CD            |  presumpt     |  presumpt     |  Meas Val     |  45878583     |
+|       VALUEFLAG_CD            |  presumpt     |  presumpt     |  Meas Val     |  36715206     |
+|       VALUEFLAG_CD            |  R            |  R Resist     |               |         0     |
+|       VALUEFLAG_CD            |  S            |  S Suscep     |               |         0     |
+|       VALUEFLAG_CD            |  U            |  unknown      |  Meas Val     |         0     |
+|       VALUEFLAG_CD            |  UN           |  Unknown      |  Meas Val     |         0     |
+|       VALUEFLAG_CD            |  UNDETECT     |  Undetect     |  NA           |         0     |
+|       VALUEFLAG_CD            |  UNDETERM     |  Undeterm     |  Meas Val     |  45880649     |
+|       VALUEFLAG_CD            |  VS           |  VS Very      |               |         0     |
+|       VALUEFLAG_CD            |  W            |  W Worse-     |               |         0     |
 
 
 ### TVAL Char
