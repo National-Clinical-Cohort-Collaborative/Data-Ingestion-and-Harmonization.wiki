@@ -2,7 +2,6 @@
 ### Value Flag
 | CDM_COLUMN_NAME | SRC_CODE | SRC_DESCRIPTION | TARGET_DOMAIN_ID | TARGET_CONCEPT_ID |
 | ------ | ------ | ------ | ------ | ------ | 
-|       CDM_TBL_     |  SRC_CODE     |  SRC_CD_D     |  TARGET_D     |  TARGET_C     |
 |       VALUEFLA     |  @            |  novalue      |               |         0     |
 |       VALUEFLA     |  <            |  < Below      |               |         0     |
 |       VALUEFLA     |  >            |  > Above      |               |         0     |
@@ -47,7 +46,6 @@
 ### TVAL Char
 | CDM_COLUMN_NAME | SRC_CODE | SRC_DESCRIPTION | TARGET_DOMAIN_ID | TARGET_CONCEPT_ID |
 | ------ | ------ | ------ | ------ | ------ | 
-  CDM_TBL_COLUMN_NAME          |   SRC_CODE                 | SRC_CD_DESCRIPTION                                                                 | TARGET_DOMAIN_ID        | TARGET_CONCEPT_ID       |
 |  TVAL_CHAR                    |   @                        | novalue                                                                            |                         |                   0     |
 |  TVAL_CHAR                    |   <                        | < Below absolute low-off instrument scale                                          | Meas Value Operator     |             4171756     |
 |  TVAL_CHAR                    |   >                        | > Above absolute high-off instrument scale                                         | Meas Value Operator     |             4172704     |
@@ -93,7 +91,6 @@
 ### Language
 | CDM_COLUMN_NAME | SRC_CODE | SRC_DESCRIPTION | TARGET_DOMAIN_ID | TARGET_CONCEPT_ID |
 | ------ | ------ | ------ | ------ | ------ | 
-|  CDM_TBL_COLUMN_NAME          |   SRC_CODE                | SRC_CD_DESCRIPTION       | TARGET_DOMAIN_ID       | TARGET_CONCEPT_ID       |
 |  LANGUAGE_CD                  |   ALBANIAN                | ALBANIAN                 | Observation            |             4233048     |
 |  LANGUAGE_CD                  |   AMER SIGN LANG          | AMER SIGN LANG           | Observation            |                   0     |
 |  LANGUAGE_CD                  |   ARABIC                  | ARABIC                   | Observation            |             4153313     |
@@ -141,7 +138,6 @@
 ### Units
 | CDM_COLUMN_NAME | SRC_CODE | SRC_DESCRIPTION | TARGET_DOMAIN_ID | TARGET_CONCEPT_ID |
 | ------ | ------ | ------ | ------ | ------ | 
-|  CDM_TBL_COLUMN_NAME          |   SRC_CODE                | SRC_CD_DESCRIPTION                                                       | TARGET_DOMAIN_ID       | TARGET_CONCEPT_ID       |
 |  UNITS_CD                     |   %                       | percent                                                                  | Unit                   |                8554     |
 |  UNITS_CD                     |   %{abnormal}             | percent abnormal                                                         | Unit                   |                9216     |
 |  UNITS_CD                     |   %{activity}             | percent activity                                                         | Unit                   |                8687     |
