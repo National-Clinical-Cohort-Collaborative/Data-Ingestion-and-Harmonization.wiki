@@ -51,7 +51,48 @@
 ### TVAL Char
 | CDM_COLUMN_NAME | SRC_CODE | SRC_DESCRIPTION | TARGET_DOMAIN_ID | TARGET_CONCEPT_ID |
 | ------ | ------ | ------ | ------ | ------ | 
-|  ADMITTING_SOURCE | OT |  Other |  Meas Value |  45878142  |
+  CDM_TBL_COLUMN_NAME          |   SRC_CODE                 | SRC_CD_DESCRIPTION                                                                 | TARGET_DOMAIN_ID        | TARGET_CONCEPT_ID       |
+|  TVAL_CHAR                    |   @                        | novalue                                                                            |                         |                   0     |
+|  TVAL_CHAR                    |   <                        | < Below absolute low-off instrument scale                                          | Meas Value Operator     |             4171756     |
+|  TVAL_CHAR                    |   >                        | > Above absolute high-off instrument scale                                         | Meas Value Operator     |             4172704     |
+|  TVAL_CHAR                    |   A                        | Abnormal                                                                           | Meas Value              |            45878745     |
+|  TVAL_CHAR                    |   AA                       | AA Very abnormal (applies to non-numeric units, analogous to panic limits for      |                         |                   0     |
+|  TVAL_CHAR                    |   B                        | B Better--use when direction not relevant                                          |                         |                   0     |
+|  TVAL_CHAR                    |   BORDERLINE               | Borderline                                                                         | Meas Value              |            45880922     |
+|  TVAL_CHAR                    |   D                        | D Significant change down                                                          |                         |                   0     |
+|  TVAL_CHAR                    |   detected                 | detected                                                                           | Meas Value              |            45884084     |
+|  TVAL_CHAR                    |   E                        | Equal                                                                              | Meas Value Operator     |             4172703     |
+|  TVAL_CHAR                    |   ELEVATED                 | Elevated                                                                           | Meas Value              |             4328749     |
+|  TVAL_CHAR                    |   G                        | Greater than                                                                       | Meas Value Operator     |             4172704     |
+|  TVAL_CHAR                    |   GE                       | Greater than or equal                                                              | Meas Value Operator     |             4171755     |
+|  TVAL_CHAR                    |   H                        | High                                                                               | Meas Value              |            45876384     |
+|  TVAL_CHAR                    |   HH                       | Critically High                                                                    |                         |            45876384     |
+|  TVAL_CHAR                    |   I                        | I Intermediate. Indicates for microbiology susceptibilities only.                  |                         |                   0     |
+|  TVAL_CHAR                    |   inconclusive             | inconclusive                                                                       | Meas Value              |            45877990     |
+|  TVAL_CHAR                    |   L                        | Low                                                                                | Meas Value              |            45881666     |
+|  TVAL_CHAR                    |   LE                       | Less than or equal                                                                 | Meas Value Operator     |             4171754     |
+|  TVAL_CHAR                    |   LL                       | Critically Low                                                                     |                         |            45881666     |
+|  TVAL_CHAR                    |   MS                       | MS Moderately susceptible. Indicates for microbiology susceptibilities only.       |                         |                   0     |
+|  TVAL_CHAR                    |   N                        | Normal                                                                             | Meas Value              |            45884153     |
+|  TVAL_CHAR                    |   NEG                      | neg                                                                                | Meas Value              |            45878583     |
+|  TVAL_CHAR                    |   NEGATIVE                 | Negative                                                                           | Meas Value              |            45878583     |
+|  TVAL_CHAR                    |   NI                       | No  Information                                                                    | Meas Value              |                   0     |
+|  TVAL_CHAR                    |   not detected             | not detected                                                                       | Meas Value              |            45878583     |
+|  TVAL_CHAR                    |   OT                       | Other                                                                              | Meas Value              |                   0     |
+|  TVAL_CHAR                    |   PENDING                  | Pending                                                                            | Meas Value              |             1177297     |
+|  TVAL_CHAR                    |   POS                      | pos                                                                                | Meas Value              |            45884084     |
+|  TVAL_CHAR                    |   POSITIVE                 | Positive                                                                           | Meas Value              |            45884084     |
+|  TVAL_CHAR                    |   presumptive negative     | presumptive negative                                                               | Meas Value              |            45878583     |
+|  TVAL_CHAR                    |   presumptive positive     | presumptive positive                                                               | Meas Value              |            45884084     |
+|  TVAL_CHAR                    |   R                        | R Resistant. Indicates for microbiology susceptibilities only.                     |                         |                   0     |
+|  TVAL_CHAR                    |   S                        | S Susceptible. Indicates for microbiology susceptibilities only.                   |                         |                   0     |
+|  TVAL_CHAR                    |   U                        | unknown                                                                            | Meas Value              |            45877986     |
+|  TVAL_CHAR                    |   UN                       | Unknown                                                                            | Meas Value              |                   0     |
+|  TVAL_CHAR                    |   UNDETECTABLE             | Undetectable                                                                       | NA                      |                   0     |
+|  TVAL_CHAR                    |   UNDETERMINED             | Undetermined                                                                       | Meas Value              |            45880649     |
+|  TVAL_CHAR                    |   VS                       | VS Very susceptible. Indicates for microbiology susceptibilities only              |                         |                   0     |
+|  TVAL_CHAR                    |   W                        | W Worse--use when direction not relevant                                           |                         |                   0     |
+
 
 ### Language
 | CDM_COLUMN_NAME | SRC_CODE | SRC_DESCRIPTION | TARGET_DOMAIN_ID | TARGET_CONCEPT_ID |
