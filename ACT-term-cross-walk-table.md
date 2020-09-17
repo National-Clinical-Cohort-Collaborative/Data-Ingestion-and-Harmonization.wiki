@@ -1,8 +1,8 @@
-
+# DOMAIN OBSERVATION_FACT
 ### Value Flag
 | CDM_COLUMN_NAME | SRC_CODE | SRC_DESCRIPTION | TARGET_DOMAIN_ID | TARGET_CONCEPT_ID |
 | ------ | ------ | ------ | ------ | ------ | 
-|       VALUEFLA     |  @            |  novalue      |               |         0     |
+|       VALUEFLAG_CD|  @            |  novalue      |               |         0     |
 |       VALUEFLA     |  <            |  < Below      |               |         0     |
 |       VALUEFLA     |  >            |  > Above      |               |         0     |
 |       VALUEFLA     |  A            |  Abnormal     |  Meas Val     |  45878745     |
