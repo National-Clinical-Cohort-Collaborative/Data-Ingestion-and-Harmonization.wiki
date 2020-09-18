@@ -1,0 +1,1 @@
+### Lab confirmed positive cohort definition
