@@ -39,6 +39,7 @@ DataSet Release Notes
 * [Safe Harbor Requirement](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Safe-Harbor-Requirement)
 * [type_concept_id default values](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/type_concept_id-default-values)
 
+* [Lab confirmed positive cohort definition](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Lab-confirmed-positive-cohort)
 [Data Quality Public Worksheet](https://docs.google.com/spreadsheets/d/1rvopQB5ZAzlGfajKvLFFNxRZ-HyYpupX4nt0OkQBhtk/edit#gid=802192457)
 > Includes Overview, PreRelease Variable Punchlist, References for creating phenotypes.  
 
