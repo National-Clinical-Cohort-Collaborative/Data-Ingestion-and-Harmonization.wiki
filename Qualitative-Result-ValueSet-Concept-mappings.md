@@ -1,7 +1,7 @@
 ### Qualititative Result Concept
-|-- | -- | -- | --|
+
 RESULT_QUAL | ABNORMAL | Abnormal | 45878745
--- | -- | -- | --
+-- | 
 RESULT_QUAL | BORDERLINE | Borderline | 45880922
 RESULT_QUAL | ELEVATED | Elevated | 4328749
 RESULT_QUAL | HIGH | High | 45876384
