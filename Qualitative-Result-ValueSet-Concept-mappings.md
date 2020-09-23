@@ -1,5 +1,5 @@
 ### Qualititative Result Concept
--- | -- | -- | --
+|-- | -- | -- | --|
 RESULT_QUAL | ABNORMAL | Abnormal | 45878745
 -- | -- | -- | --
 RESULT_QUAL | BORDERLINE | Borderline | 45880922
