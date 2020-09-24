@@ -21,4 +21,6 @@ RESULT_QUAL | presumptive negative | presumptive negative | 45878583
 RESULT_QUAL | detected | detected | 45884084
 RESULT_QUAL | not detected | not detected | 45878583
 RESULT_QUAL | inconclusive | inconclusive | 45877990
+RESULT_QUAL | reactive | reactive | 45884084
+
 
