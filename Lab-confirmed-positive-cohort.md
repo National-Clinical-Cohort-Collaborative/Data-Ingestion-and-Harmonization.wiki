@@ -15,4 +15,4 @@
 > `> SELECT distinct p.person_id `
 > `> FROM person p `
 > `> JOIN condition_occurrence co ON p.person_id = co.person_id `
-> `> WHERE co.c`ondition_concept_id = '37311061'
+> `> WHERE co.condition_concept_id = '37311061'
