@@ -1,4 +1,4 @@
-######  Lab confirmed positive cohort definition
+
 ## Based on Phenotype 2.2
 
 > >` SELECT distinct p.person_id `
