@@ -9,7 +9,7 @@
 ## "Positive" result
 > `> m.value_as_concept_id IN ('4126681','45877985','45884084','9191') `
 
-> `> UNION `
+> `> UNION 
 
 ## Covid dx ICD10 code 
 > `> SELECT distinct p.person_id `
