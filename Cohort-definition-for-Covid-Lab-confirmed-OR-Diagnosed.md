@@ -11,7 +11,7 @@
 
 > `> UNION` 
 
-## Covid dx ICD10 code 
+## Covid dx ICD10 code (U07.1)
 > `> SELECT distinct p.person_id `
 > `> FROM person p `
 > `> JOIN condition_occurrence co ON p.person_id = co.person_id `
