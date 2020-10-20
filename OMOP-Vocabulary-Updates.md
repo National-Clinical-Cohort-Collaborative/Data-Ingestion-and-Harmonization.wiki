@@ -1,4 +1,4 @@
-OMOP Vocabulary updates are performed Monthly.
+OMOP Vocabulary updates are performed monthly or as needed if more frequent update is necessary. 
 The following list of standardized vocabularies:
 
 * ICD10CM	-	International Classification of Diseases, Tenth Revision, Clinical Modification (NCHS)
