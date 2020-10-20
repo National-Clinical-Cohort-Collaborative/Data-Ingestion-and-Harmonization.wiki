@@ -30,7 +30,7 @@ DataSet Release Notes
 
 
 [Ingestion Workflow](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Ingestion-Workflow)
-[OMOP Vocabulary Updates](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/OMOP-Vocabulary-Updates)
+* [OMOP Vocabulary Updates](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/OMOP-Vocabulary-Updates)
 * [Process Overview](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Process-Overview)  
 * [DataSet Submission Format](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/DataSet-submission-Format)  
 * [N3CID Global Domain ID](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/N3CID---global-domain-id)  
