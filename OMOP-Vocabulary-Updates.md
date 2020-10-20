@@ -23,6 +23,9 @@ The following list of standardized vocabularies:
 * ICD9CM	-	International Classification of Diseases, Ninth Revision, Clinical Modification, Volume 1 and 2 (NCHS)
 * ABMS	-	Provider Specialty (American Board of Medical Specialties)
 * OMOP Extension	-	OMOP Extension (OHDSI)
+* CVX	-	CDC Vaccine Administered CVX (NCIRD)
+* PPI	-	AllOfUs_PPI (Columbia)
+
 
 
 * 	The CPT-4 vocabulary is reconstituted to the concept table manually and updated. 
