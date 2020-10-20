@@ -25,7 +25,8 @@ The following list of standardized vocabularies:
 * OMOP Extension	-	OMOP Extension (OHDSI)
 
 
-* 	The CPT-4 vocabulary is reconstituted to the concept table manually and updated. See below for details.
+* 	The CPT-4 vocabulary is reconstituted to the concept table manually and updated. 
+See below for details.
 1. unpack the zip files. 
 1. After unpacking, simply open a command line in the directory you unpacked all the files into and run "java -Dumls-user=xxx -Dumls-password=xxx -jar cpt4.jar 5". Please replace "xxx" with UMLS username and password. 
 1. Backup the OMOP vocabulary tables.
