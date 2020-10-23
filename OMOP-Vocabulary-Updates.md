@@ -1,4 +1,5 @@
-OMOP Vocabulary updates are performed monthly or as needed if more frequent update is necessary. 
+OMOP Vocabulary updates are performed monthly or as needed if more frequent update is necessary. OMOP Vocabulary is downloaded from https://athena.ohdsi.org/vocabulary/list.
+
 The following list of standardized vocabularies:
 
 * ICD10CM	-	International Classification of Diseases, Tenth Revision, Clinical Modification (NCHS)
