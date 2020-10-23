@@ -35,7 +35,7 @@ See below for details.
 1. After unpacking, simply open a command line in the directory you unpacked all the files into and run "java -Dumls-user=xxx -Dumls-password=xxx -jar cpt4.jar 5". Please replace "xxx" with UMLS username and password. (***Note, this step will update the CONCEPT.csv file by merging the CPT4 codes. It is a good practice to create a backup copy of the CONCEPT.csv before running this utility. )
 1. Backup the OMOP vocabulary tables.
 1. Truncate the OMOP vocabulary table. 
-1. Load the newly downloaded/ updated  *.csv files into the tables.
+1. Load the newly downloaded/ updated  *.csv files into the OMOP vocabulary tables.
 
 
 Important: All vocabularies are fully represented in the downloaded files with the exception of CPT-4: OHDSI does not have a distribution license to ship CPT-4 codes together with the descriptions. Therefore, CPT4 vocabularies are updated manually by logging into the UMLS site. 
