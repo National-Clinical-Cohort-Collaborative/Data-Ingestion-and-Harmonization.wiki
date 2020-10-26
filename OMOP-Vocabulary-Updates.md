@@ -26,6 +26,7 @@ The following list of standardized vocabularies are included in the update:
 * OMOP Extension	-	OMOP Extension (OHDSI)
 * CVX	-	CDC Vaccine Administered CVX (NCIRD)
 * PPI	-	AllOfUs_PPI (Columbia)
+* CIEL	Columbia International eHealth Laboratory (Columbia University)
 
 
 
