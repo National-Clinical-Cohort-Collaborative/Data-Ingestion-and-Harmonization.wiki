@@ -24,4 +24,4 @@ RESULT_QUAL | REACTIVE | reactive | 45884084
 RESULT_QUAL | PENDING | PENDING | 1177297
 
 
-* For PCORnetCDM, note, OT, NI, UN result_qual will not be mapped and set as NULL, in order to indicate that it is not associated with qualitative result.  
+* For PCORnet CDM, note, OT, NI, UN in result_qual will not be mapped and set as NULL, in order to indicate that it is not associated with qualitative result.  
