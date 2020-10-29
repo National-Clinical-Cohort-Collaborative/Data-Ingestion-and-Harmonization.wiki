@@ -27,6 +27,46 @@ The following list of standardized vocabularies are included in the update:
 * CVX	-	CDC Vaccine Administered CVX (NCIRD)
 * PPI	-	AllOfUs_PPI (Columbia)
 * CIEL	Columbia International eHealth Laboratory (Columbia University)
+---------------------------------
+* Gender	OMOP Gender
+* Race	Race and Ethnicity Code Set (USBC)
+* ABMS	Provider Specialty (American Board of Medical Specialties)
+* OPCS4	OPCS Classification of Interventions and Procedures version 4 (NHS)
+* Episode Type	OMOP Episode Type
+* Medicare Specialty	Medicare provider/supplier specialty codes (CMS)
+* LOINC	Logical Observation Identifiers Names and Codes (Regenstrief Institute)
+* Cancer Modifier	Diagnostic Modifiers of Cancer (OMOP)
+* ATC	WHO Anatomic Therapeutic Chemical Classification
+* ICD9CM	International Classification of Diseases, Ninth Revision, Clinical Modification, Volume 1 and 2 (NCHS)
+* CVX	CDC Vaccine Administered CVX (NCIRD)
+* MEDRT	Medication Reference Terminology MED-RT (VA)
+* RxNorm Extension	RxNorm Extension (OHDSI)
+* CMS Place of Service	Place of Service Codes for Professional Claims (CMS)
+* SNOMED	Systematic Nomenclature of Medicine - Clinical Terms (IHTSDO)
+* CPT4	Current Procedural Terminology version 4 (AMA)
+* PPI	AllOfUs_PPI (Columbia)
+* DRG	Diagnosis-related group (CMS)
+* MDC	Major Diagnostic Categories (CMS)
+* Revenue Code	UB04/CMS1450 Revenue Codes (CMS)
+* Ethnicity	OMOP Ethnicity
+* PCORNet	National Patient-Centered Clinical Research Network (PCORI)
+* Currency	International Currency Symbol (ISO 4217)
+* CIEL	Columbia International eHealth Laboratory (Columbia University)
+* EphMRA ATC	Anatomical Classification of Pharmaceutical Products (EphMRA)
+* NFC	New Form Code (EphMRA)
+* ICD10PCS	ICD-10 Procedure Coding System (CMS)
+* NDC	National Drug Code (FDA and manufacturers)
+* HemOnc	HemOnc
+* ICD10CM	International Classification of Diseases, Tenth Revision, Clinical Modification (NCHS)
+* ICD10	International Classification of Diseases, Tenth Revision (WHO)
+* NUCC	National Uniform Claim Committee Health Care Provider Taxonomy Code Set (NUCC)
+* HCPCS	Healthcare Common Procedure Coding System (CMS)
+* SPL	Structured Product Labeling (FDA)
+* RxNorm	RxNorm (NLM)
+* Nebraska Lexicon	Nebraska Lexicon
+* OMOP Extension	OMOP Extension (OHDSI)
+* ICD9Proc	International Classification of Diseases, Ninth Revision, Clinical Modification, Volume 3 (NCHS)
+* NCIt	NCI Thesaurus (National Cancer Institute)
 
 
 
