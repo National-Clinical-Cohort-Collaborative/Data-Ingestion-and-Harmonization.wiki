@@ -2,45 +2,46 @@ OMOP Vocabulary updates are performed monthly or as needed if more frequent upda
 
 The following list of standardized vocabularies are included in the update:
 ---------------------------------
-* Gender	OMOP Gender
-* Race	Race and Ethnicity Code Set (USBC)
-* ABMS	Provider Specialty (American Board of Medical Specialties)
-* OPCS4	OPCS Classification of Interventions and Procedures version 4 (NHS)
-* Episode Type	OMOP Episode Type
-* Medicare Specialty	Medicare provider/supplier specialty codes (CMS)
-* LOINC	Logical Observation Identifiers Names and Codes (Regenstrief Institute)
-* Cancer Modifier	Diagnostic Modifiers of Cancer (OMOP)
-* ATC	WHO Anatomic Therapeutic Chemical Classification
-* ICD9CM	International Classification of Diseases, Ninth Revision, Clinical Modification, Volume 1 and 2 (NCHS)
-* CVX	CDC Vaccine Administered CVX (NCIRD)
-* MEDRT	Medication Reference Terminology MED-RT (VA)
-* RxNorm Extension	RxNorm Extension (OHDSI)
-* CMS Place of Service	Place of Service Codes for Professional Claims (CMS)
-* SNOMED	Systematic Nomenclature of Medicine - Clinical Terms (IHTSDO)
-* CPT4	Current Procedural Terminology version 4 (AMA)
-* PPI	AllOfUs_PPI (Columbia)
-* DRG	Diagnosis-related group (CMS)
-* MDC	Major Diagnostic Categories (CMS)
-* Revenue Code	UB04/CMS1450 Revenue Codes (CMS)
-* Ethnicity	OMOP Ethnicity
-* PCORNet	National Patient-Centered Clinical Research Network (PCORI)
-* Currency	International Currency Symbol (ISO 4217)
-* CIEL	Columbia International eHealth Laboratory (Columbia University)
-* EphMRA ATC	Anatomical Classification of Pharmaceutical Products (EphMRA)
-* NFC	New Form Code (EphMRA)
-* ICD10PCS	ICD-10 Procedure Coding System (CMS)
-* NDC	National Drug Code (FDA and manufacturers)
-* HemOnc	HemOnc
-* ICD10CM	International Classification of Diseases, Tenth Revision, Clinical Modification (NCHS)
-* ICD10	International Classification of Diseases, Tenth Revision (WHO)
-* NUCC	National Uniform Claim Committee Health Care Provider Taxonomy Code Set (NUCC)
-* HCPCS	Healthcare Common Procedure Coding System (CMS)
-* SPL	Structured Product Labeling (FDA)
-* RxNorm	RxNorm (NLM)
-* Nebraska Lexicon	Nebraska Lexicon
-* OMOP Extension	OMOP Extension (OHDSI)
-* ICD9Proc	International Classification of Diseases, Ninth Revision, Clinical Modification, Volume 3 (NCHS)
-* NCIt	NCI Thesaurus (National Cancer Institute)
+* 12	Gender	OMOP Gender
+* 13	Race	Race and Ethnicity Code Set (USBC)
+* 71	ABMS	Provider Specialty (American Board of Medical Specialties)
+* 55	OPCS4	OPCS Classification of Interventions and Procedures version 4 (NHS)
+* 111	Episode Type	OMOP Episode Type
+* 48	Medicare Specialty	Medicare provider/supplier specialty codes (CMS)
+* 6	LOINC	Logical Observation Identifiers Names and Codes (Regenstrief Institute)
+* 141	Cancer Modifier	Diagnostic Modifiers of Cancer (OMOP)
+* 21	ATC	WHO Anatomic Therapeutic Chemical Classification
+* 2	ICD9CM	International Classification of Diseases, Ninth Revision, Clinical Modification, Volume 1 and 2 (NCHS)
+* 88	CVX	CDC Vaccine Administered CVX (NCIRD)
+* 109	MEDRT	Medication Reference Terminology MED-RT (VA)
+* 82	RxNorm Extension	RxNorm Extension (OHDSI)
+* 14	CMS Place of Service	Place of Service Codes for Professional Claims (CMS)
+* 1	SNOMED	Systematic Nomenclature of Medicine - Clinical Terms (IHTSDO)
+* 4	CPT4	Current Procedural Terminology version 4 (AMA)
+* 89	PPI	AllOfUs_PPI (Columbia)
+* 40	DRG	Diagnosis-related group (CMS)
+* 41	MDC	Major Diagnostic Categories (CMS)
+* 43	Revenue Code	UB04/CMS1450 Revenue Codes (CMS)
+* 44	Ethnicity	OMOP Ethnicity
+* 60	PCORNet	National Patient-Centered Clinical Research Network (PCORI)
+* 65	Currency	International Currency Symbol (ISO 4217)
+* 72	CIEL	Columbia International eHealth Laboratory (Columbia University)
+* 80	EphMRA ATC	Anatomical Classification of Pharmaceutical Products (EphMRA)
+* 81	NFC	New Form Code (EphMRA)
+* 35	ICD10PCS	ICD-10 Procedure Coding System (CMS)
+* 9	NDC	National Drug Code (FDA and manufacturers)
+* 117	HemOnc	HemOnc
+* 70	ICD10CM	International Classification of Diseases, Tenth Revision, Clinical Modification (NCHS)
+* 34	ICD10	International Classification of Diseases, Tenth Revision (WHO)
+* 47	NUCC	National Uniform Claim Committee Health Care Provider Taxonomy Code Set (NUCC)
+* 5	HCPCS	Healthcare Common Procedure Coding System (CMS)
+* 50	SPL	Structured Product Labeling (FDA)
+* 8	RxNorm	RxNorm (NLM)
+* 127	Nebraska Lexicon	Nebraska Lexicon
+* 128	OMOP Extension	OMOP Extension (OHDSI)
+* 3	ICD9Proc	International Classification of Diseases, Ninth Revision, Clinical Modification, Volume 3 (NCHS)
+* 138	NCIt	NCI Thesaurus (National Cancer Institute)
+
 
 
 
