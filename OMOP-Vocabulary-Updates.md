@@ -44,7 +44,7 @@ The following list of standardized vocabularies are included in the update:
 
 
 
-* 	The CPT-4 vocabulary is reconstituted to the concept table manually and updated. 
+The CPT-4 vocabulary is reconstituted to the concept table manually and updated. 
 See below for details.
 1. unpack the zip files. 
 1. After unpacking, simply open a command line in the directory you unpacked all the files into and run "java -Dumls-user=xxx -Dumls-password=xxx -jar cpt4.jar 5". Please replace "xxx" with UMLS username and password. (***Note, this step will update the CONCEPT.csv file by merging the CPT4 codes. It is a good practice to create a backup copy of the CONCEPT.csv before running this utility. )
