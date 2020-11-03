@@ -6,7 +6,7 @@
 
 [Ingestion Workflow](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Ingestion-Workflow)
 
-[BuildNotes]()
+[BuildNotes](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Data-Pipeline-Build-Notes-Moved)
 * [OMOP Vocabulary Updates](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/OMOP-Vocabulary-Updates)
 * [Process Overview](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Process-Overview)  
 * [DataSet Submission Format](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/DataSet-submission-Format)  
