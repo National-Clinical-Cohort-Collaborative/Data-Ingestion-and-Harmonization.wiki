@@ -54,4 +54,4 @@ See below for details.
 1. Load the newly downloaded/ updated  *.csv files into the OMOP vocabulary tables.
 
 
-Important: All vocabularies are fully represented in the downloaded files with the exception of CPT-4: OHDSI does not have a distribution license to ship CPT-4 codes together with the descriptions. Therefore, CPT4 vocabularies are updated manually by logging into the UMLS site. 
+Important: All vocabularies are fully represented in the downloaded files with the exception of CPT-4: OHDSI does not have a distribution license to ship CPT-4 codes together with the descriptions. Therefore, CPT4 vocabularies are updated manually by logging into the UMLS site. And download the CPT4 codes directly from the UMLS site and merge the update. 
