@@ -41,7 +41,7 @@ The following list of standardized vocabularies are included in the update:
 * 128	OMOP Extension-	OMOP Extension (OHDSI)
 * 3	ICD9Proc-	International Classification of Diseases, Ninth Revision, Clinical Modification, Volume 3 (NCHS)
 * 138	NCIt-	NCI Thesaurus (National Cancer Institute)
-
+* 7	NDFRT	National Drug File - Reference Terminology (VA)
 
 
 
