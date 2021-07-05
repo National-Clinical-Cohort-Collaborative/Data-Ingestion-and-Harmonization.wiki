@@ -10,7 +10,7 @@ This wiki houses all of the documentation for the current work-in-progress versi
 
 The sidebar to the right links to resources about the ingestion process (sites→Palantir).
 
-A publicly-available record of post-mapping and Palantir-based data characterization is available in this [Google Sheet](https://docs.google.com/spreadsheets/d/1rvopQB5ZAzlGfajKvLFFNxRZ-HyYpupX4nt0OkQBhtk/edit#gid=0).
+A publicly-available record of post-mapping and Palantir-based data characterization is available in this [Google Sheet](https://docs.google.com/spreadsheets/d/1rvopQB5ZAzlGfajKvLFFNxRZ-HyYpupX4nt0OkQBhtk/edit#gid=0). (The Concept Set Browser and the Knowledge Store, both in the Enclave, are more definitive at the present time.)
 
 
 
