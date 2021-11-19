@@ -42,7 +42,7 @@ The following list of standardized vocabularies are included in the update:
 * 3	ICD9Proc-	International Classification of Diseases, Ninth Revision, Clinical Modification, Volume 3 (NCHS)
 * 138	NCIt-	NCI Thesaurus (National Cancer Institute)
 * 7	NDFRT	National Drug File - Reference Terminology (VA)
-
+* ICDO3 - Oncology Extension. Note this is not part of the CDM V.5.3.1 version.
 
 
 The CPT-4 vocabulary is reconstituted to the concept table manually and updated. 
