@@ -54,4 +54,14 @@ Other: e.g., “based on CPT coding”
 }
 `
 ### CreateNewDraftVersion
+* While creating a new concept set, the version will be always the first version. 
+* concept set container (object) : ri.actions.main.parameter.51e12235-c217-47e2-a347-240d379434e8
+* current max version number (integer) : ri.actions.main.parameter.c58b7fa6-e6b4-49ad-8535-433507fe3d13
+* version to start with (object) :ri.actions.main.parameter.c3e857d9-a9d8-423c-9dec-610e4e90f971
+* update message (string) : ri.actions.main.parameter.ae8b8a16-c690-42fa-b828-e60324074661
+* intention (string): ri.actions.main.parameter.2d5df665-6728-4f6e-83e5-8256551f8851
+* limitations (string) : ri.actions.main.parameter.32d1ce35-0bc1-4935-ad18-ba4a45e8113f
+* provenance (string) ri.actions.main.parameter.5577422c-02a4-454a-97d0-3fb76425ba8c
+* intended research project (object): ri.actions.main.parameter.465404ad-c767-4d73-ab26-0d6e083eab8e
+* domain team (object) : ri.actions.main.parameter.4e790085-47ed-41ad-b12e-72439b645031
 ### CreateCodeExpressionItem 
