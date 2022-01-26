@@ -6,5 +6,42 @@
 * POST request to create the concept set container, concept set version, concept set expression items
 
 ### CreateNewConceptSetContainer
+`data = {
+    "actionTypeRid": "ri.actions.main.action-type.ef6f89de-d5e3-450c-91ea-17132c8636ae",
+    "parameters": {
+        "params": {
+            "ri.actions.main.parameter.1b5cd6e9-b220-4551-b97d-245b9fa86807":
+            {
+                "type": "string",
+                "string": "<concept name i.e. [VSAC BulkImport - Test] concept name goes here>"
+            },
+            "ri.actions.main.parameter.9e33b4d9-c7eb-4f27-81cd-152cc89f334b": {
+                "type": "string",
+                "string": "<intention text value goes here>"
+            },
+            "ri.actions.main.parameter.28448734-2b6c-41e7-94aa-9f0d2ac1936f": {
+                "type": "string",
+                "string": "<assigned informatician i.e.>"
+            },
+            "ri.actions.main.parameter.f04fd21f-4c97-4640-84e3-f7ecff9d1018": {
+                "type": "string",
+                "string": "<assigned sme>"
+            },
+            "ri.actions.main.parameter.2b3e7cd9-6704-40a0-9383-b6c734032eb3": {
+                "type": "string",
+                "string": "<status value set to>Under Construction"
+            },
+            "ri.actions.main.parameter.02dbf67e-0acc-43bf-a0a9-cc8d1007771b": {
+                "type": "string",
+                "string": "<stage value set to>Awaiting Edition"
+            },
+            "ri.actions.main.parameter.a3eace19-c42d-4ff5-aa63-b515f3f79bdd": {
+                "type": "object",
+                "object": "[RP-4A9E27]"
+            },
+        }
+        }
+}
+`
 ### CreateNewDraftVersion
 ### CreateCodeExpressionItem 
