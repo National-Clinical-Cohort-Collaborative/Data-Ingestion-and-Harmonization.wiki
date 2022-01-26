@@ -26,3 +26,4 @@
 [Data Quality Public Worksheet](https://docs.google.com/spreadsheets/d/1rvopQB5ZAzlGfajKvLFFNxRZ-HyYpupX4nt0OkQBhtk/edit#gid=802192457)
 > Includes Overview, PreRelease Variable Punchlist, References for creating phenotypes.  
 
+* [BulkImportConceptSetCreation](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/BulkImportConceptSet-REST-APIs)
