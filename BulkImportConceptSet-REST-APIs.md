@@ -118,7 +118,6 @@ Other: e.g., “based on CPT coding”
 				    "type": "string",
 				    "string": "[RP-4A9E27]"
 			}
-
     }}}`
 
 ### CreateCodeSystemExpressionItem parameters
