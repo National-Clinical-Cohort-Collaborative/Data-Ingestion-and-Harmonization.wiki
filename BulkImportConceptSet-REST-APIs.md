@@ -76,9 +76,9 @@ Other: e.g., “based on CPT coding”
 * provenance (string) : this text is generated from the concept set value set authoritative source
 * intended research project (object): set to Data Ingest & Harmonization research project id RP-4A9E27
 * domain team (object) : 
-* return : codeset_id -first concept set version is returned 
+* codeset_id - randomly generated id in 10,000,000 range value to be used as codeset_id 
 * Example of data
-*
+
 ```cs_version_create_data = {
     "actionTypeRid": "ri.actions.main.action-type.fb260d04-b50e-4e29-9d39-6cce126fda7f",
     "parameters": {
