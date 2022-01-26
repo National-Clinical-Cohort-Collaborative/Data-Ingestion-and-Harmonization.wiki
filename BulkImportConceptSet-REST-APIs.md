@@ -2,7 +2,7 @@
 ## POST request to create the concept set, concept set version, concept set expression items
 * Endpoint:  https:unite.nih.gov/actions
 * header should contain the authentication bearer id
-* Specify the “actionTypeRid”: in the data
+* Specify the “actionTypeRid”: in the data along with all of its parameters
 ### CreateNewConceptSetContainer
 ### CreateNewDraftVersion
 ### CreateCodeExpressionItem 
