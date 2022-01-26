@@ -5,7 +5,7 @@
 * Specify the “actionTypeRid”: in the data along with all of its parameters
 * POST request to create the concept set container, concept set version, concept set expression items
 
-### CreateNewConceptSetContainer
+### CreateNewConceptSetContainer parameters
 * Concept Set Name: Enter a descriptive name for this Concept Set. This name must be unique and cannot be changed so choose carefully.
 * Intention: Select the intended scope of the of Concept Set (Broad, Narrow, Mixed) then type in a short description of the scope of what the Concept Set represents e.g., “Broad - Asthma diagnoses that are primary and wide range of severity.”
 Broad: A Concept Set that is as inclusive as possible, e.g., all systemic steroids.
@@ -53,7 +53,7 @@ Other: e.g., “based on CPT coding”
         }
 }
 `
-### CreateNewDraftVersion
+### CreateNewDraftVersion parameters
 * While creating a new concept set, the version will be always the first version. 
 * concept set container (object) 
 * current max version number (integer) 
@@ -65,5 +65,5 @@ Other: e.g., “based on CPT coding”
 * intended research project (object): set to Data Ingest & Harmonization research project id RP-4A9E27
 * domain team (object) : 
 
-### CreateCodeSystemExpressionItem 
+### CreateCodeSystemExpressionItem parameters
 * Most of the externally curated and defined concept set expressions are defined in ICD10CM, ICD10PCS, LOINC, RxNorm, SNOMEDCT and other value set terminology terms. This API will allow to add the concept set expression items using the non-standard OMOP vocabulary. 
