@@ -57,8 +57,6 @@ Other: e.g., “based on CPT coding”
                     },
                 }
             }},
-        }
-        },
     "ri.actions.main.parameter.36a1670f-49ca-4491-bb42-c38707bbcbb2": {
     		"type": "objectLocator",
 			"objectLocator": 	{
