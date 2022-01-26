@@ -47,9 +47,16 @@ Other: e.g., “based on CPT coding”
                 "string": "<stage value set to>Awaiting Edition"
             },
             "ri.actions.main.parameter.a3eace19-c42d-4ff5-aa63-b515f3f79bdd": {
-                "type": "object",
-                "object": "[RP-4A9E27]"
-            },
+                "type": "objectLocator",
+                "objectLocator": {
+                    "objectTypeId" : "research_project",
+                    "primaryKey": {
+                        "research_project_uid": {
+                        "type": "string",
+                        "string": "[RP-4A9E27]"
+                    },
+                }
+            }},
         }
         },
     "ri.actions.main.parameter.36a1670f-49ca-4491-bb42-c38707bbcbb2": {
