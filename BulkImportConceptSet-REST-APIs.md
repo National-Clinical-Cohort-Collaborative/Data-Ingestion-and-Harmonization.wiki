@@ -6,6 +6,16 @@
 * POST request to create the concept set container, concept set version, concept set expression items
 
 ### CreateNewConceptSetContainer
+* Concept Set Name: Enter a descriptive name for this Concept Set. This name must be unique and cannot be changed so choose carefully.
+* Intention: Select the intended scope of the of Concept Set (Broad, Narrow, Mixed) then type in a short description of the scope of what the Concept Set represents e.g., “Broad - Asthma diagnoses that are primary and wide range of severity.”
+Broad: A Concept Set that is as inclusive as possible, e.g., all systemic steroids.
+Narrow: A Concept Set very specific, eg., arterial labs.
+Mixed: Between Broad and Narrow
+Other: e.g., “based on CPT coding”
+* Assigned Informatician: Specify the informatician (or data liaison) for the Concept Set. This field is optional and can be edited later.
+* Assigned SME: Specify the subject matter expert for the Concept Set. This field is optional and can be edited later.
+* Research Project: Select the research project the Concept Set is initially being created for.
+* Example of data
 `data = {
     "actionTypeRid": "ri.actions.main.action-type.ef6f89de-d5e3-450c-91ea-17132c8636ae",
     "parameters": {
