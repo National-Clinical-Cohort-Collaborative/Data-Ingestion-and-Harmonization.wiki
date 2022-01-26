@@ -67,7 +67,7 @@ Other: e.g., “based on CPT coding”
 * domain team (object) : 
 * Example of data
 
-cs_version_create_data = {
+`cs_version_create_data = {
     "actionTypeRid": "ri.actions.main.action-type.fb260d04-b50e-4e29-9d39-6cce126fda7f",
     "parameters": {
         "params": {
@@ -120,6 +120,6 @@ cs_version_create_data = {
 			}
 
     }}}`
-`
+
 ### CreateCodeSystemExpressionItem parameters
 * Most of the externally curated and defined concept set expressions are defined in ICD10CM, ICD10PCS, LOINC, RxNorm, SNOMEDCT and other value set terminology terms. This API will allow to add the concept set expression items using the non-standard OMOP vocabulary. 
