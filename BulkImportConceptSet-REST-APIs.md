@@ -4,7 +4,7 @@
 * header should contain the authentication bearer token
 * Specify the “actionTypeRid”: in the data along with all of its parameters
 * POST request to create the concept set container, concept set version, concept set expression items
-*
+
 ### CreateNewConceptSetContainer
 ### CreateNewDraftVersion
 ### CreateCodeExpressionItem 
