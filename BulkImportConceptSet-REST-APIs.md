@@ -66,3 +66,4 @@ Other: e.g., “based on CPT coding”
 * domain team (object) : 
 
 ### CreateCodeSystemExpressionItem 
+* Most of the externally curated and defined concept set expressions are defined in ICD10CM, ICD10PCS, LOINC, RxNorm, SNOMEDCT and other value set terminology terms. This API will allow to add the concept set expression items using the non-standard OMOP vocabulary. 
