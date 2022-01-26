@@ -16,6 +16,7 @@ Other: e.g., “based on CPT coding”
 * Assigned SME: Specify the subject matter expert for the Concept Set. This field is optional and can be edited later.
 * Research Project: Select the research project the Concept Set is initially being created for.
 * Example of data
+*
 `data = {
     "actionTypeRid": "ri.actions.main.action-type.ef6f89de-d5e3-450c-91ea-17132c8636ae",
     "parameters": {
@@ -64,6 +65,61 @@ Other: e.g., “based on CPT coding”
 * provenance (string) : this text is generated from the concept set value set authoritative source
 * intended research project (object): set to Data Ingest & Harmonization research project id RP-4A9E27
 * domain team (object) : 
+* Example of data
 
+cs_version_create_data = {
+    "actionTypeRid": "ri.actions.main.action-type.fb260d04-b50e-4e29-9d39-6cce126fda7f",
+    "parameters": {
+        "params": {
+            "ri.actions.main.parameter.51e12235-c217-47e2-a347-240d379434e8": {
+                "type": "objectLocator",
+			    "objectLocator": 	{
+	        	"objectTypeId": "omop-concept-set-container",
+		        "primaryKey": {
+			        "concept_set_id": {
+				    "type": "string",
+				    "string": "<must match the concept name string specified in the container creation>"
+            }}}},
+            "ri.actions.main.parameter.c58b7fa6-e6b4-49ad-8535-433507fe3d13": {
+             "type": "integer",
+             "integer": 1,
+            },
+            "ri.actions.main.parameter.c3e857d9-a9d8-423c-9dec-610e4e90f971": {
+                "type": "objectLocator",
+			    "objectLocator": 	{
+	        	"objectTypeId": "version_id",
+		        "primaryKey": {
+			        "version_id": {
+				    "type": "integer",
+				    "integer": 1
+			}}}},
+            "ri.actions.main.parameter.ae8b8a16-c690-42fa-b828-e6032<4074661": {
+            "type": "string",
+            "string": "Initial [VSAC] version"
+            },
+            "ri.actions.main.parameter.2d5df665-6728-4f6e-83e5-8256551f8851" : {
+            "type": "string",
+            "string": "<intension string build from vsac source is set here>"
+            },
+            "ri.actions.main.parameter.32d1ce35-0bc1-4935-ad18-ba4a45e8113f": {
+             "type": "string",
+             "string": "<limitations text from vsac source is set here>"
+            },
+            "ri.actions.main.parameter.5577422c-02a4-454a-97d0-3fb76425ba8c": {
+            "type": "string",
+            "string": "<provenance built from the VSAC source is set here>"
+            },
+            "ri.actions.main.parameter.465404ad-c767-4d73-ab26-0d6e083eab8e": {
+            "type": "objectLocator",
+			"objectLocator": 	{
+	        	"objectTypeId": "research-project-id",
+		        "primaryKey": {
+			        "project_id": {
+				    "type": "string",
+				    "string": "[RP-4A9E27]"
+			}
+
+    }}}`
+`
 ### CreateCodeSystemExpressionItem parameters
 * Most of the externally curated and defined concept set expressions are defined in ICD10CM, ICD10PCS, LOINC, RxNorm, SNOMEDCT and other value set terminology terms. This API will allow to add the concept set expression items using the non-standard OMOP vocabulary. 
