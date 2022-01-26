@@ -51,8 +51,19 @@ Other: e.g., “based on CPT coding”
                 "object": "[RP-4A9E27]"
             },
         }
-        }
-}
+        },
+    "ri.actions.main.parameter.36a1670f-49ca-4491-bb42-c38707bbcbb2": {
+    		"type": "objectLocator",
+			"objectLocator": 	{
+	        	"objectTypeId": "omop-concept-set-container",
+		        "primaryKey": {
+			        "concept_set_id": {
+				    "type": "string",
+				    "string": "<[VSAC] VSAC Concept set name>"
+			}
+		}
+	}
+}}
 `
 ### CreateNewDraftVersion parameters
 * While creating a new concept set, the version will be always the first version. 
