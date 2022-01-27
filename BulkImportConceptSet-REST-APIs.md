@@ -67,7 +67,7 @@ Other: e.g., “based on CPT coding”
 			}
 		}
 	}
-}
+}}
 ```
 ### CreateNewDraftVersion parameters
 * While creating a new concept set, the version will be always the first version. 
@@ -86,7 +86,6 @@ Other: e.g., “based on CPT coding”
 ```cs_version_create_data = {
     "actionTypeRid": "ri.actions.main.action-type.fb260d04-b50e-4e29-9d39-6cce126fda7f",
     "parameters": {
-        "params": {
             "ri.actions.main.parameter.51e12235-c217-47e2-a347-240d379434e8": {
                 "type": "objectLocator",
 			    "objectLocator": 	{
@@ -135,6 +134,7 @@ Other: e.g., “based on CPT coding”
 				    "string": "RP-4A9E27"
 			}
     }}}
+}
 ```
 
 ### CreateCodeSystemExpressionItem parameters
