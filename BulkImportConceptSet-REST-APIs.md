@@ -49,11 +49,11 @@ Other: e.g., “based on CPT coding”
             "ri.actions.main.parameter.a3eace19-c42d-4ff5-aa63-b515f3f79bdd": {
                 "type": "objectLocator",
                 "objectLocator": {
-                    "objectTypeId" : "research_project",
+                    "objectTypeId" : "research-project",
                     "primaryKey": {
                         "research_project_uid": {
                         "type": "string",
-                        "string": "[RP-4A9E27]"
+                        "string": "RP-4A9E27"
                     },
                 }
             }},
@@ -129,11 +129,11 @@ Other: e.g., “based on CPT coding”
             "ri.actions.main.parameter.465404ad-c767-4d73-ab26-0d6e083eab8e": {
             "type": "objectLocator",
 			"objectLocator": 	{
-	        	"objectTypeId": "research-project-id",
+	        	"objectTypeId": "research-project",
 		        "primaryKey": {
-			        "project_id": {
+			        "research_project_uid": {
 				    "type": "string",
-				    "string": "[RP-4A9E27]"
+				    "string": "RP-4A9E27"
 			}
     }}}
 ```
