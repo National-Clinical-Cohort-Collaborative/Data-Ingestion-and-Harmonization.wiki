@@ -20,7 +20,6 @@ Other: e.g., “based on CPT coding”
 ```data = {
     "actionTypeRid": "ri.actions.main.action-type.ef6f89de-d5e3-450c-91ea-17132c8636ae",
     "parameters": {
-        "params": {
             "ri.actions.main.parameter.1b5cd6e9-b220-4551-b97d-245b9fa86807":
             {
                 "type": "string",
@@ -68,7 +67,7 @@ Other: e.g., “based on CPT coding”
 			}
 		}
 	}
-}}
+}
 ```
 ### CreateNewDraftVersion parameters
 * While creating a new concept set, the version will be always the first version. 
