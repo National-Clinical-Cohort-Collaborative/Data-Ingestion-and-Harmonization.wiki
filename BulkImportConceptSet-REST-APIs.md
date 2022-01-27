@@ -1,7 +1,7 @@
 # Externally curated and defined Concept Set can be imported into the N3C Enclave using the following REST APIs
 ## Concept set is created by POST request. Concept set consists of concept set container, concept set version, concept set code system expression items
 * Endpoint:  https:unite.nih.gov/actions
-* headers should contain the authentication bearer token, documentation is found [here](https://unite.nih.gov/workspace/documentation/developer/api/general/authorization)
+* headers should contain the authentication bearer token. Documentation about this can be found [here](https://unite.nih.gov/workspace/documentation/developer/api/general/authorization)
 * Specify the “actionTypeRid”: in the data along with all of its parameters
 * POST request to create the concept set container, concept set version, concept set expression items
 
