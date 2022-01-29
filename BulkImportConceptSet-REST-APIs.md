@@ -1,8 +1,9 @@
 # Externally curated and defined Concept Set can be imported into the N3C Enclave using the following REST APIs
 ## Concept set is created by POST request. Concept set consists of concept set container, concept set version, concept set code system expression items
-* Endpoint:  https:unite.nih.gov/actions
+* Endpoint:  https:unite.nih.gov/actions/api/actions
 * headers should contain the authentication bearer token. Documentation about this can be found [here](https://unite.nih.gov/workspace/documentation/developer/api/general/authorization)
-* Specify the “actionTypeRid”: in the data along with all of its parameters
+* headers should also include 'content-type: application/json'
+* Specify the “actionTypeRid”: in the data along with all of its parameters and its ids
 * POST request to create the concept set container, concept set version, concept set expression items
 
 ### CreateNewConceptSetContainer parameters
@@ -56,17 +57,6 @@ Other: e.g., “based on CPT coding”
                     },
                 }
             }},
-    "ri.actions.main.parameter.36a1670f-49ca-4491-bb42-c38707bbcbb2": {
-    		"type": "objectLocator",
-			"objectLocator": 	{
-	        	"objectTypeId": "omop-concept-set-container",
-		        "primaryKey": {
-			        "concept_set_id": {
-				    "type": "string",
-				    "string": "<[VSAC] VSAC Concept set name>"
-			}
-		}
-	}
 }}
 ```
 ### CreateNewDraftVersion parameters
@@ -80,7 +70,9 @@ Other: e.g., “based on CPT coding”
 * provenance (string) : this text is generated from the concept set value set authoritative source
 * intended research project (object): set to Data Ingest & Harmonization research project id RP-4A9E27
 * domain team (object) : 
-* codeset_id - randomly generated id in 10,000,000 range value to be used as codeset_id 
+* codeset_id - the concept set version id of the version you're creating must be passed in. It needs to be unique, and it needs to be within the reserved range of ids, integer within the following range:  1,000,000,000, 1,001,000,000.
+Its id is  ri.actions.main.parameter.eac89354-a3bf-465e-a4be-bbf22a6e2c50
+
 * Example of data
 
 ```cs_version_create_data = {
