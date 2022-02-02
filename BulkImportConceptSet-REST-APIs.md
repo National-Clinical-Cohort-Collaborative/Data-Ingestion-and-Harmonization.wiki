@@ -89,7 +89,7 @@ Its id is  ri.actions.main.parameter.eac89354-a3bf-465e-a4be-bbf22a6e2c50
 		        "primaryKey": {
 			        "concept_set_id": {
 				    "type": "string",
-				    "string": "<must match the concept name string specified in the container creation>"
+				    "string": "<cs_name, must match the concept name string specified in the container creation>"
             }}}},
             "ri.actions.main.parameter.c58b7fa6-e6b4-49ad-8535-433507fe3d13": {
                 "null": {},
