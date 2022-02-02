@@ -88,9 +88,9 @@ Its id is  ri.actions.main.parameter.eac89354-a3bf-465e-a4be-bbf22a6e2c50
 				    "string": "<must match the concept name string specified in the container creation>"
             }}}},
             "ri.actions.main.parameter.c58b7fa6-e6b4-49ad-8535-433507fe3d13": {
-             "type": "integer",
-             "integer": 1,
-            },
+                "null": {},
+                "type": "null"
+            },  # deprecated, but required until it is dropped, current max version           
             "ri.actions.main.parameter.c3e857d9-a9d8-423c-9dec-610e4e90f971": {
                 "type": "objectLocator",
 			    "objectLocator": 	{
