@@ -63,7 +63,7 @@ Other: e.g., “based on CPT coding”
             }},
 }}
 ```
-### CreateNewDraftVersion parameters
+### CreateNewDraftOMOPConceptSetVersion parameters
 * While creating a new concept set, the version will be always the first version. 
 * concept set container (object) 
 * current max version number (integer) 
