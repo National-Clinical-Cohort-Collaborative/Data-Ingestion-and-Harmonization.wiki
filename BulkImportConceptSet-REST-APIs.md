@@ -145,7 +145,7 @@ Its id is  ri.actions.main.parameter.eac89354-a3bf-465e-a4be-bbf22a6e2c50
 * Include Descendents (boolean type)
 * Include Mapped (boolean type)
 * Optional Annotation (string | null type)
-* Codes (List of colon-delimited strings)
+* Codes (List of colon-delimited stringList)
 ```
 Version (object type): ri.actions.main.parameter.ad298972-0db3-4d85-9bbc-0c9ecd6ecf01
 Exclude (boolean type): ri.actions.main.parameter.4a7ac14f-b292-4105-b7f5-5d0817b8cdc4
