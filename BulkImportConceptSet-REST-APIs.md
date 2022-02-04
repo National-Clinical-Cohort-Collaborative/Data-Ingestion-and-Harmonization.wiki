@@ -137,5 +137,5 @@ Its id is  ri.actions.main.parameter.eac89354-a3bf-465e-a4be-bbf22a6e2c50
 }
 ```
 
-### CreateCodeSystemExpressionItem parameters
+### addCodeAsVersionExpression parameters
 * Most of the externally curated and defined concept set expressions are defined in ICD10CM, ICD10PCS, LOINC, RxNorm, SNOMEDCT and other value set terminology terms. This API will allow to add the concept set expression items using the non-standard OMOP vocabulary. 
