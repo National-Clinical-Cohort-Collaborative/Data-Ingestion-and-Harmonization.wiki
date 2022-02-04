@@ -6,7 +6,7 @@
 * Specify the “actionTypeRid”: in the data along with all of its parameters and its ids
 * POST request to create the concept set container, concept set version, concept set expression items
 
-### CreateNewConceptSetContainer parameters
+### CreateNewConceptSet parameters
 * Concept Set Name: Enter a descriptive name for this Concept Set. This name must be unique and cannot be changed so choose carefully.
 * Intention: Select the intended scope of the of Concept Set (Broad, Narrow, Mixed) then type in a short description of the scope of what the Concept Set represents e.g., “Broad - Asthma diagnoses that are primary and wide range of severity.”
 Broad: A Concept Set that is as inclusive as possible, e.g., all systemic steroids.
