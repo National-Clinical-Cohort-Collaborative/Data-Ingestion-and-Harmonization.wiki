@@ -3,8 +3,9 @@
 * Endpoint:  https:unite.nih.gov/actions/api/actions
 * headers should contain the authentication bearer token. Documentation about this can be found [here](https://unite.nih.gov/workspace/documentation/developer/api/general/authorization)
 * headers should also include 'content-type: application/json'
-* Specify the “actionTypeRid”: in the data along with all of its parameters and its ids
-* POST request to create the concept set container, concept set version, concept set expression items
+* Specify the “actionTypeRid”: in the data along with all of its parameters and its ids.
+* POST request to create the concept set container, concept set version, concept set expression items.
+* concept set expression items can be code and code system pair as a stringList instead of OMOP concept_ids.
 
 ### CreateNewConceptSet parameters
 * Concept Set Name: Enter a descriptive name for this Concept Set. This name must be unique and cannot be changed so choose carefully.
