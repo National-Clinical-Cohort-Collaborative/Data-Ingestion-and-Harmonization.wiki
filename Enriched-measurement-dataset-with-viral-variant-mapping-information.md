@@ -7,4 +7,4 @@ measurement_concept_id is map to SNOMEDCT of LOINC [96741-4](https://loinc.org/9
 * The the Pango lineage from the Viral_Variant_Summary is referenced and the value_as_concept_id will contain the concept id that is equivalent to the SNOMEDCT measurement qualifier value concept id. 
 > i.e. Greek letter omicron (qualifier value) is mapped to 4228611
 
-## Note, the visit_occurrence_id is left blank as the site might have the ability to link to an actual visit to the hospital as may be a result to a pharmacy
+* Note, the visit_occurrence_id in this measurement dataset is left blank as it may not be a visit to an hospital location but a visit to a pharmacy or lab site.
