@@ -161,6 +161,7 @@ Its id is  ri.actions.main.parameter.eac89354-a3bf-465e-a4be-bbf22a6e2c50
 "ri.actions.main.parameter.63e31a99-6b94-4580-b95a-a482ed64fed0": {
 "null": {}, "type": "null"}, 
 "ri.actions.main.parameter.c9a1b531-86ef-4f80-80a5-cc774d2e4c33": {
-"type": "stringList", "stringList": ["SNOMEDCT:10295004", "SNOMEDCT:396460000", "SNOMEDCT:396461001", "SNOMEDCT:397575003", "SNOMEDCT:40028009", "SNOMEDCT:40210001", "SNOMEDCT:402479002", "SNOMEDCT:40444006", "ICD10CM:K76.2", "ICD10CM:K76.3", "ICD10CM:K76.4", "ICD10CM:K76.5", "ICD10CM:K76.6", "ICD10CM:K76.7", "ICD10CM:K76.81", "ICD10CM:K76.89", "ICD10CM:K76.9", "ICD10CM:K77"]}}}
+"type": "stringList", "stringList": ["SNOMEDCT:10295004", "SNOMEDCT:396460000","SNOMEDCT:40210001", 
+"ICD10CM:K76.2", "ICD10CM:K76.3", "ICD10CM:K76.4", "ICD10CM:K76.89", "ICD10CM:K76.9", "ICD10CM:K77"]}}}
 
 ```
