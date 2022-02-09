@@ -96,15 +96,6 @@ Its id is  ri.actions.main.parameter.eac89354-a3bf-465e-a4be-bbf22a6e2c50
                 "null": {},
                 "type": "null"
             },  # deprecated, but required until it is dropped, current max version           
-            #"ri.actions.main.parameter.c3e857d9-a9d8-423c-9dec-610e4e90f971": {
-            #    "type": "objectLocator",
-	    #		    "objectLocator": 	{
-	    #    	"objectTypeId": "version_id",
-	    #	        "primaryKey": {
-	    #		        "version_id": {
-	    #			    "type": "integer",
-            #				    "integer": 1
-	    #		}}}},
             "ri.actions.main.parameter.c3e857d9-a9d8-423c-9dec-610e4e90f971": {
                 "null": {},
                 "type": "null"
