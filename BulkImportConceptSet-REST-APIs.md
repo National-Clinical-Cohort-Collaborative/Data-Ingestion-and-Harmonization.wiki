@@ -92,30 +92,37 @@ Its id is  ri.actions.main.parameter.eac89354-a3bf-465e-a4be-bbf22a6e2c50
 				    "type": "string",
 				    "string": "<cs_name, must match the concept name string specified in the container creation>"
             }}}},
+            # deprecated, but required until it is dropped, current max version 
             "ri.actions.main.parameter.c58b7fa6-e6b4-49ad-8535-433507fe3d13": {
                 "null": {},
                 "type": "null"
-            },  # deprecated, but required until it is dropped, current max version           
+            },  
+            # legacy version, but required for now, version to start with which is 1           
             "ri.actions.main.parameter.c3e857d9-a9d8-423c-9dec-610e4e90f971": {
                 "null": {},
                 "type": "null"
-            },  # legacy version, but required for now, version to start with which is 1            
+            },              
+            # update message, required
             "ri.actions.main.parameter.ae8b8a16-c690-42fa-b828-e6032<4074661": {
             "type": "string",
             "string": "Initial [VSAC] version"
             },
+            # intension 
             "ri.actions.main.parameter.2d5df665-6728-4f6e-83e5-8256551f8851" : {
             "type": "string",
             "string": "<intension string build from vsac source is set here>"
             },
+            # limitations 
             "ri.actions.main.parameter.32d1ce35-0bc1-4935-ad18-ba4a45e8113f": {
              "type": "string",
              "string": "<limitations text from vsac source is set here>"
             },
+            # provenance
             "ri.actions.main.parameter.5577422c-02a4-454a-97d0-3fb76425ba8c": {
             "type": "string",
             "string": "<provenance built from the VSAC source is set here>"
             },
+            # research project  
             "ri.actions.main.parameter.465404ad-c767-4d73-ab26-0d6e083eab8e": {
             "type": "objectLocator",
 			"objectLocator": 	{
