@@ -18,7 +18,7 @@ Other: e.g., “based on CPT coding”
 * Assigned SME: Specify the subject matter expert for the Concept Set. This field is optional and can be edited later.
 * Research Project: Select the research project the Concept Set is initially being created for.
 * Example of data
-*
+
 ```data = {
     "actionTypeRid": "ri.actions.main.action-type.ef6f89de-d5e3-450c-91ea-17132c8636ae",
     "parameters": {
