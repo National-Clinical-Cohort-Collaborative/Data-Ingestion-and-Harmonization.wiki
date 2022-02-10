@@ -4,6 +4,7 @@
 * headers should contain the authentication bearer token. Documentation about this can be found [here](https://unite.nih.gov/workspace/documentation/developer/api/general/authorization)
 * headers should also include 'content-type: application/json'
 * Specify the “actionTypeRid”: in the data along with all of its parameters and its ids.
+* Use the Get request to retrieve the container version id. This is a required parameter to add the CodeExpressionItems.  
 * POST request to create the concept set container, concept set version, concept set expression items.
 * concept set expression items can be code and code system pair as a stringList instead of OMOP concept_ids.
 
