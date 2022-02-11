@@ -4,9 +4,30 @@
 - measurement_concept_id is map to SNOMEDCT of LOINC [96741-4](https://loinc.org/96741-4/)
 - pango lineage is mapped as value_as_concept_id 
 - the free text summary is stored in the value_as_source_value
-> i.e. a free text summary for the variant that should include at minimum the WHO variant name (i.e., Greek letter name, for example "Omicron") OR the Pango lineage (e.g., "B.1.1.529")	B.1.617.2|21J (Delta)|USA: Connecticut|CDCBI-CRSP_2Y5TF7OE6OJLBO74
+> i.e. the value_as_concept_id is mapped using the free text summary data for the variant which should include at minimum the WHO variant name (i.e., Greek letter name, for example "Omicron") OR the Pango lineage (e.g., "B.1.1.529")	B.1.617.2|21J (Delta)|USA: Connecticut|CDCBI-CRSP_2Y5TF7OE6OJLBO74
 
-* The the Pango lineage from the Viral_Variant_Summary is referenced and the value_as_concept_id will contain the concept id that is equivalent to the SNOMEDCT measurement qualifier value concept id. 
-> i.e. Greek letter omicron (qualifier value) is mapped to 4228611
+* value_as_concept_id is the concept_id of the greek letter qualifier from the SNOMEDCT vocabruary.
+ 
+* Note, visit_occurrence_id in this measurement dataset may not be available. The specimen date value may be used to approximate the visit date. The person_id will be set if the PPRL matched person exist. 
 
-* Note, the visit_occurrence_id in this measurement dataset is left blank as it may not be a visit to an hospital location but a visit to a pharmacy or lab site.
+target_domain	|target_concept_id	|pango_lineage	|who_lable	|value_as_concept_id
+MEASUREMENT	36033667	B.1.1.7	Alpha	4137015
+MEASUREMENT	36033667	B.1.351	Beta	4126030
+MEASUREMENT	36033667	P.1	Gamma	4224573
+MEASUREMENT	36033667	B.1.427	Epsilon	4129283
+MEASUREMENT	36033667	B.1.429	Epsilon	4129283
+MEASUREMENT	36033667	B.1.525	Eta	4224574
+MEASUREMENT	36033667	B.1.526	Iota	4127655
+MEASUREMENT	36033667	B.1.617.1	Kappa	4126534
+MEASUREMENT	36033667	B.1.617.3	N/A	45884396
+MEASUREMENT	36033667	P.2	Zeta	4226646
+MEASUREMENT	36033667	B.1.621	Mu	4134629
+MEASUREMENT	36033667	B.1.621.1	Mu	4134629
+MEASUREMENT	36033667	C.37	Lambda	4228772
+MEASUREMENT	36033667	B.1.617.2	Delta	4129645
+MEASUREMENT	36033667	B.1.1.529	Omicron	4228611
+MEASUREMENT	36033667	Q.	Alpha	4137015
+MEASUREMENT	36033667	B.1	Alpha	4137015
+MEASUREMENT	36033667	P.1	Gamma	4224573
+MEASUREMENT	36033667	AY.	Delta	4129645
+MEASUREMENT	36033667	BA.	Omicron	4228611
