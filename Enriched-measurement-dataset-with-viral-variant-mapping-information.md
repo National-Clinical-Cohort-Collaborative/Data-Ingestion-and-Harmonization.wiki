@@ -6,8 +6,10 @@
 - the free text summary is stored in the value_as_source_value
 > i.e. the value_as_concept_id is mapped using the free text summary data for the variant which should include at minimum the WHO variant name (i.e., Greek letter name, for example "Omicron") OR the Pango lineage (e.g., "B.1.1.529")	B.1.617.2|21J (Delta)|USA: Connecticut|CDCBI-CRSP_2Y5TF7OE6OJLBO74
 
-* value_as_concept_id is the concept_id of the greek letter qualifier from the SNOMEDCT vocabruary.
+* value_as_concept_id is the categorical result of the viral variant lab test and will be noted with the the concept_id of the greek letter qualifier from the SNOMEDCT vocabruary.
  
+* the original viral variant summary text will be stored in the value_as_source_value field. 
+
 * Note, visit_occurrence_id in the measurement dataset may not be available. The specimen date value may be used to approximate the visit date. The person_id will be set if the PPRL matched person exist. 
 
 |target_domain	|target_concept_id |pango_lineage  |who_label       |value_as_concept_id|
