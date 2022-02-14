@@ -13,6 +13,7 @@
 * Note, visit_occurrence_id in the measurement dataset may not be available. The specimen date value may be used to approximate the visit date. The person_id will be set if the PPRL matched person exist. 
 
 * This mapping table will get updated when the new pango_lineage becomes available from the public source. 
+* pango_lineage and who_label will be added to the measurement domain for reference. If the sub_lineage information is available it will be present in the sub_lineage column.  
 
 |target_domain	|target_concept_id |pango_lineage  |who_label       |value_as_concept_id|
 |----------------|----------------|----------------|----------------|----------------|
