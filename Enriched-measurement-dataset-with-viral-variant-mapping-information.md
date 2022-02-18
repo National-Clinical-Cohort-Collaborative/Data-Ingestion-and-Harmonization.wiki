@@ -37,3 +37,5 @@
 |MEASUREMENT	|36033667	|P.1	|Gamma	|4224573|
 |MEASUREMENT	|36033667	|AY.	|Delta	|4129645|
 |MEASUREMENT	|36033667	|BA.	|Omicron	|4228611|
+
+* N3C info [page](https://discovery.biothings.io/faq/n3c#parsing-info)
