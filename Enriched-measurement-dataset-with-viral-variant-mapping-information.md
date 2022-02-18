@@ -39,3 +39,4 @@
 |MEASUREMENT	|36033667	|BA.	|Omicron	|4228611|
 
 * N3C PPRL viral variant info [page](https://discovery.biothings.io/faq/n3c#parsing-info)
+* CDC on viral variant info [page](https://www.cdc.gov/coronavirus/2019-ncov/variants/variant-classifications.html)
