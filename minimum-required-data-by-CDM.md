@@ -1,5 +1,6 @@
 * OMOP CDM
-|---|---|
+|TABLE| REQUIRED OR OPTIONAL|
+|----|----|
 |PERSON	|Required|
 OBSERVATION_PERIOD	Required
 VISIT_OCCURRENCE	Required
