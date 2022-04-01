@@ -14,16 +14,16 @@
 |NOTE| Optional |	Required if participating in NLP|
 |NOTE_NLP	|Optional |	Required if participating in NLP|
 |OBSERVATION	|Required |
-SPECIMEN	Optional
-FACT_RELATIONSHIP	Omit
-LOCATION	Required
-CARE_SITE	Required
-PROVIDER	Required
-PAYER_PLAN_PERIOD	Omit
-COST	Omit
-DRUG_ERA	Required
-DOSE_ERA	Optional
-|CONDITION_ERA	|Required
-|METADATA	|Omit
-|CDM_SOURCE	|Omit
+|SPECIMEN	|Optional|
+|FACT_RELATIONSHIP|	Omit|
+|LOCATION	|Required|
+|CARE_SITE	|Required|
+|PROVIDER	|Required|
+|PAYER_PLAN_PERIOD|	Optional|
+|COST	|Omit|
+|DRUG_ERA|	Required|
+|DOSE_ERA|	Optional|
+|CONDITION_ERA	|Required|
+|METADATA	|Omit|
+|CDM_SOURCE	|Omit|
 |DEATH	|Required|
