@@ -23,7 +23,7 @@
 |VX_ROUTE	|OT	|OT=Other|	0|
 
 ## TriNetX CDM
-* medication table
+* medication table value set mappings
 
 |cdm table column name | src_code| src_code_description | concept_id|
 |----|----|----|----|
