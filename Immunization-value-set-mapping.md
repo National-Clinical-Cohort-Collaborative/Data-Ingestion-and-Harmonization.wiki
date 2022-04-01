@@ -40,6 +40,8 @@
 |rx_source	|H	|Medication history	|44787730	|
 
 * medication: route_of_administration
+
 |cdm table column name | src_code| src_code_description | concept_id|
 |----|----|----|----|
+
 
