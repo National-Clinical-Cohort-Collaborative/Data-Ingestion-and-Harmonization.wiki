@@ -24,6 +24,7 @@
 
 ## TriNetX CDM
 * medication table
+
 |cdm table column name | src_code| src_code_description | concept_id|
 |----|----|----|----|
 |rx_source	|A	|Medication administration	|581373	|
