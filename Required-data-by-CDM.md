@@ -17,7 +17,7 @@
 |SPECIMEN	|Optional|
 |FACT_RELATIONSHIP|	Omit|
 |LOCATION	|Required|
-|CARE_SITE	|Required|
+|CARE_SITE	|Required| care location|
 |PROVIDER	|Required|
 |PAYER_PLAN_PERIOD|	Optional|
 |COST	|Omit|
