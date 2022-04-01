@@ -1,5 +1,5 @@
 ## PCORnet CDM
-* Only the immunization with completed status should be included. i.e. vx_status = 'CP' Other values of vx_status are ER, ND, IC, NI, UN, OT. 
+* Only the immunization with completed status should be included in the drug_exposure. i.e. vx_status = 'CP' Other values of vx_status are ER, ND, IC, NI, UN, OT. 
 * CP = Completed.
 * vx_code_type can be CX, ND, CH, RX, NI, UN, OT. i.e. CX=CVX, ND=NDC, CH=CPT or HCPCS, RX=RxNorm, NI=No Information, UN=Unknown, OT=Other
 * immunization table values set mapping information is listed below.
