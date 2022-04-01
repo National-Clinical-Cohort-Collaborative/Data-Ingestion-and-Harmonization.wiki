@@ -59,7 +59,7 @@
 |-------|-------|-----|
 |PATIENT_DIMENSION	|Required	||
 |VISIT_DIMENSION	|Required|	
-|OBSERVATION_FACT	|Required|	Fields not required: OBSERVATION_BLOB
+|OBSERVATION_FACT	|Required|	Fields not required: OBSERVATION_BLOB but required for optional data|
 |N3C_VOCAB_MAP	|Required	|Necessary to translate site prefixes to OMOP mappable domains
 |ACT_STANDARD2LOCAL_CODE_MAP	|Optional| Only necessary for sites that have a more complicated local to standard terminology mapping; not just a different terminology prefix.|
 |CONCEPT_DIMENSION	|Optional|	Only for sites that want to share|
