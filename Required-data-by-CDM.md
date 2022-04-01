@@ -43,15 +43,15 @@
 |LDS_ADDRESS_HISTORY	|Optional|	Highly recommended to populate at least most current ZIP|
 |MED_ADMIN	|Required	||
 |OBS_CLIN	|Optional	|Only needed if your site has opted to populate extra COVID variables in this table.|
-|OBS_GEN	|Optional	|Only needed if your site has opted to populate extra COVID variables in this table.|
+|OBS_GEN	|Optional	|Required for LONG COVID and other extra COVID variables populated in this table.|
 |PRESCRIBING	|Required	|
-|PRO_CM	|Optional|	
+|PRO_CM	|Optional|	|
 |PROCEDURES	|Required	|
-|PROVIDER	|Optional|	
-|VITAL	|Required	|
-|ENROLLMENT	|Omit	|
-|PCORNET_TRIAL	|Omit	|
-|HASH_TOKEN	|Omit	|
+|PROVIDER	|Optional||	
+|VITAL	|Required	||
+|ENROLLMENT	|Omit	||
+|PCORNET_TRIAL	|Omit	||
+|HASH_TOKEN	|Omit	||
 |HARVEST	|Omit	||
 
 ## i2b2Act CDM
