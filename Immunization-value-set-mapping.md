@@ -21,3 +21,5 @@
 |VX_ROUTE	|INTRAVENOUS	|Intravenous route (qualifier value)	|4171047
 |VX_ROUTE	|INTRADERMAL	|Intradermal route (qualifier value)	|4156706
 |VX_ROUTE	|OT	|OT=Other|	0|
+
+## TriNetX CDM
