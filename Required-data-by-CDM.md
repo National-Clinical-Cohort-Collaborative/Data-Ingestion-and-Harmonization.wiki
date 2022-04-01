@@ -12,8 +12,8 @@
 |MEASUREMENT|	Required| |
 |VISIT_DETAIL|	Optional| Required if participating in ADT|
 |NOTE| Optional |	Required if participating in NLP|
-NOTE_NLP	|Optional |	Required if participating in NLP|
-OBSERVATION	Required
+|NOTE_NLP	|Optional |	Required if participating in NLP|
+|OBSERVATION	|Required |
 SPECIMEN	Optional
 FACT_RELATIONSHIP	Omit
 LOCATION	Required
@@ -23,7 +23,7 @@ PAYER_PLAN_PERIOD	Omit
 COST	Omit
 DRUG_ERA	Required
 DOSE_ERA	Optional
-CONDITION_ERA	Required
-METADATA	Omit
-CDM_SOURCE	Omit
-DEATH	Required
+|CONDITION_ERA	|Required
+|METADATA	|Omit
+|CDM_SOURCE	|Omit
+|DEATH	|Required|
