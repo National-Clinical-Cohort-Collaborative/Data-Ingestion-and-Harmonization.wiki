@@ -1,6 +1,6 @@
 ## OMOP CDM
 
-|TABLE Name | REQUIRED OR OPTIONAL| comment|
+|TABLE Name | REQUIRED OR OPTIONAL| Comments|
 |-------|-------|-----|
 |PERSON	|Required||
 |OBSERVATION_PERIOD|	Required|
