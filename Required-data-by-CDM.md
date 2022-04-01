@@ -9,10 +9,10 @@
 |DRUG_EXPOSURE|	Required|
 |PROCEDURE_OCCURRENCE	|Required|
 |DEVICE_EXPOSURE	|Optional|
-MEASUREMENT	Required
-VISIT_DETAIL	Omit
-NOTE	Omit
-NOTE_NLP	Omit
+|MEASUREMENT|	Required|
+|VISIT_DETAIL|	Omit
+|NOTE| Optional |	Required if participating in NLP|
+NOTE_NLP	Optional |	Required if participating in NLP|
 OBSERVATION	Required
 SPECIMEN	Optional
 FACT_RELATIONSHIP	Omit
