@@ -3,7 +3,7 @@
 * CP = Completed.
 * vx_code_type can be CX, ND, CH, RX, NI, UN, OT. i.e. CX=CVX, ND=NDC, CH=CPT or HCPCS, RX=RxNorm, NI=No Information, UN=Unknown, OT=Other
 * immunization table values set mapping information is listed below.
-* vx_source
+* Immunization: vx_source
 
 |cdm table column name | src_code| src_code_description | concept_id|
 |----|----|----|----|
@@ -16,7 +16,7 @@
 |VX_SOURCE	|EF	|EF=External Feed	|32818|
 |VX_SOURCE	|IS	|IS=Immunization Information Systems	|32818|
 
-* vx_route
+* Immunization: vx_route
 
 |cdm table column name | src_code| src_code_description | concept_id|
 |----|----|----|----|
@@ -30,6 +30,7 @@
 
 ## TriNetX CDM
 * medication table value set mappings
+* medication: rx_source
 
 |cdm table column name | src_code| src_code_description | concept_id|
 |----|----|----|----|
@@ -37,3 +38,8 @@
 |rx_source	|O	|Medication order	|38000275	|
 |rx_source	|P	|Prescription	|38000177	|
 |rx_source	|H	|Medication history	|44787730	|
+
+* medication: route_of_administration
+|cdm table column name | src_code| src_code_description | concept_id|
+|----|----|----|----|
+
