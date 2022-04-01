@@ -21,7 +21,7 @@
 * [COVID-19 LOINC corrected](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/COVID19-LOINC-code--corrected)
 * [Safe Harbor Requirement](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Safe-Harbor-Requirement)
 * [type_concept_id default values](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/type_concept_id-default-values)
-
+* [Immunization value-set mappings](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Immunization-value-set-mapping)
 * [Lab confirmed positive cohort definition](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Cohort-Definition-for-Covid-Lab-confirmed-OR-Diagnosed)
 * [BulkImportConceptSetCreation](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/BulkImportConceptSet-REST-APIs)
 * [Viral Variant Mapping Information](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Enriched-measurement-dataset-with-viral-variant-mapping-information)
