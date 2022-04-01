@@ -1,6 +1,6 @@
 ## OMOP CDM
 
-|TABLE| REQUIRED OR OPTIONAL| comment|
+|TABLE Name | REQUIRED OR OPTIONAL| comment|
 |-------|-------|-----|
 |PERSON	|Required||
 |OBSERVATION_PERIOD|	Required|
@@ -27,3 +27,28 @@
 |METADATA	|Omit|
 |CDM_SOURCE	|Omit|
 |DEATH	|Required|
+
+## PCORNet CDM
+Table Name	Required?	Comments
+DEMOGRAPHIC	Required	
+ENCOUNTER	Required	
+CONDITION	Required	
+DEATH	Required	
+DEATH_CAUSE	Optional	Many sites do not have this table populated. Great to have from those that do.
+DIAGNOSIS	Required	
+DISPENSING	Optional	Many sites do not have this table populated. Great to have from those that do.
+IMMUNIZATION	Optional	
+LAB_RESULT_CM	Required	Highly recommended to map at least COVID lab results to RESULT_QUAL field
+LDS_ADDRESS_HISTORY	Optional	Highly recommended to populate at least most current ZIP
+MED_ADMIN	Required	
+OBS_CLIN	Optional	Only needed if your site has opted to populate extra COVID variables in this table.
+OBS_GEN	Optional	Only needed if your site has opted to populate extra COVID variables in this table.
+PRESCRIBING	Required	
+PRO_CM	Optional	
+PROCEDURES	Required	
+PROVIDER	Optional	
+VITAL	Required	
+ENROLLMENT	Omit	
+PCORNET_TRIAL	Omit	
+HASH_TOKEN	Omit	
+|HARVEST	|Omit	|
