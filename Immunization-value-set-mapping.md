@@ -23,3 +23,10 @@
 |VX_ROUTE	|OT	|OT=Other|	0|
 
 ## TriNetX CDM
+* medication table
+|cdm table column name | src_code| src_code_description | concept_id|
+|----|----|----|----|
+|rx_source	|A	|Medication administration	|581373	|
+|rx_source	|O	|Medication order	|38000275	|
+|rx_source	|P	|Prescription	|38000177	|
+|rx_source	|H	|Medication history	|44787730	|
