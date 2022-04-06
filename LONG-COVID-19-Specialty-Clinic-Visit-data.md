@@ -15,7 +15,9 @@ If "t" then add this data to the observation with the following values:
 
 |observation domain| value|
 |-------|--------|
-|observation_concept_id|'2004207791'|
-|observation_type_concept_id|'32817'|
-|observation_source_value|'N3C:LongCOVIDSpecialtyVisit'|
-|observation_source_concept_id|'2004207791'|
+|observation_concept_id|2004207791|
+|observation_type_concept_id|32817|
+|observation_source_value|N3C:LongCOVIDSpecialtyVisit|
+|observation_source_concept_id|2004207791|
+
+*** Encounter data should be processed for the visit_occurrence regardless of is_long_covid value.
