@@ -3,10 +3,10 @@
 CDMs are sending in Long COVID-19 specialty clinic visit data in various source tables. 
 Here we are documenting the mapping information and how we are harvesting this data from the various CDMs. 
 
-OMOP CDM
-PCORnet CDM
-TriNetX CDM
-ACT CDM
+`OMOP CDM`
+`PCORnet CDM`
+`TriNetX CDM`
+`ACT CDM`
 
 ### TriNetX CDM
 * Encounter table will have a column named 'is_long_covid'.  The values will be either "t" or "f". 
