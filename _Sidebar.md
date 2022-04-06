@@ -17,6 +17,7 @@
 * [ACT: Additional Mapping Notes](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/ACT-CDM-OBSERVATION_FACT-domain-mapping-logic-for-measurement-Target)
 * [TrinetX: Mapping Notes](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/TrinetX--Additional-Mapping-Notes)
 * [Qualitative Results VS Mapping](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Qualitative-Result-ValueSet-Concept-mappings)
+* [corrected LOINC when COVID test LOINC is missing]9https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/COVID19-LOINC-code--corrected)
 * [DEMOGRAPHIC VALUSETS](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/DEMOGRAPHIC-TERM-VALUESET-CROSS-WALK-TABLE)
 * [COVID-19 LOINC corrected](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/COVID19-LOINC-code--corrected)
 * [Safe Harbor Requirement](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Safe-Harbor-Requirement)
