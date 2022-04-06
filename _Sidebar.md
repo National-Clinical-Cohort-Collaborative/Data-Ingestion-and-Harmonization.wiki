@@ -24,7 +24,7 @@
 * [type_concept_id default values](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/type_concept_id-default-values)
 * [Immunization value-set mappings](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Immunization-value-set-mapping)
 * [Lab confirmed positive cohort definition](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Cohort-Definition-for-Covid-Lab-confirmed-OR-Diagnosed)
-* [Long COVID specialty clinic visit]( https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/LONG-COVID-19-Specialty-Clinic-Visit-data)
+* [Long COVID Specialty clinic visit]( https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/LONG-COVID-19-Specialty-Clinic-Visit-data)
 * [BulkImportConceptSetCreation](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/BulkImportConceptSet-REST-APIs)
 * [Viral Variant Mapping Information](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Enriched-measurement-dataset-with-viral-variant-mapping-information)
 
