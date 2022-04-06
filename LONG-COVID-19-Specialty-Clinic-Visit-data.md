@@ -1,0 +1,20 @@
+# LONG COVID SPECIALTY CLINIC VISIT DATA 
+
+CDMs are sending in Long COVID-19 specialty clinic visit data in various source tables. 
+Here we are documenting the mapping information and how we are harvesting this data from the various CDMs. 
+
+OMOP CDM
+PCORnet CDM
+TriNetX CDM
+ACT CDM
+
+### TriNetX CDM
+* Encounter table will have a column named 'is_long_covid'.  The values will be either "t" or "f". 
+If "t" then add this data to the observation with the following values: 
+
+|observation domain| value|
+|-------|--------|
+|observation_concept_id|'2004207791'|
+|observation_type_concept_id|'32817'|
+|observation_source_value|'N3C:LongCOVIDSpecialtyVisit'|
+|observation_source_concept_id|'2004207791'|
