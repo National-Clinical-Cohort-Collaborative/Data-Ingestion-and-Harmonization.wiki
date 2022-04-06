@@ -3,6 +3,7 @@
 CDMs are sending in Long COVID-19 specialty clinic visit data in various source tables. 
 Here we are documenting the mapping information and how we are harvesting this data from the various CDMs. 
 
+`source CDMs:` 
 `OMOP CDM`
 `PCORnet CDM`
 `TriNetX CDM`
