@@ -1,8 +1,8 @@
 ### TriNetX CDM : text_result_val values
  
 |------------|-------------|
-|	Educated less than a high school degree	|	37079293	|
-|	Educated more than high school level	|	37079441	|
+|Educated less than a high school degree	|	37079293	|
+|Educated more than high school level	|	37079441	|
 |	Ninth grade to Twelfth grade	|	45881538	|
 |	College/University Degree(s)	|	45876259	|
 |	First grade to eighth grade	|	45878725	|
