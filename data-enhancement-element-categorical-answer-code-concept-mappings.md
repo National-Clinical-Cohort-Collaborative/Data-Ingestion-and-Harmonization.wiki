@@ -1,5 +1,6 @@
-### TriNetX CDM : text_result_val values
+### TriNetX CDM : LOINC 82589-3 text_result_val values
  
+|text_result_val | concept_id |
 |------------|-------------|
 |Educated less than a high school degree	|	37079293	|
 |Educated more than high school level	|	37079441	|
