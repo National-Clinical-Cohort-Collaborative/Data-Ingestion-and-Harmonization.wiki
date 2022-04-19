@@ -21,3 +21,6 @@ If "t" then add this data to the observation with the following values:
 |observation_source_concept_id|2004207791|
 
 *** Encounter data should be processed for the visit_occurrence regardless of is_long_covid value of t or f.
+
+### PCORNet CDM
+* Obs_gen table will have data with obsg.obsgen_type = 'UD_CLINICTYPE' and obsg.obsgen_code = 'PASC' These should be mapped to Observation with observation_concept_id = 2004207791
