@@ -26,4 +26,4 @@ If "t" then add this data to the observation with the following values:
 * Obs_gen table will have data with obsg.obsgen_type = 'UD_CLINICTYPE' and obsg.obsgen_code = 'PASC' These should be mapped to Observation with observation_concept_id = 2004207791, which is N3C observation concept id for long COVID clinic visit 
 
 ### ACT CDM
-* observation_fact table will have data where concept_cd will contain 'N3C:long-covid clinic' prefix. These should be mapped to Observation with the observation_conept_id = 2004207791, which is N3C observation concept id for long COVID clinic visit 
+* observation_fact table will have data with 'N3C:long-covid clinic' in the concept_cd column. These should be mapped to Observation with the observation_conept_id = 2004207791, which is N3C observation concept id for long COVID clinic visit 
