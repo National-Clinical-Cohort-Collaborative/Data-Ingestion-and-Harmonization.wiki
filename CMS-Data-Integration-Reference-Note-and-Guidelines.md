@@ -17,6 +17,10 @@
 |	0	|	No Information	|
 |	0	|	Other	|
 |	0	|	Unknown	|
+|  38004677	|	Mammography Center|
+|8650	|	Birthing Center|
+| 38004696	|	Radiation Therapy Center|
+|8976	|	Psychiatric Residential Treatment Center|
 
 
 ### Weak positve
