@@ -19,5 +19,5 @@
 |	0	|	Unknown	|
 
 ### Weak positve
-*  Weak positive codes are in this (Wiki:)[https://github.com/National-COVID-Cohort-Collaborative/Phenotype_Data_Acquisition/wiki/Latest-Phenotype]
-(Confidence level = Weak positive)
+*  Weak positive codes are in this [Wiki: ](https://github.com/National-COVID-Cohort-Collaborative/Phenotype_Data_Acquisition/wiki/Latest-Phenotype)
+i.e. Confidence level = Weak positive
