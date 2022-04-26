@@ -17,8 +17,7 @@
 |	0	|	No Information	|
 |	0	|	Other	|
 |	0	|	Unknown	|
-| 38004677 | Mammography Center|
-| 8650 | Birthing Center|
+
 
 ### Weak positve
 * weak positives are only in the context of first wave COVID cases (before May 2020) when we had very poor ICD coding and lacked clinical guidance. The weak positive was a criteria we created for people who had 2 or more COVID-19 symptoms (different concepts) during the period of time prior to the CDC guidance. It was phased out in May 2020 when CDC guidance was issued.
