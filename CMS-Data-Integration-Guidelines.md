@@ -7,7 +7,7 @@
 |	9201	|	Inpatient Hospital Stay	|
 |	262	|	Emergency Room Visit and Inpatient Visit	|
 |	42898160	|	Institutional Professional Consult	|
-|	42898160	|	Non-Acute Institutional Stay	|
+|	42898160	|	Non-Acute Institutional Stay or Non-hospital institution visit	|
 |	581385	|	Observation Stay	|
 |	5083	|	Telehealth	|
 |	9201	|	Non-Acute Hospital Stay	|
@@ -23,3 +23,4 @@
 People who meet weak positive would be: TWO or more of the “Weak Positive” diagnosis codes from the ICD-10 or SNOMED tables  during the same encounter or on the same date, on or prior to 5/1/2020 (start date is 1/1/2020)
 *  Weak positive codes are in this [Wiki page: ](https://github.com/National-COVID-Cohort-Collaborative/Phenotype_Data_Acquisition/wiki/Latest-Phenotype)
 i.e. Confidence level = Weak positive
+
