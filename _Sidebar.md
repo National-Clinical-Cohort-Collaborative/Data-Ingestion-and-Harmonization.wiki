@@ -28,6 +28,7 @@
 * [Categorical Answer Concept Maps](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/data-enhancement-element-categorical-answer-code-value-set-concept-mappings)
 * [BulkImportConceptSetCreation](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/BulkImportConceptSet-REST-APIs)
 * [Viral Variant Mapping Information](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Enriched-measurement-dataset-with-viral-variant-mapping-information)
+* [CMS Data Integration Guidelines](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/CMS-Data-Integration-Guidelines)
 
 * [Data Quality Public Worksheet](https://docs.google.com/spreadsheets/d/1rvopQB5ZAzlGfajKvLFFNxRZ-HyYpupX4nt0OkQBhtk/edit#gid=802192457)
 > Includes Overview, PreRelease Variable Punchlist, References for creating phenotypes.  
