@@ -21,5 +21,5 @@
 ### Weak positve
 * weak positives are only in the context of first wave COVID cases (before May 2020) when we had very poor ICD coding and lacked clinical guidance. The weak positive was a criteria we created for people who had 2 or more COVID-19 symptoms (different concepts) during the period of time prior to the CDC guidance. It was phased out in May 2020 when CDC guidance was issued.
 People who meet weak positive would be: TWO or more of the “Weak Positive” diagnosis codes from the ICD-10 or SNOMED tables  during the same encounter or on the same date, on or prior to 5/1/2020 (start date is 1/1/2020)
-*  Weak positive codes are in this [Wiki: ](https://github.com/National-COVID-Cohort-Collaborative/Phenotype_Data_Acquisition/wiki/Latest-Phenotype)
+*  Weak positive codes are in this [Wiki page: ](https://github.com/National-COVID-Cohort-Collaborative/Phenotype_Data_Acquisition/wiki/Latest-Phenotype)
 i.e. Confidence level = Weak positive
