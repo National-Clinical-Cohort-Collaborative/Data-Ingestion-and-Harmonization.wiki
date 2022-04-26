@@ -25,4 +25,4 @@
 People who meet weak positive would be: TWO or more of the “Weak Positive” diagnosis codes from the ICD-10 or SNOMED tables  during the same encounter or on the same date, on or prior to 5/1/2020 (start date is 1/1/2020)
 *  Weak positive codes are in this [Wiki page: ](https://github.com/National-COVID-Cohort-Collaborative/Phenotype_Data_Acquisition/wiki/Latest-Phenotype)
 i.e. Confidence level = Weak positive
-* same encounter = same visit same patient on the same date
+* Same encounter = same visit same patient on the same date
