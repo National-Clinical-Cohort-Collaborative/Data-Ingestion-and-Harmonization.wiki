@@ -14,6 +14,6 @@
 |	9202	|	X Other Ambulatory Visit	|
 |	9202	|	O Ambulatory Visit	|
 |	9202	|	OP Outpatient Visit	|
-	0	|	No Information	|
+|	0	|	No Information	|
 |	0	|	Other	|
 |	0	|	Unknown	|
