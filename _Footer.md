@@ -1,0 +1,1 @@
+* The Enclave API now supports authority property. This property is used to indicate the authority source of the concept set. 
