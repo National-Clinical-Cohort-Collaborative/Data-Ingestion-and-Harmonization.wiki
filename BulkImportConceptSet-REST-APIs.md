@@ -123,6 +123,11 @@ Its id is  ri.actions.main.parameter.eac89354-a3bf-465e-a4be-bbf22a6e2c50
             "type": "string",
             "string": "<provenance built from the VSAC source is set here>"
             },
+            # authority source or steward 
+            "ri.actions.main.parameter.f6766c2d-79a6-445f-a664-d245e1abf199": {
+            "type": "string",
+            "string": authority
+            },
             # research project  
             "ri.actions.main.parameter.465404ad-c767-4d73-ab26-0d6e083eab8e": {
             "type": "objectLocator",
