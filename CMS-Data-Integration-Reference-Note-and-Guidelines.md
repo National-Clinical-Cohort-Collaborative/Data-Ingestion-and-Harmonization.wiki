@@ -21,6 +21,7 @@
 |8650	|	Birthing Center|
 | 38004696	|	Radiation Therapy Center|
 |8976	|	Psychiatric Residential Treatment Center|
+|8883	|	Ambulatory Surgical Center|
 
 
 ### Weak positve
