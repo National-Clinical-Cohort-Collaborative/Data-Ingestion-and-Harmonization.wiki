@@ -43,6 +43,8 @@ The following list of standardized vocabularies are included in the update:
 * 138	NCIt-	NCI Thesaurus (National Cancer Institute)
 * 7	NDFRT	National Drug File - Reference Terminology (VA)
 * ICDO3 - Oncology Extension. Note this is not part of the CDM V.5.3.1 version.
+* 146   OMOP Genomic - OMOP Genomic vocabulary  - request to add 7/19/2022
+
 
 
 The CPT-4 vocabulary is reconstituted to the concept table manually and updated. 
