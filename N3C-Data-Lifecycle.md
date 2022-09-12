@@ -7,3 +7,13 @@ This is a general overview of how N3C data is ingested in the pipeline.
 
 ### 2. Setup DataSync to load the zip file
 > After a new site registration, a job is created to check for new dataset submission at every hour at the site's incoming folder through a Foundry's DataConnection app to pull in new data. sFTP folder is set up using the following sFTP folder convention: <site_abbriv_name>/incoming/.The following regex is used to ensure correct file is ingested: incoming/.*<site_name>_<cdm_name>.*.zip For example, it is possible for site to submit other datasets like viral variant summaries.  Using the filesize and last modified date of the file as the filter already synced files are excluded from processing. Using the update transaction mode only the newly submitted files are synced. The submitted site's zip file is placed in the DI&H/raw_data/zip dataset/ folder using the following naming convention for processing, site_<data_partner_id>_<cdm>_raw_zips. 
+
+### 3. Deploy the CDM specific template
+
+### 4. Templates checks can be configured, if need to error or warn on site specific processing issues. - optional 
+
+### 5. Foundry data health check groups are set up for notification
+
+### 6. Save Monocle graph for pipeline 
+
+### 7. Pipeline Build schedule 
