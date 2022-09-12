@@ -12,7 +12,7 @@ This is a general overview of how N3C data is ingested in the pipeline.
 
 ### 4. Templates checks can be configured, if need to error or warn on site specific processing issues. - optional 
 
-### 5. Foundry data health check groups are set up for notification
+### 5. Data health check groups are set up for notification
 
 ### 6. Save Monocle graph for pipeline 
 
