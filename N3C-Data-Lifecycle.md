@@ -17,3 +17,6 @@ This is a general overview of how N3C data is ingested in the pipeline.
 ### 6. Save Monocle graph for pipeline 
 
 ### 7. Pipeline Build schedule 
+
+### 8. LDS merge based on data quality checks
+After each site's pipeline build is successfully run and all datasets are built without any failures and its data quality checks receive the passing marks, then each site's OMOP instance is unioned to the Limited Data Set and Safe Harbor data repository for research.
