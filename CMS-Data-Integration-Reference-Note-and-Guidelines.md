@@ -33,14 +33,14 @@ i.e. Confidence level = Weak positive
 
 # Source file vocabulary mapping
 
-|                |source file description |vocabulary codes|
-|----------------|-------------------------------|-----------------------------|
-| mbsf| Benefit member         |race, gender, ethnicity     |
-| dm | Durable Medical equipment         |ICD10CM, HCPCS
-| hh | Home Health            |ICD10CM, HCPCS        |
-| hs | Hospice |ICD10CM, HCPCS
-| ip | Inpatient |ICD10CM, ICD10PCS, ICD10PCS
-| opl | Outpatient |ICD10CM, HCPCS
-| pb | part B|ICD10CM
-| pde | part d |11-digit NDC
-| sn | Skilled Nursing |ICD10CM, HCPCS
+|                |source file description |vocabulary codes| |
+|----------------|-------------------------------|-----------------------------|-------------------|
+| mbsf| Benefit member         |gender, race, ethnicity     | SEX_IDENT_CD, BENE_RACE_CD|
+| dm | Durable Medical equipment         |ICD10CM, HCPCS| |
+| hh | Home Health            |ICD10CM, HCPCS        ||
+| hs | Hospice |ICD10CM, HCPCS| |
+| ip | Inpatient |ICD10CM, ICD10PCS | |
+| opl | Outpatient |ICD10CM, HCPCS | |
+| pb | part B|ICD10CM | |
+| pde | part d |11-digit NDC | |
+| sn | Skilled Nursing |ICD10CM, HCPCS | |
