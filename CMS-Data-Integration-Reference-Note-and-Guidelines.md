@@ -42,5 +42,5 @@ i.e. Confidence level = Weak positive
 | ip | Inpatient |ICD10CM, ICD10PCS | PDGNS_CD, DGNS_E, DGNSCD01 to DGNSCD25,  PRCDRCD01 to PRCDRCD25 |
 | opl | Outpatient |ICD10CM, HCPCS | PDGNS_CD, DGNSCD01 to DGNSCD25, HCPCS_CD |
 | pb | part B|ICD10CM |PDGNS_CD, LINEDGNS |
-| pde | part d |11-digit NDC | PROD_SERVICE_ID |
+| pde | part D |11-digit NDC | PROD_SERVICE_ID |
 | sn | Skilled Nursing |ICD10CM, HCPCS | PDGNS_CD,  AD_DGNS, DGNSCD01 to DGNSCD25, HCPSCD01 to HCPSCD45 |
