@@ -37,10 +37,10 @@ i.e. Confidence level = Weak positive
 |----------------|-------------------------------|-----------------------------|-------------------|
 | mbsf| Benefit member         |gender, race, ethnicity     | SEX_IDENT_CD, BENE_RACE_CD, RTI_RACE_CD|
 | dm | Durable Medical equipment         |ICD10CM, HCPCS| HCPCS_CD, DGNSCD01 to DGNSCD12 |
-| hh | Home Health            |ICD10CM, HCPCS        ||
-| hs | Hospice |ICD10CM, HCPCS| |
-| ip | Inpatient |ICD10CM, ICD10PCS | |
-| opl | Outpatient |ICD10CM, HCPCS | |
-| pb | part B|ICD10CM | |
-| pde | part d |11-digit NDC | |
-| sn | Skilled Nursing |ICD10CM, HCPCS | |
+| hh | Home Health            |ICD10CM, HCPCS        | PDGNS_CD, DGNSCD01 to DGNSCD25, HCPSCD01 to HCPSCD45|
+| hs | Hospice |ICD10CM, HCPCS| DGNSCD01 to DGNSCD25, HCPSCD01 to HCPSCD45 |
+| ip | Inpatient |ICD10CM, ICD10PCS | PDGNS_CD, DGNS_E, DGNSCD01 to DGNSCD25,  PRCDRCD01 to PRCDRCD25 |
+| opl | Outpatient |ICD10CM, HCPCS | PDGNS_CD, DGNSCD01 to DGNSCD25, HCPCS_CD |
+| pb | part B|ICD10CM |PDGNS_CD, LINEDGNS |
+| pde | part d |11-digit NDC | PROD_SERVICE_ID |
+| sn | Skilled Nursing |ICD10CM, HCPCS | PDGNS_CD,  AD_DGNS, DGNSCD01 to DGNSCD25, HCPSCD01 to HCPSCD45 |
