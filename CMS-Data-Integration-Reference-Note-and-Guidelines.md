@@ -36,7 +36,7 @@ i.e. Confidence level = Weak positive
 |                |source file description |vocabulary codes| |
 |----------------|-------------------------------|-----------------------------|-------------------|
 | mbsf| Benefit member         |gender, race, ethnicity     | SEX_IDENT_CD, BENE_RACE_CD, RTI_RACE_CD|
-| dm | Durable Medical equipment         |ICD10CM, HCPCS| HCPCS_CD, DGNSCD01 to 12 |
+| dm | Durable Medical equipment         |ICD10CM, HCPCS| HCPCS_CD, DGNSCD01 to DGNSCD12 |
 | hh | Home Health            |ICD10CM, HCPCS        ||
 | hs | Hospice |ICD10CM, HCPCS| |
 | ip | Inpatient |ICD10CM, ICD10PCS | |
