@@ -30,3 +30,17 @@ People who meet weak positive would be: TWO or more of the “Weak Positive” d
 *  Weak positive codes are in this [Wiki page: ](https://github.com/National-COVID-Cohort-Collaborative/Phenotype_Data_Acquisition/wiki/Latest-Phenotype)
 i.e. Confidence level = Weak positive
 * Same encounter = same visit same patient on the same date
+
+# terminology mapping
+
+|                |source file description |vocabulary codes|
+|----------------|-------------------------------|-----------------------------|
+| mbsf| Benefit member         |race, gender, ethnicity     |
+| dm | Durable Medical equipment         |ICD10CM, HCPCS
+| hh | Home Health            |ICD10CM, HCPCS        |
+| hs | Hospice |ICD10CM, HCPCS
+| ip | Inpatient |ICD10CM, ICD10PCS, ICD10PCS
+| opl | Outpatient |ICD10CM, HCPCS
+| pb | part B|ICD10CM
+| pde | part d |11-digit NDC
+| sn | Skilled Nursing |ICD10CM, HCPCS
