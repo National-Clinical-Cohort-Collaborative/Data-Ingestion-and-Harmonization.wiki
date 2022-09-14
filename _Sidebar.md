@@ -31,5 +31,6 @@
 * [CMS Data Integration Guidelines](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/CMS-Data-Integration-Reference-Note-and-Guidelines)
 * [N3C Data Ingestion](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/N3C-Data-Lifecycle)
 * [N3C Data Transformation](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/N3C-Data-Transformation-and-Harmonization)
+* [measurement unit harmonization](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/measurement-unit-harmonization)
 * [Data Quality Public Worksheet](https://docs.google.com/spreadsheets/d/1rvopQB5ZAzlGfajKvLFFNxRZ-HyYpupX4nt0OkQBhtk/edit#gid=802192457)
 > Includes Overview, PreRelease Variable Punchlist, References for creating phenotypes.  
