@@ -33,7 +33,7 @@ i.e. Confidence level = Weak positive
 
 # Source file terminology
 
-|                |source file description |vocabulary codes| source columns |
+|            source file    | description |vocabulary codes| source columns |
 |----------------|-------------------------------|-----------------------------|-------------------|
 | mbsf| Benefit member         |gender, race, ethnicity     | SEX_IDENT_CD, BENE_RACE_CD, RTI_RACE_CD|
 | dm | Durable Medical Equipment         |ICD10CM, HCPCS| HCPCS_CD, DGNSCD01 to DGNSCD12 |
