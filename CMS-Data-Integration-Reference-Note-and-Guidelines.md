@@ -33,10 +33,10 @@ i.e. Confidence level = Weak positive
 
 # Source file terminology
 
-|            source file    | description |vocabulary codes| source columns |
-|----------------|-------------------------------|-----------------------------|-------------------|
+|            source file    | description |vocabulary codes| source columns | visit | 
+|----------------|-------------------------------|-----------------------------|-------------------|--------|
 | mbsf| Benefit member         |gender, race, ethnicity     | SEX_IDENT_CD, BENE_RACE_CD, RTI_RACE_CD|
-| dm | Durable Medical Equipment         |ICD10CM, HCPCS| HCPCS_CD, DGNSCD01 to DGNSCD12 |
+| dm | Durable Medical Equipment         |ICD10CM, HCPCS| HCPCS_CD, DGNSCD01 to DGNSCD12 | PLCSRVC - place of service |
 | hh | Home Health            |ICD10CM, HCPCS        | PDGNS_CD, DGNSCD01 to DGNSCD25, HCPSCD01 to HCPSCD45|
 | hs | Hospice |ICD10CM, HCPCS| DGNSCD01 to DGNSCD25, HCPSCD01 to HCPSCD45 |
 | ip | Inpatient |ICD10CM, ICD10PCS | PDGNS_CD, DGNS_E, DGNSCD01 to DGNSCD25,  PRCDRCD01 to PRCDRCD25 |
