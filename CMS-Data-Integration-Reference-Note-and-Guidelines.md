@@ -45,4 +45,5 @@ i.e. Confidence level = Weak positive
 | pde | part D |11-digit NDC | PROD_SERVICE_ID |
 | sn | Skilled Nursing |ICD10CM, HCPCS | PDGNS_CD,  AD_DGNS, DGNSCD01 to DGNSCD25, HCPSCD01 to HCPSCD45 |
 
-* place of service is used to map the visit_concept_id ( ip, op, iper)
+*IP- place of service is used to map the visit_concept_id ( ip, op, iper)
+if RVCNTR01 in  "0450", "0451", "0452", "0456", "0459", "0981" or TYPE_ADM in ( 1, 5) then iper(262) otherwise ip(9201)
