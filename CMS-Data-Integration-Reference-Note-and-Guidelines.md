@@ -39,7 +39,7 @@ i.e. Confidence level = Weak positive
 | dm | Durable Medical Equipment         |ICD10CM, HCPCS| HCPCS_CD, DGNSCD01 to DGNSCD12 | PLCSRVC - place of service |
 | hh | Home Health            |ICD10CM, HCPCS        | PDGNS_CD, DGNSCD01 to DGNSCD25, HCPSCD01 to HCPSCD45|
 | hs | Hospice |ICD10CM, HCPCS| DGNSCD01 to DGNSCD25, HCPSCD01 to HCPSCD45 |
-| ip | Inpatient |ICD10CM, ICD10PCS | PDGNS_CD, DGNS_E, DGNSCD01 to DGNSCD25,  PRCDRCD01 to PRCDRCD25 |
+| ip | Inpatient |ICD10CM, ICD10PCS | PDGNS_CD, DGNS_E, DGNSCD01 to DGNSCD25,  PRCDRCD01 to PRCDRCD25 | RVCNTR01-45 -column num does not match|
 | opl | Outpatient |ICD10CM, HCPCS | PDGNS_CD, DGNSCD01 to DGNSCD25, HCPCS_CD |
 | pb | part B|ICD10CM |PDGNS_CD, LINEDGNS, HCPCS_CD  |
 | pde | part D |11-digit NDC | PROD_SERVICE_ID |
