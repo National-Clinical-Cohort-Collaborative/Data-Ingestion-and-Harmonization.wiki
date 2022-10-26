@@ -46,4 +46,4 @@ i.e. Confidence level = Weak positive
 | sn | Skilled Nursing |ICD10CM, HCPCS | PDGNS_CD,  AD_DGNS, DGNSCD01 to DGNSCD25, HCPSCD01 to HCPSCD45 |
 
 *IP- place of service is used to map the visit_concept_id ( ip, op, iper)
-if RVCNTR01 in  "0450", "0451", "0452", "0456", "0459", "0981" or TYPE_ADM in ( 1, 5) then erip(262) otherwise ip(9201)
+TYPE_ADM in ( 1, 5) then erip(262) otherwise ip(9201)
