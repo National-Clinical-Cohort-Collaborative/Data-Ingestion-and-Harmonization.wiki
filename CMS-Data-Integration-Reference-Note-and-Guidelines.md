@@ -51,4 +51,13 @@ TYPE_ADM in ( 1, 5) then erip(262) otherwise ip(9201)
 ### Dates for Encounters
 | source file| start| end | other information to consider |
 |----|----|----|-------|
-|ip| ADMSN_DT | DSCHRGDT |rank over ( key fields order by THRU_DT DESC), PMT_AMT > 0 |
+| ip| ADMSN_DT | DSCHRGDT |(order by THRU_DT DESC), PMT_AMT > 0 |
+| opl | | | |
+| sn | | | |
+| hs | | | |
+| dm | | | |
+| pb| | | |
+| pde | | | |
+| hh | | | |
+** rev center [codes:]
+(https://resdac.org/cms-data/variables/revenue-center-code-ffs](https://nam02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fresdac.org%2Fcms-data%2Fvariables%2Frevenue-center-code-ffs&data=05%7C01%7Cshong59%40jh.edu%7C55ce7f79f1b74bba776c08daae26fe95%7C9fa4f438b1e6473b803f86f8aedf0dec%7C0%7C0%7C638013779753285139%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=440PHjL0aYwsLJ6AfROm9ziNP6%2B8TtVKObqxtDt2pAA%3D&reserved=0)
