@@ -60,5 +60,5 @@ TYPE_ADM in ( 1, 5) then erip(262) otherwise ip(9201)
 | pde |RX_DOS_DT |RX_DOS_DT + ( days_supply) * refills | refills and days_supply not null |
 | hh | | | |
 
-rev center codes let's us know that 
+rev center codes let's us know that if ip from er
 ** [rev center codes:](https://resdac.org/cms-data/variables/revenue-center-code-ffs)
