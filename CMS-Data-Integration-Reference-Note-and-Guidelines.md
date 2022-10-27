@@ -1,4 +1,4 @@
-### Visit Types
+### Visit Types - **note these were from 1% sample/ refer to CMS place of visits
 
 |	visit_concept_ids	|	visit_concept_name	|
 |	---------|	---------------	|
