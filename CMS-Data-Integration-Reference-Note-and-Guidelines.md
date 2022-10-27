@@ -57,7 +57,7 @@ TYPE_ADM in ( 1, 5) then erip(262) otherwise ip(9201)
 | hs |FROM_DT |THRU_DT | |
 | dm | EXPNSDT1|EXPNSDT2 | |
 | pb|EXPNSDT1 |EXPNSDT2 | |
-| pde |RX_DOS_DT |RX_DOS_DT + ( days_supply) * refills | refills and days_supply not null |
+| pde |RX_DOS_DT |RX_END_DT=RX_DOS_DT + ( days_supply) * refills | refills and days_supply not null |
 | hh | FROM_DT |THRU_DT |PMT_AMT > 0 , REV_DT01-45 |
 
 rev center codes let's us know that if ip from er
