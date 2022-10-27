@@ -52,11 +52,13 @@ TYPE_ADM in ( 1, 5) then erip(262) otherwise ip(9201)
 | source file| start| end | other information to consider |
 |----|----|----|-------|
 | ip| ADMSN_DT | DSCHRGDT |(order by THRU_DT DESC), PMT_AMT > 0 |
-| opl | | | |
-| sn | | | |
-| hs | | | |
-| dm | | | |
-| pb| | | |
-| pde | | | |
+| opl | REV_DT | REV_DT| REVPMT > 0 | 
+| sn |ADMSN_DT | THRU_DT|PMT_AMT must > 0 to complete the stay |
+| hs |FROM_DT |THRU_DT | |
+| dm | EXPNSDT1|EXPNSDT2 | |
+| pb|EXPNSDT1 |EXPNSDT2 | |
+| pde |RX_DOS_DT |RX_DOS_DT + ( days_supply) * refills | refills and days_supply not null |
 | hh | | | |
+
+rev center codes let's us know that 
 ** [rev center codes:](https://resdac.org/cms-data/variables/revenue-center-code-ffs)
