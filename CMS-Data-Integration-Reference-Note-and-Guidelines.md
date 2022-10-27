@@ -49,7 +49,7 @@ i.e. Confidence level = Weak positive
 TYPE_ADM in ( 1, 5) then erip(262) otherwise ip(9201)
 *HCPCS: REV_DT dates of service used in all HCPCS codes in outpatient service. HH - service date should be present in all claims.  
 ### Dates for Encounters
-| source file| start| end | other information to consider |
+| source file| start dt| end dt | other information to consider |
 |----|----|----|-------|
 | ip| ADMSN_DT | DSCHRGDT |(order by THRU_DT DESC), PMT_AMT > 0 |
 | opl | REV_DT | REV_DT| REVPMT > 0 | 
