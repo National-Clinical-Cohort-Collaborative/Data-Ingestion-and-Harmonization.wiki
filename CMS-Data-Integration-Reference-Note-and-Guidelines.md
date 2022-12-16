@@ -31,7 +31,7 @@ People who meet weak positive would be: TWO or more of the “Weak Positive” d
 i.e. Confidence level = Weak positive
 * Same encounter = same visit same patient on the same date
 
-# Source file terminology
+# Medicare Source file terminology
 
 |            source file    | description |vocabulary codes| source columns | visit | 
 |----------------|-------------------------------|-----------------------------|-------------------|--------|
