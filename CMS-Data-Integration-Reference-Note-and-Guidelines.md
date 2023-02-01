@@ -48,7 +48,7 @@ i.e. Confidence level = Weak positive
 *IP- place of service is used to map the visit_concept_id ( ip, op, iper)
 TYPE_ADM in ( 1, 5) then erip(262) otherwise ip(9201)
 *HCPCS: REV_DT dates of service used in all HCPCS codes in outpatient service. HH - service date should be present in all claims.  
-### Dates for Encounters
+### Medicare Dates for Encounters
 | source file| start dt| end dt | other information to consider |
 |----|----|----|-------|
 | ip| ADMSN_DT | DSCHRGDT |(order by THRU_DT DESC), PMT_AMT > 0 |
@@ -62,3 +62,11 @@ TYPE_ADM in ( 1, 5) then erip(262) otherwise ip(9201)
 
 rev center codes let's us know that if ip from er
 ** [rev center codes:](https://resdac.org/cms-data/variables/revenue-center-code-ffs)
+
+### Medicaid Dates for Encounters
+| source file| start dt| end dt | other information to consider |
+|----|----|----|-------|
+| ip| ADMSN_DT | DSCHRGDT |MDCD_PD_AMT> 0 |
+| lt |ADMSN_DT | DSCHRGDT |MDCD_PD_AMT must > 0  and CLM_TYPE_CD should not be in Z or C |
+| ot |SRVC_BGN_DT|SRVC_END_DT| MDCD_PD_AMT >= 0 |
+| rx |MDCD_PD_DT|RX_END_DT=MDCD_PD_DT+ ( DAYS_SUPPLY) if 0 refill or MDCD_PD_DT+ (( DAYS_SUPPLY) * if NEW_RX_REFILL_NUM > 0)| refills and days_supply not null |
