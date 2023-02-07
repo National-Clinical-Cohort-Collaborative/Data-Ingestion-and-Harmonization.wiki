@@ -63,6 +63,15 @@ TYPE_ADM in ( 1, 5) then erip(262) otherwise ip(9201)
 rev center codes let's us know that if ip from er
 ** [rev center codes:](https://resdac.org/cms-data/variables/revenue-center-code-ffs)
 
+# Medicaid Source file terminology
+
+|            source file    | description |vocabulary codes| source columns | visit | 
+|----------------|-------------------------------|-----------------------------|-------------------|--------|
+| de_base| Demographics and Eligibility (DE) base    |gender, race, ethnicity     | SEX_CD, RACE_ETHNCTY_CD, RACE_ETHNCTY_CD |
+| ip |Inpatient claims        |ICD10CM, ICD10PCS| DMTG_DGNS_CD, DGNS_CD_1-12 and  PRCDR_CD_1 to PRCDR_CD_6 | ip or erip based on REV_CNTR_CD ( ?ADMSN_TYPE_CD) |
+| lt | Long-term care (Claims)      |ICD10CM      | ADMTG_DGNS_CD, DGNS_CD_1 - 5| 42898160 long term care visit (OR ?BILL_TYPE_CD_digit3 - 3rd digit classification - inpatient, swing bed, outpatient ) 
+| ot | Other services (Claims) |ICD10CM, HCPCS|  DGNS_CD_1 - DGNS_CD_2 and  LINE_PRCDR_CD |
+
 ### Medicaid Dates for Encounters
 | source file| start dt| end dt | other information to consider |
 |----|----|----|-------|
