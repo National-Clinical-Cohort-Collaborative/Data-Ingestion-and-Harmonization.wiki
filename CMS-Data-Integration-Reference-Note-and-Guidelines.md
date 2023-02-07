@@ -78,7 +78,7 @@ rev center codes let's us know that if ip from er
 `    0456 = Emergency room-urgent care`
     `0459 = Emergency room-other`
     `0981 = Professional fees-emergency room `
-* ASMSN_TYPE_CD -  1 Inpatient or  2 Inpatient or 8	Swing Bed for inpatient visit otherwise all other code should be set to outpatient visit
+* BILL_TYPE_CD third digit classification-  1 Inpatient or  2 Inpatient or 8	Swing Bed for inpatient visit otherwise all other code should be set to outpatient visit
 
 ### Medicaid Dates for Encounters
 | source file| start dt| end dt | other information to consider |
@@ -86,4 +86,4 @@ rev center codes let's us know that if ip from er
 | ip| ADMSN_DT | DSCHRGDT |MDCD_PD_AMT> 0 |
 | lt |ADMSN_DT | DSCHRGDT |MDCD_PD_AMT must > 0  and CLM_TYPE_CD should not be in Z or C |
 | ot |SRVC_BGN_DT|SRVC_END_DT| MDCD_PD_AMT >= 0 |
-| rx |MDCD_PD_DT|RX_END_DT=MDCD_PD_DT+ ( DAYS_SUPPLY) if 0 refill or MDCD_PD_DT+ (( DAYS_SUPPLY) * if NEW_RX_REFILL_NUM > 0)| refills and days_supply not null |
+| rx |MDCD_PD_DT|RX_END_DT=MDCD_PD_DT+ ( DAYS_SUPPLY) if 0 refill or MDCD_PD_DT+ (( DAYS_SUPPLY) * if NEW_RX_REFILL_NUM > 0)| refills and days_supply not null | BILLED_AMT > 0 
