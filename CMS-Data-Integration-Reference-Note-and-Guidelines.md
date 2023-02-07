@@ -69,7 +69,7 @@ rev center codes let's us know that if ip from er
 |----------------|-------------------------------|-----------------------------|-------------------|--------|
 | de_base| Demographics and Eligibility (DE) base    |gender, race, ethnicity     | SEX_CD, RACE_ETHNCTY_CD, RACE_ETHNCTY_CD |
 | ip |Inpatient claims        |ICD10CM, ICD10PCS| DMTG_DGNS_CD, DGNS_CD_1-12 and  PRCDR_CD_1 to PRCDR_CD_6 | ip or erip based on REV_CNTR_CD  ?should we base on ADMSN_TYPE_CD? or use REV_CNTR_CD) |
-| lt | Long-term care (Claims)      |ICD10CM      | ADMTG_DGNS_CD, DGNS_CD_1 - 5| 42898160 long term care visit (OR ?BILL_TYPE_CD_digit3 - 3rd digit classification - inpatient, swing bed, outpatient ) 
+| lt | Long-term care (Claims)      |ICD10CM      | ADMTG_DGNS_CD, DGNS_CD_1 - 5| 42898160 long term care visit vs BILL_TYPE_CD 3rd digit classification - inpatient or swing bed for ER, otherwise outpatient ) 
 | ot | Other services (Claims) |ICD10CM, HCPCS|  DGNS_CD_1 - DGNS_CD_2 and  LINE_PRCDR_CD | should we base the visit on REV_CNTR_CD or BILL_TYPE_CD third digit classification 
 
 ` REV_CNTR_CD for Erip  i.e. 0450 = Emergency room - general classification`
@@ -78,6 +78,7 @@ rev center codes let's us know that if ip from er
 `    0456 = Emergency room-urgent care`
     `0459 = Emergency room-other`
     `0981 = Professional fees-emergency room `
+* ASMSN_TYPE_CD -  1 Inpatient or  2 Inpatient or 8	Swing Bed for inpatient visit otherwise all other code should be set to outpatient visit
 
 ### Medicaid Dates for Encounters
 | source file| start dt| end dt | other information to consider |
