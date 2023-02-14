@@ -22,6 +22,7 @@
 | 38004696	|	Radiation Therapy Center|
 |8976	|	Psychiatric Residential Treatment Center|
 |8883	|	Ambulatory Surgical Center|
+|581379| Inpatient critical care facility |
 
 
 ### Weak positve
