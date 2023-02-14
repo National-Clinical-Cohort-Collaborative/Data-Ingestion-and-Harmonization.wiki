@@ -85,6 +85,6 @@ rev center codes let's us know that if ip from er
 | source file| start dt| end dt | other information to consider |
 |----|----|----|-------|
 | ip| ADMSN_DT | DSCHRGDT |REV_CNTR_CD in ("0450", "0451", "0452", "0456", "0459", "0981") determines ERIP,  MDCD_PD_AMT>= 0 allow 0 but omit < 0 amount  ip and erip visits based on REV_CNTR_CD ? BILLED_AMT|
-| lt |SRVC_BGN_DT| SRVC_END_DT| LT claims are file in group of months or weeks, so if the date are 1 day apart then they should get assigned to one visit. MDCD_PD_AMT allow 0 but omit < 0 amount and omit if CLM_TYPE_CD is not Z =denied |
+| lt |SRVC_BGN_DT| SRVC_END_DT| LT claims are file in group of months or weeks, so if the date are 1 day apart then they should get assigned to one visit. MDCD_PD_AMT allow 0 but omit < 0 amount and omit if CLM_TYPE_CD is not Z =denied (post processing may be required to collapse all mini-visits that are continuous. |
 | ot |SRVC_BGN_DT| SRVC_END_DT| MDCD_PD_AMT allow 0 but omit < 0 amount |
 | rx |MDCD_PD_DT|RX_END_DT=MDCD_PD_DT+ ( DAYS_SUPPLY) if 0 refill or MDCD_PD_DT+ (( DAYS_SUPPLY) * if NEW_RX_REFILL_NUM > 0)| refills and days_supply not null, BILLED_AMT > 0 | 
