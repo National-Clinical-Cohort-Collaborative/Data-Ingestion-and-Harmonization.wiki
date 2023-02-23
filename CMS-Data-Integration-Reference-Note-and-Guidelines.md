@@ -69,7 +69,7 @@ rev center codes let's us know that if ip from er
 |            source file    | description |vocabulary codes| source columns | visit | 
 |----------------|-------------------------------|-----------------------------|-------------------|--------|
 | de_base| Demographics and Eligibility (DE) base    |gender, race, ethnicity     | SEX_CD, RACE_ETHNCTY_CD, RACE_ETHNCTY_CD |
-| ip |Inpatient claims        |ICD10CM, ICD10PCS| DMTG_DGNS_CD, DGNS_CD_1-12 and  PRCDR_CD_1 to PRCDR_CD_6 | ip or erip based on REV_CNTR_CD see list of REV_CNTR_CD values below for ERIP) |
+| ip |Inpatient claims        |ICD10CM, ICD10PCS| DMTG_DGNS_CD, DGNS_CD_1-12 and  PRCDR_CD_1 to PRCDR_CD_6 | split into two types of visits - ip or epip visit. The ip or erip visits are based on REV_CNTR_CD see list of REV_CNTR_CD values below for ERIP) |
 | lt | Long-term care (Claims)      |ICD10CM      | ADMTG_DGNS_CD, DGNS_CD_1 - 5| 42898160 long term care visit or BILL_TYPE_CD 2nd digit classification code if =1 then inpatient if =3 outpatient or all other long term care facility which is mapped to 42898160 - non-hospital institutional visit) 
 | ot | Other services (Claims) |ICD10CM, HCPCS|  DGNS_CD_1 - DGNS_CD_2 and  LINE_PRCDR_CD | REV_CNTR_CD for erip or BILL_TYPE_CD third digit classification 
 
