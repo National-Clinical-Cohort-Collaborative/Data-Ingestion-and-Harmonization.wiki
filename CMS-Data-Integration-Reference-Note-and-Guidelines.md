@@ -52,7 +52,7 @@ TYPE_ADM in ( 1, 5) then erip(262) otherwise ip(9201)
 ### Medicare Dates for Encounters
 | source file| start dt| end dt | other information to consider |
 |----|----|----|-------|
-| ip| ADMSN_DT | DSCHRGDT |if TYPE_ADM is 1 or 5 then iper otherwise ip, PMT_AMT > 0 |
+| ip| ADMSN_DT | DSCHRGDT |if TYPE_ADM is 1 or 5 then iper otherwise ip, PMT_AMT > 0, Revenue center code is also referenced and check if the emergency room revenue is noted within the same person's claim within the same start and end date, if code is present that it will get the IPER visit assignment  |
 | opl | REV_DT | REV_DT| REVPMT > 0 | 
 | sn |ADMSN_DT | max( DSCHRGDT) |PMT_AMT must > 0 to complete the stay |
 | hs |FROM_DT |THRU_DT | |
@@ -89,3 +89,5 @@ rev center codes let's us know that if ip from er
 | lt |SRVC_BGN_DT| SRVC_END_DT| BILL_TYPE_CD_digit2 = 3 then outpatient or if BILL_TYPE_CD_digit2 = 1 then inpatient or otherwise long term care which non-hospital institution visit. Also note, if  LT claims are filed in group of months or weeks, so if the date are 1 day apart then they should get assigned to one visit. MDCD_PD_AMT allow 0 but omit < 0 amount and omit if CLM_TYPE_CD is not Z =denied (post processing may be required to collapse all mini-visits that are continuous. |
 | ot |SRVC_BGN_DT| SRVC_END_DT| Outpatient or ER visit based on REV_CNTR_CD - MDCD_PD_AMT allow 0 but omit < 0 amount |
 | rx |MDCD_PD_DT|RX_END_DT=MDCD_PD_DT+ ( DAYS_SUPPLY) if 0 refill or MDCD_PD_DT+ (( DAYS_SUPPLY) * if NEW_RX_REFILL_NUM > 0)| refills and days_supply not null, BILLED_AMT > 0 | 
+
+### Person's duplicate demographic information
