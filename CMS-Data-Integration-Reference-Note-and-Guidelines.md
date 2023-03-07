@@ -91,4 +91,4 @@ rev center codes let's us know that if ip from er
 | rx |MDCD_PD_DT|RX_END_DT=MDCD_PD_DT+ ( DAYS_SUPPLY) if 0 refill or MDCD_PD_DT+ (( DAYS_SUPPLY) * if NEW_RX_REFILL_NUM > 0)| refills and days_supply not null, BILLED_AMT > 0 | 
 
 ### Person's duplicate demographic information
-If duplicate demographic information exist for a person, then the latest year information is chosen and if the duplicate information exist within the same year then MDCD_ENRLMT_DAYS_YR value is use to find the data with maximum days.   
+If duplicate demographic information exist for a person, then the latest year information is chosen and if the duplicate information exist within the same year then MDCD_ENRLMT_DAYS_YR value is use to select the data with maximum days.   
