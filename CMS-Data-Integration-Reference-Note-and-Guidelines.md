@@ -52,7 +52,7 @@ TYPE_ADM in ( 1, 5) then erip(262) otherwise ip(9201)
 ### Medicare Dates for Encounters
 | source file| start dt| end dt | other information to consider |
 |----|----|----|-------|
-| ip| ADMSN_DT | DSCHRGDT |if TYPE_ADM is 1 or 5 then iper otherwise ip, PMT_AMT > 0, Revenue center code is also referenced and check if the emergency room revenue is noted within the same person's claim within the same start and end date, if code is present that it will get the IPER visit assignment  |
+| ip| ADMSN_DT | DSCHRGDT |if TYPE_ADM is 1 or 5 then iper otherwise ip, PMT_AMT > 0, Revenue center code is also referenced. If the emergency room revenue code is present within the same person's claims for the specified start and end date, then it will get the IPER visit assignment.  |
 | opl | REV_DT | REV_DT| REVPMT > 0 | 
 | sn |ADMSN_DT | max( DSCHRGDT) |PMT_AMT must > 0 to complete the stay |
 | hs |FROM_DT |THRU_DT | |
