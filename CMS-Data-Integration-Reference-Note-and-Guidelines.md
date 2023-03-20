@@ -37,14 +37,14 @@ i.e. Confidence level = Weak positive
 |            source file    | description |vocabulary codes| source columns | visit/comments | 
 |----------------|-------------------------------|-----------------------------|-------------------|--------|
 | mbsf| Benefit member         |gender, race, ethnicity     | SEX_IDENT_CD, BENE_RACE_CD, RTI_RACE_CD|
-| dm | Durable Medical Equipment         |ICD10CM, HCPCS| HCPCS_CD, DGNSCD01 to DGNSCD12 | PLCSRVC - place of service |
-| hh | Home Health            |ICD10CM, HCPCS        | PDGNS_CD, DGNSCD01 to DGNSCD25, HCPSCD01 to HCPSCD45|
-| hs | Hospice |ICD10CM, HCPCS| DGNSCD01 to DGNSCD25, HCPSCD01 to HCPSCD45 |
+| dm | Durable Medical Equipment         |ICD10CM, HCPCS| PDGNS_CD, LINEDGNS, HCPCS_CD, DGNSCD01 to DGNSCD12 | PLCSRVC - place of service |
+| hh | Home Health            |ICD10CM, HCPCS        | PDGNS_CD, DGNS_E, DGNSCD01 to DGNSCD25, HCPSCD01 to HCPSCD45|
+| hs | Hospice |ICD10CM, HCPCS| [PDGNS_CD, DGNS_E, DGNSCD01 to DGNSCD25, HCPSCD01 to HCPSCD45 |
 | ip | Inpatient |ICD10CM, ICD10PCS | PDGNS_CD, DGNS_E, DGNSCD01-25,  PRCDRCD01-25, HCPSCD01-45 | RVCNTR01-45 -if column does not match, use TYPE_ADM for er ip visit|
-| opl | Outpatient |ICD10CM, HCPCS | PDGNS_CD, DGNSCD01 to DGNSCD25, HCPCS_CD |
-| pb | part B|ICD10CM |PDGNS_CD, LINEDGNS, HCPCS_CD  |  PDGNS_CD-Claim Principal Diagnosis Code, LINEDGNS-Line Diagnosis Code
+| opl | Outpatient |ICD10CM, HCPCS | DGNS_E, PDGNS_CD, DGNSCD01 to DGNSCD25, HCPCS_CD |
+| pb | part B|ICD10CM |PDGNS_CD, LINEDGNS, HCPCS_CD, DGNSCD01 to DGNSCD12  |  PDGNS_CD-Claim Principal Diagnosis Code, LINEDGNS-Line Diagnosis Code
 | pde | part D |11-digit NDC | PROD_SERVICE_ID |
-| sn | Skilled Nursing |ICD10CM, HCPCS | PDGNS_CD,  AD_DGNS, DGNSCD01 to DGNSCD25, HCPSCD01 to HCPSCD45 |
+| sn | Skilled Nursing |ICD10CM, HCPCS | PDGNS_CD, AD_DGNS, DGNS_E, DGNSCD01 to DGNSCD25, HCPSCD01 to HCPSCD45 |
 
 *IP- place of service is used to map the visit_concept_id ( ip, op, iper)
 TYPE_ADM in ( 1, 5) then erip(262) otherwise ip(9201)
