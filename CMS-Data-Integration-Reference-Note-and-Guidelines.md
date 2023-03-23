@@ -49,11 +49,11 @@ i.e. Confidence level = Weak positive
 *IP- place of service is used to map the visit_concept_id ( ip, op, iper)
 TYPE_ADM in ( 1, 5) then erip(262) otherwise ip(9201)
 *HCPCS: REV_DT dates of service used in all HCPCS codes in outpatient service. HH - service date should be present in all claims.  
-### Medicare Dates for Encounters
+### Medicare Dates for Visit_details / Visit_occurrence 
 | source file| start dt| end dt | other information to consider |
 |----|----|----|-------|
 | ip| ADMSN_DT | DSCHRGDT |if TYPE_ADM is 1 or 5 then iper otherwise ip, PMT_AMT > 0, Revenue center code is also referenced. If the emergency room revenue code is present within the same person's claims for the specified start and end date, then it will get the IPER visit assignment.  |
-| opl | REV_DT | REV_DT| REVPMT > 0 | 
+| opl | FROM_DT | THRU_DT| REVPMT > 0 | 
 | sn |ADMSN_DT | max( DSCHRGDT) |PMT_AMT must > 0 to complete the stay |
 | hs |FROM_DT |THRU_DT | |
 | dm | EXPNSDT1|EXPNSDT2 | |
