@@ -1,4 +1,4 @@
-### Visit Types - **note these were from 1% sample/ refer to CMS place of visits - these visit types are rolled up into the parent visits based on the OMOP vocabulary mappings.
+### Visit Types - **note these were from 1% sample/ refer to CMS place of visits - these visit types are rolled up into the parent visits based on the OMOP vocabulary CMS place of visits hierarchy.
 
 |	visit_concept_ids	|	visit_concept_name	|
 |	---------|	---------------	|
