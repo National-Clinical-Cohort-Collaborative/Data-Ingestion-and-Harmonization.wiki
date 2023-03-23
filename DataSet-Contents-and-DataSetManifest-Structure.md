@@ -1,5 +1,5 @@
 
-### DataSet submitted will come in four different flavors: PCORI, i2b2ACT, TrinetX, OMOP
+### DataSet submitted will come in four different flavors: PCORI, i2b2ACT, TriNetX, OMOP
 Dataset should be a zip and the file name should contain data site name and date of submission: DataSiteNameSubmitDate.zip (jhu_052720.zip). 
 
 The content of the zip file should include:  data files (*.csv | pipe delimited), Manifest.csv,  dataCount.csv
