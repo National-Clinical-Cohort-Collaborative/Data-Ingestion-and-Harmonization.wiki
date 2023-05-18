@@ -64,6 +64,7 @@ TYPE_ADM in ( 1, 5) then erip(262) otherwise ip(9201)
 rev center codes let's us know that if ip from er
 ** [rev center codes:](https://resdac.org/cms-data/variables/revenue-center-code-ffs)
 ** [Claim Principal Diagnosis Code:](https://resdac.org/cms-data/variables/claim-principal-diagnosis-code-encounter)
+** [type_adm codes:](https://resdac.org/cms-data/variables/admission-type-code)
 
 # Medicaid Source file terminology
 
