@@ -6,14 +6,14 @@
 * CDM_TABLE_COLUMN_NAME - column name within the table list in the CDM_TBL_NAME column where the data values is found.
 * SRC_CD - permissible data values, it is often an enumerated list of permissble values found in the source data.
 * SRC_CD_DESCRIPTION - Description of the value listed in the SRC_CD column. 
-* TARGET_CONCEPT_ID
+* TARGET_CONCEPT_ID - 
 * TARGET_CONCEPT_NAME
 * TARGET_DOMAIN_ID
 * TARGET_VOCABULARY_ID
 * TARGET_CONCEPT_CLASS_ID
 * TARGET_STANDARD_CONCEPT
 * TARGET_CONCEPT_CODE
-* TARGET_TBL_COLUMN_NAME
+* TARGET_TBL_COLUMN_NAME - used as a reference to specify the location of data element in the source data.  
 
 
 
