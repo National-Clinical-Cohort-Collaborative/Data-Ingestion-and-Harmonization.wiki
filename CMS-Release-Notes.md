@@ -10,4 +10,9 @@
 | Not specified | null|
 
 * multistate
+| Teaching Intensity | values |
+| -------- | ------- |
+| Minor Teaching  | 1|
+| Major Teaching | 2|
+| No Teaching    | 0  |
 * care_site_size_category - 
