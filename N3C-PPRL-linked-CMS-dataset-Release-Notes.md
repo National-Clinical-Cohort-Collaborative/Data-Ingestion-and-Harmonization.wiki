@@ -19,7 +19,7 @@
 | three or more states   | 3  |
 | Not specified  | null |
 
-* care_site_size_category - annual percentile is calculated based on the total number of reported bedsin the system compared to other systems in a given year.
+* care_site_size_category - annual percentile is calculated based on the total number of reported beds in the system compared to other systems in a given year.
 
 | care_site size categories | values |
 | -------- | ------- |
