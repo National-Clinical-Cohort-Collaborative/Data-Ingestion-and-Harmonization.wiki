@@ -12,17 +12,15 @@ The static iteration of the value set mapping table is established once for each
 | SRC_CD_DESCRIPTION | Description of the value listed in the SRC_CD column.  |
 | SRC_CD | permissible data values, it is often an enumerated list of permissble values found in the source data. |
 | SRC_CD_DESCRIPTION | Description of the value listed in the SRC_CD column.  |
-| TARGET_CONCEPT_ID |- |
-
-
-* TARGET_CONCEPT_ID - 
-* TARGET_CONCEPT_NAME
-* TARGET_DOMAIN_ID
-* TARGET_VOCABULARY_ID
-* TARGET_CONCEPT_CLASS_ID
-* TARGET_STANDARD_CONCEPT
-* TARGET_CONCEPT_CODE
-* TARGET_TBL_COLUMN_NAME - used as a reference to specify the location of data element in the source data.  
+| TARGET_CONCEPT_ID | |
+| TARGET_CONCEPT_ID | |
+| TARGET_CONCEPT_NAME | |
+| TARGET_DOMAIN_ID | |
+| TARGET_VOCABULARY_ID | |
+| TARGET_CONCEPT_CLASS_ID | |
+| TARGET_STANDARD_CONCEPT | |
+| TARGET_CONCEPT_CODE | |
+| TARGET_TBL_COLUMN_NAME | used as a reference to specify the location of data element in the source data.  |
 
 
 
