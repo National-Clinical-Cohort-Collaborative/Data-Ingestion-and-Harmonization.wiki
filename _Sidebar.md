@@ -33,4 +33,5 @@
 * [N3C Data Transformation](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/N3C-Data-Transformation-and-Harmonization)
 * [measurement unit harmonization](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/measurement-unit-harmonization)
 * [Data Quality Public Worksheet](https://docs.google.com/spreadsheets/d/1rvopQB5ZAzlGfajKvLFFNxRZ-HyYpupX4nt0OkQBhtk/edit#gid=802192457)
+* [PPRL N3C - CMS Release Notes](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/N3C-PPRL-linked-CMS-dataset-Release-Notes)
 > Includes Overview, PreRelease Variable Punchlist, References for creating phenotypes.  
