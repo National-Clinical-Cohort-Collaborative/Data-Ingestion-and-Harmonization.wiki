@@ -3,7 +3,7 @@
 ###  Additionally care_site characteristic data elements are approved and added to the dataset
 * teaching_intensity
 
-| Teaching Intensity | values |
+| Teaching Intensity categories | values |
 | -------- | ------- |
 | Minor Teaching  | 1|
 | Major Teaching | 2|
