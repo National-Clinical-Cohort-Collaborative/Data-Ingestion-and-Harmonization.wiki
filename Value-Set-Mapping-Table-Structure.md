@@ -1,6 +1,14 @@
-# Vaue set mapping table structure used to map the enumerated list of permissible values found int the source data that needs to be mapped to OMOP CDM
+# Vaue set mapping table structure Explained. 
+
+The static iteration of the value set mapping table is established once for each Common Data Model (CDM) model. Conversely, the dynamically generated rendition of the mapping table is freshly generated within every pipeline ingestion process, specifically tailored to accommodate terminology-based codes found in the each data partner's source data. This approach guarantees the adaptability of the mapping table to the unique needs of each data source transformation, offering flexibility and precision in concept translation throughout the conversion of source data to the OMOP CDM.
 
 ***
+| columns | description |
+| -------- | ------- |
+| CDM_Data_SOURCE|It name of the data source refers to the source data Common Data Model abbreviated name, i.e. OMOP, ACT, TriNetX, or PCORnet.    |
+| February | $80     |
+| March    | $420    |
+
 * CDM_Data_SOURCE - It name of the data source refers to the source data Common Data Model abbreviated name, i.e. OMOP, ACT, TriNetX, or PCORnet. 
 * CDM_TBL_NAME - CDM table name found in the CDM data source
 * CDM_TABLE_COLUMN_NAME - column name within the table list in the CDM_TBL_NAME column where the data values is found.
