@@ -1,5 +1,5 @@
 
-# Additionally approved data in care_site
+###  Additionally approved data in care_site
 * teaching_intensity
 
 | Teaching Intensity | values |
