@@ -12,6 +12,7 @@
 * [Process Overview](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Process-Overview)  
 * [DataSet Submission Format](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/DataSet-submission-Format)  
 * [N3CID Global Domain ID](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/N3CID---global-domain-id)  
+* [Terminology Value Set Mapping Table Structure Explained](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Value-Set-Mapping-Table-Structure)
 * [PCORnet terms cross walk table](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/PCORnet-terms-cross-walk-table)  
 * [ACT term cross walk table](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/ACT-term-cross-walk-table)
 * [ACT: Additional Mapping Notes](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/ACT-CDM-OBSERVATION_FACT-domain-mapping-logic-for-measurement-Target)
