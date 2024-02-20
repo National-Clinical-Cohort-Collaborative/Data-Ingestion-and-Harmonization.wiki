@@ -19,7 +19,7 @@
 | three or more states   | 3  |
 | Not specified  | null |
 
-* care_site_size_category - calculated value based on the number of reported beds number 
+* care_site_size_category - percentile is calculated based on the number of reported beds number 
 
 | care_site size categories | values |
 | -------- | ------- |
