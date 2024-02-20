@@ -5,9 +5,9 @@ The static iteration of the value set mapping table is established once for each
 ***
 | columns | description |
 | -------- | ------- |
-| CDM_Data_SOURCE|It name of the data source refers to the source data Common Data Model abbreviated name, i.e. OMOP, ACT, TriNetX, or PCORnet.    |
-| February | $80     |
-| March    | $420    |
+| CDM_Data_SOURCE| It name of the data source refers to the source data Common Data Model abbreviated name, i.e. OMOP, ACT, TriNetX, or PCORnet.    |
+| CDM_TBL_NAME | CDM table name where specifid value is found in the data source     |
+| CDM_TABLE_COLUMN_NAME | column name within the table list in the CDM_TBL_NAME column where the data values is found.   |
 
 * CDM_Data_SOURCE - It name of the data source refers to the source data Common Data Model abbreviated name, i.e. OMOP, ACT, TriNetX, or PCORnet. 
 * CDM_TBL_NAME - CDM table name found in the CDM data source
