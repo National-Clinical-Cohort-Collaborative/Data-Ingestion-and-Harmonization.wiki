@@ -1,5 +1,6 @@
 # Medicare
-###  Additionally approved data in care_site
+# care_site
+###  Additionally care_site characteristic data elements are approved and added to the dataset
 * teaching_intensity
 
 | Teaching Intensity | values |
