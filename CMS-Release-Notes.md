@@ -19,4 +19,11 @@
 | three or more states   | 3  |
 | Not specified  | null |
 
-* care_site_size_category - 
+* care_site_size_category - calculated value based on the number of reported beds number 
+
+| care_site size categories | values |
+| -------- | ------- |
+| small | 0 to 30 percentile |
+| medium   | 31 to 60 percentile  |
+| large  | 61 to 95 percentile |
+| extra large | >= 95 percentile |
