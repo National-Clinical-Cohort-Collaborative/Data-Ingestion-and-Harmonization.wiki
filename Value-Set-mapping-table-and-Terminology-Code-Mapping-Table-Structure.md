@@ -10,9 +10,6 @@ The static iteration of the value set mapping table is established once for each
 | CDM_TABLE_COLUMN_NAME | column name within the table list in the CDM_TBL_NAME column where the data values is found.   |
 | SRC_CD |  permissible data values, it is often an enumerated list of permissble values found in the source data. |
 | SRC_CD_DESCRIPTION | Description of the value listed in the SRC_CD column.  |
-| SRC_CD | permissible data values, it is often an enumerated list of permissble values found in the source data. |
-| SRC_CD_DESCRIPTION | Description of the value listed in the SRC_CD column.  |
-| TARGET_CONCEPT_ID | |
 | TARGET_CONCEPT_ID | |
 | TARGET_CONCEPT_NAME | |
 | TARGET_DOMAIN_ID | |
