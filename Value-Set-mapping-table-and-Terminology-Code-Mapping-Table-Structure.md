@@ -10,14 +10,15 @@ The static iteration of the value set mapping table is established once for each
 | CDM_TABLE_COLUMN_NAME | column name within the table list in the CDM_TBL_NAME column where the data values is found.   |
 | SRC_CD |  permissible data values, it is often an enumerated list of permissble values found in the source data. |
 | SRC_CD_DESCRIPTION | Description of the value listed in the SRC_CD column.  |
-| TARGET_CONCEPT_ID | |
-| TARGET_CONCEPT_NAME | |
-| TARGET_DOMAIN_ID | |
-| TARGET_VOCABULARY_ID | |
-| TARGET_CONCEPT_CLASS_ID | |
-| TARGET_STANDARD_CONCEPT | |
-| TARGET_CONCEPT_CODE | |
+| TARGET_CONCEPT_ID |This is the standardized concept identifier that represents a clinical event, measurement, observation, drug or procedure in OMOP CDM. The target_concept_id is a field used to represent the concept that is the focus or target of a particular record in the source database. |
+| TARGET_CONCEPT_NAME | The text description associated with the target_concept_id |
+| TARGET_DOMAIN_ID | The domain id represents the various tables in the OMOP CDM. It is used to categorize and classify data into different domains based on the type of healthcare information it represents. In essence, this field referes to the table where the target concept should be inserted into. It serves as a way to codify and standardize the clinical content of the data in a consistent manner. |
+| TARGET_VOCABULARY_ID | The vocabulary id represents the standardized vocabulary or the terminology from which the concept code is derived. The source of the concept code in the source data in the SRC_CD column is often terminology based coded value.  Some commonly used vocabularies in the source data include: SNOMED, RxNorm, LOINC, ICD10CM, ICD0PCS, CPT4, HCPCS and NDC.  The vocabulary_id and the concept_code field uniquely identifies a concept within a specific vocabulary.|
+| TARGET_CONCEPT_CLASS_ID |This field is used to categorize concepts based on their class or category. It helps to organize concepts into groups that share similar characteristics or properties. |
+| TARGET_STANDARD_CONCEPT | The target_standard_concept column is used to identify the standard representation of a concept within a vocabulary. This column helps to distinguish between standard and non-standard  |
+| TARGET_CONCEPT_CODE | This column represents the codified data element or the equivalent code found in the source data that is associated with the concept within a specific vocabulary. For example, SARS-CoV-2 (COVID-19) Ag [Presence] in Upper respiratory specimen by Rapid immunoassay laboratory test is equivalent to LOINC(Logical Observation Identifiers Names and Codes) 97097-0. The corresponding codified value of the concept in source_cd column LOINC code 97097-0 is represented in this field. |
 | TARGET_TBL_COLUMN_NAME | used as a reference to specify the location of data element in the source data.  |
+|PREDICATE_ID | The mapping relationship between the source data and the OMOP target concept. The relationship is defaulted to "Maps to".|
 
 
 
