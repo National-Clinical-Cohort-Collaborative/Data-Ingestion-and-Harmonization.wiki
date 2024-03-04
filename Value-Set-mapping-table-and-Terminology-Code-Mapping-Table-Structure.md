@@ -18,7 +18,8 @@ The static iteration of the value set mapping table is established once for each
 | TARGET_STANDARD_CONCEPT | The target_standard_concept column is used to identify the standard representation of a concept within a vocabulary. This column helps to distinguish between standard and non-standard. The possible values in this column can be S(standard), C(classification), D(Deprecated), or null.  |
 | TARGET_CONCEPT_CODE | This column represents the codified data element or the equivalent code found in the source data that is associated with the concept within a specific vocabulary. For example, SARS-CoV-2 (COVID-19) Ag [Presence] in Upper respiratory specimen by Rapid immunoassay laboratory test is equivalent to LOINC(Logical Observation Identifiers Names and Codes) 97097-0. The corresponding codified value of the concept in source_cd column LOINC code 97097-0 is represented in this field. |
 | TARGET_TBL_COLUMN_NAME | used as a reference to specify the location of data element in the source data.  |
-|PREDICATE_ID | The mapping relationship between the source data and the OMOP target concept. The relationship is defaulted to "Maps to".|
+|PREDICATE_ID | The mapping relationship between the source data and the OMOP target concept. The OMOP relationship of "Maps to" is used, which can be either skos:exactMatch or skos:broadMatch.|
+|PREDICATE_label | defaults to "Maps to".|
 
 
 
