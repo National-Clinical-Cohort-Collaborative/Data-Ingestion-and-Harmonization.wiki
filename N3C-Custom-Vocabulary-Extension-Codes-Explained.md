@@ -13,7 +13,7 @@
 | -------- | ------- |--------| -------- | ------- | -------- | ------- |--------| -------- | ------- |
 | 2004207791 | N3C:LongCOVIDSpecialtyVisit | Observation | N3C | 44819093 |S| 2004207791 | 2021-11-01 | 2099-12-31 | null |
 
-## Example of Observation domain row 
+## Example of Observation domain row using the N3C extension concept 
 * Example of the mapped data elements in the observation domain for the N3C:LongCOVIDSpecialtyVisit concept
 
 
