@@ -15,10 +15,6 @@
 | 2004208004 | N3C:Other oxygen device | Device | N3C | Physical Object | null | OT_O2_DEVICE | 1970-01-01 | 2099-12-31 | null |
 | 2004208005 | N3C:Room air | Device | N3C | Physical Object | null | ROOM_AIR | 1970-01-01 | 2099-12-31 | null |
 
-</html><!--EndFragment-->
-</body>
-</html>
-
 ## Example of Observation domain row using the N3C extension concept 
 * Example of the mapped data elements in the observation domain for the N3C:LongCOVIDSpecialtyVisit concept
 
