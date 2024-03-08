@@ -4,7 +4,7 @@
 
 |vocabulary_id|vocabulary_name|vocabulary_reference | vocabulary_version|vocabulary_concept_id|
 | -------- | ------- |--------| -------- | ------- |
-|N3C | National Covid Cohort Collaborative Extension Vocabulary | N3C generated |2021-11-21 | 10|
+|N3C | National Covid Cohort Collaborative Extension Vocabulary | N3C generated |2021-11-21 | 1|
 
 ## N3C Extension Concept Table 
 * Each custom concept id is created in 2bil range with data element that require extension concepts
