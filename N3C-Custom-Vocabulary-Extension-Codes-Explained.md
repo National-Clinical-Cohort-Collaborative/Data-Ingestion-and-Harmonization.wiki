@@ -7,11 +7,15 @@
 |N3C | National Covid Cohort Collaborative Extension Vocabulary | N3C generated |2021-11-21 | 10|
 
 ## N3C Extension Concept Table 
-custom concept id is created in 2bil range with data element that require extension concepts
+* Each custom concept id is created in 2bil range with data element that require extension concepts
 
 | concept_id | concept_name | domain_id| vocabulary_id| concept_class_id| standard_concept| concept_code| valid_start_date| valid_end_date|invalid_reason|
 | -------- | ------- |--------| -------- | ------- | -------- | ------- |--------| -------- | ------- |
 | 2004207791 | N3C:LongCOVIDSpecialtyVisit | Observation | N3C | 44819093 |S| 2004207791 | 2021-11-01 | 2099-12-31 | null |
+
+## Example of Observation domain row 
+* Example of the mapped data elements in the observation domain for the N3C:LongCOVIDSpecialtyVisit concept
+
 
 
 
