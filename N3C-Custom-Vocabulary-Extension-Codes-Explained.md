@@ -6,7 +6,8 @@
 | -------- | ------- |--------| -------- | ------- |
 |N3C | National Covid Cohort Collaborative Extension Vocabulary | N3C generated |2021-11-21 | 10|
 
-## N3C Extension concept table is created with data element that require extension concepts
+## N3C Extension Concept Table 
+custom concept id is created in 2bil range with data element that require extension concepts
 
 | concept_id | concept_name | domain_id| vocabulary_id| concept_class_id| standard_concept| concept_code| valid_start_date| valid_end_date|invalid_reason|
 | -------- | ------- |--------| -------- | ------- | -------- | ------- |--------| -------- | ------- |
