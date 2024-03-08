@@ -1,6 +1,6 @@
 # N3C Extension 
 
-## N3C Vocabulary Table - created an entry for N3C vocabulary
+## N3C Vocabulary Table - entry for N3C vocabulary
 
 |vocabulary_id|vocabulary_name|vocabulary_reference | vocabulary_version|vocabulary_concept_id|
 | -------- | ------- |--------| -------- | ------- |
