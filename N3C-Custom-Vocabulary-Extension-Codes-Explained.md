@@ -12,6 +12,12 @@
 | concept_id | concept_name | domain_id| vocabulary_id| concept_class_id| standard_concept| concept_code| valid_start_date| valid_end_date|invalid_reason|
 | -------- | ------- |--------| -------- | ------- | -------- | ------- |--------| -------- | ------- |
 | 2004207791 | N3C:LongCOVIDSpecialtyVisit | Observation | N3C | 44819093 |S| 2004207791 | 2021-11-01 | 2099-12-31 | null |
+| 2004208004 | N3C:Other oxygen device | Device | N3C | Physical Object | null | OT_O2_DEVICE | 1970-01-01 | 2099-12-31 | null |
+| 2004208005 | N3C:Room air | Device | N3C | Physical Object | null | ROOM_AIR | 1970-01-01 | 2099-12-31 | null |
+
+</html><!--EndFragment-->
+</body>
+</html>
 
 ## Example of Observation domain row using the N3C extension concept 
 * Example of the mapped data elements in the observation domain for the N3C:LongCOVIDSpecialtyVisit concept
