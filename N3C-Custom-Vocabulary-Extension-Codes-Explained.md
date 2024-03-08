@@ -20,7 +20,7 @@
 
 | observation_id | observation_date| observation_datetime| person_id| provider_id| qualifier_source_value| unit_source_value| value_as_number| visit_detail_id| visit_occurrence_id| value_as_string| observation_source_value| observation_concept_id| observation_source_concept_id| observation_type_concept_id| qualifier_concept_id| unit_concept_id| value_as_concept_id| observation_concept_name| observation_source_concept_name| observation_type_concept_name|qualifier_concept_name|unit_concept_name|value_as_concept_name|data_partner_id |
 | -------- | ------- |--------| -------- | ------- | -------- | ------- |--------| -------- | ------- |-------- | ------- |--------| -------- | -------| -------- | ------- |--------| -------- | ------- | -------- | ------- |--------| -------- | ------- |
-|{generated is - programmatically} | {clinic_visit_date   from file} | null | {person_id   from file} || null | null | null | null | null| null | null|  null | 2004207791| 2004207791| 32817| null| null| null| N3C:LongCOVIDSpecialtyVisit| N3C:LongCOVIDSpecialtyVisit| EHR| null | null| null | < data_partner_id> |
+|{generated is - programmatically} | {clinic_visit_date   from file} | null | {person_id   from file} || null | null | null | null | null| null | null|   2004207791| 2004207791| 32817| null| null| null| N3C:LongCOVIDSpecialtyVisit| N3C:LongCOVIDSpecialtyVisit| EHR| null | null| null | < data_partner_id> |
 
 
 
