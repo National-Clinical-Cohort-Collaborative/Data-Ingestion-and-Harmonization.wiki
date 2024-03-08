@@ -1,4 +1,4 @@
-# N3C Extension 
+# N3C Extension Vocabulary Table
 
 ## N3C Vocabulary Table - entry for N3C vocabulary
 
