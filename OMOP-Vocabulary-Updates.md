@@ -45,6 +45,7 @@ The following list of standardized vocabularies are included in the update:
 * 90    ICDO3 - Oncology Extension. Note this is not part of the CDM V.5.3.1 version.
 * 146   OMOP Genomic - OMOP Genomic vocabulary  - request to add 7/19/2022
 * 118  NAACCR- Data Standards & Data Dictionary Volume II (NAACCR) - request to add 08/29/2023
+* 46  MeSH Medical Subject Headings (NLM) - requested to add 6/25/2024
 
 
 
