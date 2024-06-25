@@ -20,7 +20,7 @@ The static iteration of the value set mapping table is established once for each
 | TARGET_TBL_COLUMN_NAME | used as a reference to specify the location of data element in the source data.  |
 |PREDICATE_ID | It defaults to omoprel:maps_to. Currently, not generated. However, it is used to describe the mapping relationship between the source data and the OMOP target concept. The OMOP relationship of "Maps to" is used, which can be either skos:exactMatch or skos:broadMatch. The common mapping predicates are explained [here.](https://mapping-commons.github.io/sssom/spec/#common-mapping-predicates)|
 |PREDICATE_label | It defaults to "Maps to".|
-
+|CONFIDENCE_LEVEL | |
 
 
 
