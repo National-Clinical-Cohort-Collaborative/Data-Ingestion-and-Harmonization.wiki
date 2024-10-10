@@ -29,4 +29,5 @@
 | extra large | >= 95 percentile |
 
 |care_site_id | values |
+| -------- | ------- |
 | care_site_id linked to the health_system_id | care_site id value|
