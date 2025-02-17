@@ -42,4 +42,4 @@ The overall process is as follows:
 
 ![image](https://github.com/user-attachments/assets/f9864bdb-be7e-4137-b06b-5722be8e651e)
 
-Figure 5 
+Figure 5 - Improved OMOP CDM ingestion and harmonization pipeline overview.
