@@ -10,3 +10,13 @@ Figure 1.
 When data is submitted in a non-OMOP CDM format, it undergoes multiple ingestion steps, including a terminology translation step that maps source-coded data to OMOP vocabulary concepts. This process ensures that research data from disparate healthcare systems is standardized using a unified version of the OMOP vocabulary tables.
 
 By applying a single OMOP vocabulary version during translation, the characteristics of clinical codes in the source data are consistently and uniformly mapped, minimizing variability and ensuring alignment with OMOP standards. As a result, the “meaning” behind the coded clinical data is preserved, with each concept interpreted according to the standardized terminology assignment in the OMOP vocabulary. This single-version translation approach is applied uniformly across all submitted datasets, ensuring consistent mapping of OMOP concept IDs across sites.
+
+## OMOP-CDM
+When site data is submitted in the OMOP CDM format, we skip the terminology translation step in the ingest pipeline. The data is already in the OMOP CDM format with prior translation previously applied at the data_partner site where the OMOP terminology coded concept is in the form of <domain>_concept_ids.
+However,  semantic drift occurs when different versions of OMOP vocabulary tables are used prior to data submission. Below is the list of OMOP vocabulary versions used by the site. 
+
+![image](https://github.com/user-attachments/assets/f64dbebc-9cd2-4159-bfbb-f2dd77d5fc82)
+
+Figure 2. 
+This results in data quality issues in the N3C Enclave where the newest unified version of the OMOP vocabulary tables are used. The older versions have deprecated, deleted, updated, or added concepts compared to the new. As a result the OMOP CDM data that used the older version of the vocabulary tables to perform the ETL will contain data with terminology drift which has a downstream effect on concept sets used in various phenotype definitions. The terminology gap is compounded as the OMOP vocabulary version gap increases since an increased number of concepts may become non-standard with updated versions of the OMOP vocabulary tables. 
+
