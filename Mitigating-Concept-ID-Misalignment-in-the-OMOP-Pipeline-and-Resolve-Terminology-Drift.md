@@ -43,3 +43,8 @@ The overall process is as follows:
 ![image](https://github.com/user-attachments/assets/f9864bdb-be7e-4137-b06b-5722be8e651e)
 
 Figure 5 - Improved OMOP CDM ingestion and harmonization pipeline overview.
+
+
+The OMOP pipeline has been updated to collect all non-standard concepts and re-translate them using the "Maps to" relationship in the OMOP vocabulary. Any concepts that cannot be mapped through this process are retained in their original source domain to ensure data completeness.
+
+This approach preserves data integrity while aligning terminology with the unified version of the OMOP vocabulary tables in the Enclave, ensuring consistency across datasets.
