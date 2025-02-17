@@ -18,7 +18,7 @@ When site data is submitted in the OMOP CDM format, the terminology translation 
 
 However, semantic drift occurs when different versions of the OMOP vocabulary tables are used prior to data submission. Below is a list of the OMOP vocabulary versions used by the site:
 
-![image](https://github.com/user-attachments/assets/7481317e-56e0-42c9-8051-891fb05b543a)
+![image](https://github.com/user-attachments/assets/cde77f64-6dcb-462e-a1a7-bda7c340b066)
 
 Figure 2. 
 ### Handling Terminology Drift in OMOP CDM Data Submission
