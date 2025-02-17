@@ -12,11 +12,16 @@ When data is submitted in a non-OMOP CDM format, it undergoes multiple ingestion
 By applying a single OMOP vocabulary version during translation, the characteristics of clinical codes in the source data are consistently and uniformly mapped, minimizing variability and ensuring alignment with OMOP standards. As a result, the “meaning” behind the coded clinical data is preserved, with each concept interpreted according to the standardized terminology assignment in the OMOP vocabulary. This single-version translation approach is applied uniformly across all submitted datasets, ensuring consistent mapping of OMOP concept IDs across sites.
 
 ## OMOP-CDM
-When site data is submitted in the OMOP CDM format, we skip the terminology translation step in the ingest pipeline. The data is already in the OMOP CDM format with prior translation previously applied at the data_partner site where the OMOP terminology coded concept is in the form of <domain>_concept_ids.
-However,  semantic drift occurs when different versions of OMOP vocabulary tables are used prior to data submission. Below is the list of OMOP vocabulary versions used by the site. 
+When site data is submitted in the OMOP CDM format, the terminology translation step in the ingestion pipeline is skipped. This is because the data has already undergone translation at the data partner site, where concepts are coded using _concept_id.
+
+However, semantic drift occurs when different versions of the OMOP vocabulary tables are used prior to data submission. Below is a list of the OMOP vocabulary versions used by the site:
 
 ![image](https://github.com/user-attachments/assets/7481317e-56e0-42c9-8051-891fb05b543a)
 
 Figure 2. 
-This results in data quality issues in the N3C Enclave where the newest unified version of the OMOP vocabulary tables are used. The older versions have deprecated, deleted, updated, or added concepts compared to the new. As a result the OMOP CDM data that used the older version of the vocabulary tables to perform the ETL will contain data with terminology drift which has a downstream effect on concept sets used in various phenotype definitions. The terminology gap is compounded as the OMOP vocabulary version gap increases since an increased number of concepts may become non-standard with updated versions of the OMOP vocabulary tables. 
+### Handling Terminology Drift in OMOP CDM Data Submission
+
+This discrepancy leads to data quality issues in the N3C Enclave, where the latest unified version of the OMOP vocabulary tables is used. Older vocabulary versions may contain deprecated, deleted, updated, or newly added concepts compared to the latest release. As a result, OMOP CDM data processed with outdated vocabulary versions may exhibit terminology drift, affecting concept sets used in phenotype definitions.
+
+The impact of this terminology drift increases as the version gap widens, as more concepts may become non-standard with each vocabulary update. This misalignment poses challenges for downstream analyses that rely on consistent, standardized terminologies.
 
