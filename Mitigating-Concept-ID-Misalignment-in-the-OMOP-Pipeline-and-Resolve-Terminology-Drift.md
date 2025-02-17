@@ -1,4 +1,4 @@
-# N3C or Tenant Data Pipeline - Data Ingestion Terminology Translation
+# N3C Clinical and COVID Data Pipeline - Data Ingestion and Terminology Translation
 
 The N3C Clinical Enclave and COVID data pipelines are implemented through a series of data transformation steps which include extracting, transforming, and loading the transformed data into an OMOP Common Data Model (CDM) instance. The data partners’ datasets terminology translation uses a unified version of the OMOP vocabulary tables in the Enclave. 
  
