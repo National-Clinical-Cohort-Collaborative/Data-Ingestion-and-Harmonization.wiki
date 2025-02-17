@@ -27,3 +27,10 @@ The impact of this terminology drift increases as the version gap widens, as mor
 ![image](https://github.com/user-attachments/assets/02ef41ec-da36-49ac-9bbe-c9673b84aafe)
 Figure 3 - data_partner_ids are hidden on the y-axis on purpose
 
+To address terminology drift, we have updated the OMOP pipeline to re-align terminology translation with the unified version of the OMOP vocabulary tables used in the Enclave. This ensures consistency with the vocabulary version applied to non-OMOP CDM data.
+
+Figure 4 - 
+![image](https://github.com/user-attachments/assets/a52e3400-13c2-4cc3-b044-cfeae9af1a74)
+
+Overall process is fairly simple.  We collect all of the non-standard concepts found in all the domains. Re-map to find the standard concept using the “Maps to” relationship. Re-insert the data using the standard concept. If there are still remaining non-standard concepts, insert them back to the respective domains as not to lose any data that the site is submitting. 
+   
