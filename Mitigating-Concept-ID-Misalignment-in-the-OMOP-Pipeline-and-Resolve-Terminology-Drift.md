@@ -25,5 +25,5 @@ This discrepancy leads to data quality issues in the N3C Enclave, where the late
 
 The impact of this terminology drift increases as the version gap widens, as more concepts may become non-standard with each vocabulary update. This misalignment poses challenges for downstream analyses that rely on consistent, standardized terminologies. Overtime the semantic drift with increasing number of standard concepts becoming non-standard. 
 ![image](https://github.com/user-attachments/assets/02ef41ec-da36-49ac-9bbe-c9673b84aafe)
-Figure 3
+Figure 3 - data_partner_ids are hidden on the y-axis on purpose
 
