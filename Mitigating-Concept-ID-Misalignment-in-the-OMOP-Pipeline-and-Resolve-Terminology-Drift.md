@@ -40,4 +40,6 @@ The overall process is as follows:
 1. Re-insert Data with Standard Concepts – Replace non-standard concepts with their mapped standard equivalents.
 1. Preserve Unmapped Concepts – If any non-standard concepts remain unmapped, retain them within their respective domains to ensure no submitted data is lost.
 
-Figure 5 - ![image](https://github.com/user-attachments/assets/133e1b68-c5e2-47e9-9c58-173bb917ee65)
+![image](https://github.com/user-attachments/assets/f9864bdb-be7e-4137-b06b-5722be8e651e)
+
+Figure 5 
