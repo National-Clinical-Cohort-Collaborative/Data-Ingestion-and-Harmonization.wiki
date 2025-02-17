@@ -21,7 +21,7 @@ However, semantic drift occurs when different versions of the OMOP vocabulary ta
 Figure 2. 
 ### Handling Terminology Drift in OMOP CDM Data Submission
 
-This discrepancy leads to data quality issues in the N3C Enclave, where the latest unified version of the OMOP vocabulary tables is used. Older vocabulary versions may contain deprecated, deleted, updated, or newly added concepts compared to the latest release. As a result, OMOP CDM data processed with outdated vocabulary versions may exhibit terminology drift, affecting concept sets used in phenotype definitions.
+This discrepancy leads to data quality issues in the N3C Enclave, where the latest unified version of the OMOP vocabulary tables is used. Older vocabulary versions may contain deprecated, deleted, updated, or newly added concepts compared to the latest released version. As a result, OMOP CDM data processed with outdated vocabulary versions may exhibit terminology drift, affecting concept sets used in phenotype definitions.
 
 The impact of this terminology drift increases as the version gap widens, as more concepts may become non-standard with each vocabulary update. This misalignment poses challenges for downstream analyses that rely on consistent, standardized terminologies. Overtime the semantic drift with increasing number of standard concepts becoming non-standard. 
 ![image](https://github.com/user-attachments/assets/02ef41ec-da36-49ac-9bbe-c9673b84aafe)
