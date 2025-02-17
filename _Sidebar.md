@@ -37,5 +37,5 @@
 * [Data Quality Public Worksheet](https://docs.google.com/spreadsheets/d/1rvopQB5ZAzlGfajKvLFFNxRZ-HyYpupX4nt0OkQBhtk/edit#gid=802192457)
 * [PPRL N3C - CMS Release Notes](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Heath-System-characteristics-%E2%80%90-CMS-dataset-Release-Notes)
 * [N3C Custom Concept Extensions](https://github.com/National-COVID-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/N3C-Custom-Vocabulary-Extension-Codes-Explained)
-* [Mitigate Concept ID Misalignment in the OMOP CDM Pipeline and Resolve Terminology Drift](https://github.com/National-Clinical-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Mitigating-Concept-ID-Misalignment-in-the-OMOP-Pipeline-and-Resolve-Terminology-Drift)
+* [Mitigate Concept ID Misalignment in the OMOP CDM Pipeline and Resolve Terminology Drift](https://github.com/National-Clinical-Cohort-Collaborative/Data-Ingestion-and-Harmonization/wiki/Mitigate-Concept-ID-Misalignment-in-the-OMOP-CDM-data-ingestion-and-harmonization-pipeline-and-Resolve-Terminology-Drift)
 > Includes Overview, PreRelease Variable Punchlist, References for creating phenotypes.  
