@@ -5,6 +5,7 @@ The N3C Clinical Enclave and COVID data pipelines are implemented through a seri
  
 The data partners submit a compressed zip file into the pipeline in one of the predefined CDM layout formats used by the CTSA consortium (i.e. PCORnet, ACT, TriNetX, PEDSnet, and OMOP CDM). Currently there are five distinct ingest pipeline implementations, one for each CDM model as shown in Figure 1.  
 ![image](https://github.com/user-attachments/assets/7808550a-5d6b-4e4b-a542-b97b4ed831fb)
+
 Figure 1.
 
 ## Non-OMOP CDM Data Ingestion Harmonizaion pipeline
