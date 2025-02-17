@@ -6,7 +6,7 @@ The data partners submit a compressed zip file into the pipeline in one of the p
 ![image](https://github.com/user-attachments/assets/834e8db0-deac-4d60-bd6d-802a8d492abb)
 Figure 1.
 
-## Non-OMOP CDM Data Processing
+## Non-OMOP CDM Data Ingestion Harmonizaion pipeline
 When data is submitted in a non-OMOP CDM format, it undergoes multiple ingestion steps, including a terminology translation step that maps source-coded data to OMOP vocabulary concepts. This process ensures that research data from disparate healthcare systems is standardized using a unified version of the OMOP vocabulary tables.
 
 By applying a single OMOP vocabulary version during translation, the characteristics of clinical codes in the source data are consistently and uniformly mapped, minimizing variability and ensuring alignment with OMOP standards.
