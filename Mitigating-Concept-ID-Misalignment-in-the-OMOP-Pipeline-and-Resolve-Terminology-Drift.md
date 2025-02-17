@@ -33,4 +33,10 @@ Figure 4 -
 ![image](https://github.com/user-attachments/assets/a52e3400-13c2-4cc3-b044-cfeae9af1a74)
 
 Overall process is fairly simple.  We collect all of the non-standard concepts found in all the domains. Re-map to find the standard concept using the “Maps to” relationship. Re-insert the data using the standard concept. If there are still remaining non-standard concepts, insert them back to the respective domains as not to lose any data that the site is submitting. 
-   
+The overall process is as follows:
+
+1. Identify Non-Standard Concepts – Collect all non-standard concepts across all domains.
+1. Re-map to Standard Concepts – Use the "Maps to" relationship in the OMOP vocabulary to find the corresponding standard concept.
+1. Re-insert Data with Standard Concepts – Replace non-standard concepts with their mapped standard equivalents.
+1. Preserve Unmapped Concepts – If any non-standard concepts remain unmapped, retain them within their respective domains to ensure no submitted data is lost.
+
